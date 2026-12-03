@@ -82,7 +82,7 @@ public class rcYGuilds{
     }
     
     
-    @PostMapping("/drop/get")
+    @PostMapping("/drop/status")
     public YGuildsReponse status(@RequestBody @Valid YGuildsDrop body){
         List<YGuilds> empty = new ArrayList<YGuilds>();
         YGuilds query = repo.findByGuildId(body.guildId());

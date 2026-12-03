@@ -16,6 +16,8 @@ http://localhost:8080/yugioh/guilds/drop/set
 http://localhost:8080/yugioh/guilds/drop/get
 http://localhost:8080/yugioh/guilds/update
 http://localhost:8080/yugioh/guilds/all
+http://localhost:8080/yugioh/guilds/msg/add
+http://localhost:8080/yugioh/guilds/msg/status
 ```
 
 users

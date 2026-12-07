@@ -1,9 +1,8 @@
-FROM openjdk:17-ea-5-jdk-alpine
-RUN apk add maven
+FROM alpine AS build
 WORKDIR /app
-COPY src /app/src
-COPY pom.xml /app/pom.xml
-RUN mvn clean package -DskipTests
-COPY target/beccaapi-0.0.1-SNAPSHOT.jar /app/app.jar
-EXPOSE 8080
-ENTRYPOINT [ "java", "-jar", "app.jar"]
+RUN apk add nodejs npm
+COPY . . /app/
+EXPOSE 3000
+RUN npm i
+RUN npm run build
+ENTRYPOINT [ "npm", "run", "start" ]

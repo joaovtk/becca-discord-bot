@@ -33,8 +33,9 @@ export async function POST(
     const filename = body.filename || `img-${Date.now()}.png`;
 
     // 5. Salva no Vercel Blob via stream (sem gastar RAM)
-    const blob = await put(`discord/${Date.now()}-${filename}`, discordResponse.body, {
+    const blob = await put(`discord/${filename}`, discordResponse.body, {
       access: 'public',
+      allowOverwrite: true,
       contentType,
     });
 

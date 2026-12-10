@@ -1,80 +1,145 @@
 import os
 import asyncio
-from dotenv import load_dotenv
-from src.__main__ import Bot
 import sqlite3
 import datetime
+import random
 
-from discord.ext import tasks
 import requests
-import json
+import discord
+from discord.ext import tasks
+from dotenv import dotenv_values
 
-load_dotenv()
-token = os.getenv("TOKEN")
-DB_PATH = "/db/wordle.db"
+from src.__main__ import Bot
+from app import keep_alive  # <--- Importa o servidor separado
+
+env = dotenv_values(".env")
+token = os.getenv("TOKEN") or env.get("TOKEN")
+DB_PATH = "db/wordle.db"
+
+
+def init_db():
+    os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
+    con = sqlite3.connect(DB_PATH)
+    cur = con.cursor()
+    cur.execute("CREATE TABLE IF NOT EXISTS daily (word TEXT, date TEXT)")
+    con.commit()
+    con.close()
+
+
+def save_daily_word(new_word: str, today_str: str):
+    con = sqlite3.connect(DB_PATH)
+    cur = con.cursor()
+    cur.execute("SELECT word, date FROM daily WHERE date = ?", (today_str,))
+    existing = cur.fetchone()
+
+    if not existing:
+        cur.execute("INSERT INTO daily VALUES (?, ?)", (new_word, today_str))
+        print(f"Palavra criada para {today_str}: {new_word}")
+
+    con.commit()
+    con.close()
+
 
 async def main():
-    
-
-
     if not token or len(token.strip()) < 10:
         raise ValueError("ERRO FATAL: Token inválido.")
 
-    print(f"Token detectado. Iniciando o Pycord...")
-    
-    # Agora o loop já existe na thread porque estamos dentro de um 'async def' rodado pelo asyncio.run()
+    keep_alive()  # <--- Inicia o servidor em segundo plano
+    init_db()
+    print("Token detectado. Iniciando o Pycord...")
+
     bot = Bot()
+
+    @tasks.loop(hours=2)
+    async def status_legais():
+        if bot.ws is None:
+            return
+
+        msg = [
+            "Vai no GitHub, joaovtk, e, por favor, me ajuda no buy coffee. Eu passo fome. A situação está triste, que estou tendo que reciclar status.",
+            "Já é final de dezembro, Natal chegando. Silk Song lançou e GTA 6 lançou, e não me terminaram ainda.",
+            "Na opinião do meu dev, o Goty do ano passado foi merecido. Aguardo informações para o próximo Goty.",
+            "Quando sai recomp para ps4 e switch de ia para becca ?",
+            "Vibecodders vs. programadores: quem vence ?",
+            "Meu programador não terminou ainda, pois está proclamando até para ver Hextatombe e segredo na floresta.",
+            "Obrigado. https://quillbot.com meu programador é analfabeto e não sabe usar teclado 60% ainda.",
+            "Fico no aguardo de novas frases.",
+            "Status reciclado.",
+            "OIE posso entrosar ?",
+            "Fica quieta, beca, estou cozinhando.",
+            "Já fazem 7 anos e eu ainda não estou completa.", 
+            "Vai no GitHub, joaovtk, e, por favor, me ajuda no buy coffee. Eu passo fome. Tive um dejavu do nada",
+            "Hero; On a plastic horse; Fighting like it's real; With a cardboard sword, musica boa."
+        ]
+        print("EXEC")
+        await bot.change_presence(
+            activity=discord.Activity(
+                type=discord.ActivityType.listening,
+                name=random.choice(msg),
+            )
+        )
+    @tasks.loop(hours=24)
+    async def fotos_legais():
+        if bot.ws is None:
+            return  
+        if env["STATUS"] == "D":
+            foto = "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/img-1796769926825.png"
+            response = requests.get(url=foto)
+            await bot.user.edit(avatar=response.content)
+        else: 
+
+            foto = ""
+            special_date = [
+                "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/avatarnatal",
+                "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/avatarpride",
+                "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/avatarspooky",
+                "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/avatarhappy"
+            ]
+            normal_avatar = [
+                "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/avatar",
+                "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/avatar2",
+                "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/avatar3",
+                "https://xz5dltiz2uobroak.public.blob.vercel-storage.com/discord/avatar4"
+            ]
     
-    # Iniciamos o bot passando o token. 
-    # Como já estamos em um ambiente assíncrono, usamos o start() para não colidir loops.
-    @tasks.loop(seconds=10)
-    async def wordle_daily_update():
-    
-        contentTermo = requests.get("https://random-word-api.herokuapp.com/word?lang=pt-br&length=5")
-        responseTermo = responseTermo = json.dumps(contentTermo.json())
-        responseTermo = responseTermo.replace("[", "")
-        responseTermo = responseTermo.replace("]", "")
-        responseTermo = responseTermo.replace('"', "")
-    
-        def fetch_word(word):
-            con = sqlite3.connect(DB_PATH)
-            cur = con.cursor()
-            cur.execute("SELECT word FROM daily")
-            data = cur.fetchall()
-            
-            con.commit()
-            con.close()
-            return data
-        def fetch_date(date):
-            con = sqlite3.connect(DB_PATH)
-            cur = con.cursor()
-            cur.execute("SELECT date FROM daily")
-            data = cur.fetchall()
-            con.commit()
-            con.close()
-            return data      
-            
-        def create_word(word, date):
-            con = sqlite3.connect(DB_PATH)
-            cur = con.cursor()
-            cur.execute("CREATE TABLE IF NOT EXISTS daily (word TEXT, date TEXT)")
-    
-            word = fetch_word(word)
-            data = fetch_date(datetime.date.fromisoformat)
-            if not data:
-                if not word:
-                    cur.execute("INSERT INTO daily VALUES(?, ?)", (word, date))
-            con.commit()
-            con.close()
-            print("Palavra Criada")
-        create_word(responseTermo, datetime.date.today().isoformat())
+            today = datetime.datetime.today()  
+            if today.month == 1:
+                foto = ""
+            elif today.month == 6:
+                foto = special_date[1]
+            elif today.month == 10 and today.day == 4:
+                foto = special_date[3]
+            elif today.month == 10 and today.day > 4:
+                foto = special_date[2]
+            elif today.month == 12:
+                foto = special_date[0]
+            else:
+                foto = random.choice(normal_avatar)
+
+
+            response = requests.get(url=foto)
+            await bot.user.edit(avatar=response.content)
+
+
+    @status_legais.before_loop
+    async def antes_status_legais():
+        await bot.wait_until_ready()
+
+
+
+    await bot.load_command_extensions("src.commands")
+    if not status_legais.is_running():
+        status_legais.start()
+
+    if not fotos_legais.is_running():
+        fotos_legais.start()
+
     await bot.start(token.strip())
-   
-        
+
+
 
 if __name__ == "__main__":
     try:
-        # asyncio.run cria o event loop automaticamente de forma moderna e segura
         asyncio.run(main())
     except KeyboardInterrupt:
         print("\nBot desligado com sucesso.")

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="9a111866-3b4b-4228-aa00-1539a14339b4" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/db/achievementsCount.db" beforeDir="false" afterPath="$PROJECT_DIR$/db/achievementsCount.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db/wordle.db" beforeDir="false" afterPath="$PROJECT_DIR$/db/wordle.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/__main__.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/__main__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/commands/ping.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/commands/ping.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/funcs/AchievementEngine.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/funcs/AchievementEngine.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="3MNuJbUGK7fqPgDWvYDg6DXmQMe" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "bottest",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/joaov/Documents/GitHub/becca-discord-bot-py"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9a111866-3b4b-4228-aa00-1539a14339b4" name="Changes" comment="" />
+      <created>1795203278679</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795203278679</updated>
+    </task>
+    <servers />
+  </component>
+</project>

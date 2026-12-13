@@ -14,7 +14,7 @@ export class Users extends Schema<IUser>{
     constructor(){
         super({
             userId: {type: String, required: true, get: (value: String) => value, set: (value: String) => (value)},
-            yen: {type: Number, required: false, get: (value: number) => Number((value.toFixed(1))), set: (value: number) => Number((value.toFixed(1)))},
+            yen: {type: Number, required: false, get: (value: number) => value, set: (value: number) => value},
             daily: {type: String, required: false, get: (value: String) => value, set: (value: String) => (value)}
         },
             {    

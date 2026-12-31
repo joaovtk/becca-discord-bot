@@ -10,7 +10,6 @@ from discord.ext import tasks
 from dotenv import dotenv_values
 
 from src.__main__ import Bot
-from app import keep_alive  # <--- Importa o servidor separado
 
 env = dotenv_values(".env")
 token = os.getenv("TOKEN") or env.get("TOKEN")
@@ -44,7 +43,6 @@ async def main():
     if not token or len(token.strip()) < 10:
         raise ValueError("ERRO FATAL: Token inválido.")
 
-    keep_alive()  # <--- Inicia o servidor em segundo plano
     init_db()
     print("Token detectado. Iniciando o Pycord...")
 

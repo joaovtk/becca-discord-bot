@@ -1,0 +1,5456 @@
+[
+  {
+    "id": "dp1-1",
+    "localId": "1",
+    "name": "Dialga",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Time Bellow",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 10,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Flash Cannon",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "You may return all Energy cards attached to Dialga to your hand. If you do, remove the highest Stage Evolution card from the Defending Pokémon and shuffle that card into your opponent's deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-2",
+    "localId": "2",
+    "name": "Dusknoir",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Dark Palm",
+        "effect": "Once during your turn (before your attack), if your opponent has 4 or more Benched Pokémon, you may choose 1 of them and shuffle that Pokémon and all cards attached to it into his or her deck. This power can't be used if Dusknoir is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hard Feelings",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put 5 damage counters on the Defending Pokémon. Then, count the number of Prize cards your opponent has taken and put that many damage counters on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Takabon",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-3",
+    "localId": "3",
+    "name": "Electivire",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Intense Voltage",
+        "effect": "As often as you like during your turn (before your attack), if Elekid is anywhere under Electivire, you may move a Lightning Energy attached to 1 of your Pokémon to Electivire. This power can't be used if Electivire is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Giga Impact",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "You may discard all  Lightning Energy attached to Electivire. If you do, this attack's base damage is 120 instead of 60."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-4",
+    "localId": "4",
+    "name": "Empoleon",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ice Blade",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Aqua Jet",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Flip a coin. If heads, this attack does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-5",
+    "localId": "5",
+    "name": "Infernape",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Meteor Punch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "30x",
+        "effect": "Flip a coin until you get tails. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Flare Blitz",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 90,
+        "effect": "Discard all Fire Energy attached to Infernape."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-6",
+    "localId": "6",
+    "name": "Lucario",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Feint",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "This attack's damage isn't affected by Resistance."
+      },
+      {
+        "name": "Aura Sphere",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 40,
+        "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-7",
+    "localId": "7",
+    "name": "Luxray",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Sharp Eye",
+        "effect": "Once during your turn, when you play Luxray from your hand to evolve 1 of your Pokémon, you may look at your opponent's hand. If your opponent's Bench isn't full, choose 1 Basic Pokémon from your opponent's hand, and put it onto his or her Bench. Then, switch it with the Defending Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Lightning Star",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 80,
+        "effect": "Move all Lightning Energy attached to Luxray to 1 of your Benched Pokémon. (Ignore this effect if you don't have any Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mikiko Takeda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-8",
+    "localId": "8",
+    "name": "Magnezone",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Magnetize",
+        "effect": "If you have any Metal Energy attached to your Active Pokémon, the Retreat Cost for that Pokémon is 0."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Metal Blast",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Does 50 damage plus 10 more damage for each Metal Energy attached to Magnezone."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-9",
+    "localId": "9",
+    "name": "Manaphy",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Aqua Ring",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Switch Manaphy with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-10",
+    "localId": "10",
+    "name": "Mismagius",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Avenge",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Count the number of your Pokémon that have any damage counters on them. Put that many damage counters on the Defending Pokémon."
+      },
+      {
+        "name": "Psywave",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "Does 30 damage plus 20 more damage for each Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mikiko Takeda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-11",
+    "localId": "11",
+    "name": "Palkia",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spacial Rend",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "Search your deck for a Stadium card, show it to your opponent, and put it into your hand. Shuffle your deck afterward. If there is any Stadium card in play, discard it."
+      },
+      {
+        "name": "Transback",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "You may flip a coin. If heads, discard all Energy attached to Palkia and put the Defending Pokémon and all cards attached to it on top of your opponent's deck. Your opponent shuffles his or her deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-12",
+    "localId": "12",
+    "name": "Rhyperior",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Earth Fissure",
+        "effect": "Once during your turn, when you play Rhyperior from your hand to evolve 1 of your Pokémon, you may discard the top 3 cards from your opponent's deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rock Wrecker",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This attack's damage isn't affected by Weakness or Resistance. Rhyperior can't attack during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-13",
+    "localId": "13",
+    "name": "Roserade",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Spike Whip",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "If Budew is anywhere under Roserade, choose 1 of your opponent's Benched Pokémon. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-14",
+    "localId": "14",
+    "name": "Shiftry",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Darkness Fan",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, choose 1 Evolved Pokémon on your opponent's Bench, remove the highest Stage Evolution card from that Pokémon, and put it back into his or her hand. This power can't be used if Shiftry is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Spirit Dance",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip 2 coins. This attack does 50 damage plus 20 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-15",
+    "localId": "15",
+    "name": "Skuntank",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Frustration",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon that doesn't have any damage counters on it. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Toxic Cloud",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Hiroaki Ito",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-16",
+    "localId": "16",
+    "name": "Staraptor",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Accelerative Dive",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing. If heads, prevent all damage done to Staraptor by attacks (both yours and your opponent's) until the end of your next turn."
+      },
+      {
+        "name": "Brave Heart",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Flip a coin. If tails, Staraptor does 100 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Masahiko Ishii",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-17",
+    "localId": "17",
+    "name": "Torterra",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Body Slam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Leaf Storm",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Remove 2 damage counters from each of your Grass Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Masahiko Ishii",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-18",
+    "localId": "18",
+    "name": "Azumarill",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Defense Curl",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all damage done to Azumarill during your opponent's next turn."
+      },
+      {
+        "name": "Bubble Pump",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "40+",
+        "effect": "If Azumarill has 3 or more Energy attached to it, this attack does 40 damage plus 20 more damage. If Azurill is anywhere under Azumarill, flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-19",
+    "localId": "19",
+    "name": "Beautifly",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Whirlwind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Giga Drain",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "After your attack, remove from Beautifly the number of damage counters equal to the damage you did to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-20",
+    "localId": "20",
+    "name": "Bibarel",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rest",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Remove all Special Conditions and 4 damage counters from Bibarel. Bibarel is now Asleep."
+      },
+      {
+        "name": "Take Down",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Bibarel does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-21",
+    "localId": "21",
+    "name": "Carnivine",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Swallow Up",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Before doing damage, count the remaining HP of the Defending Pokémon and Carnivine. If the Defending Pokémon has fewer remaining HP than Carnivine's, this attack does 60 damage instead."
+      },
+      {
+        "name": "Wring Out",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed and discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-22",
+    "localId": "22",
+    "name": "Clefable",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Slap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30x",
+        "effect": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Metronome",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of the Defending Pokémon's attacks. Metronome copies that attack except for its Energy cost. (You must still do anything else in order to use that attack.) Clefable performs that attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-23",
+    "localId": "23",
+    "name": "Drapion",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stomp",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage."
+      },
+      {
+        "name": "Poison Claws",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-24",
+    "localId": "24",
+    "name": "Drifblim",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wind Wave",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your discard pile for up to 5 in any combination of Pokémon and Supporter cards. Show them to your opponent and shuffle them into your deck."
+      },
+      {
+        "name": "Explosive Smoke",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 60,
+        "effect": "Does 10 damage to each Benched Pokémon (both yours and your opponent's). (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-25",
+    "localId": "25",
+    "name": "Dustox",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stun Spore",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Toxic Dust",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-26",
+    "localId": "26",
+    "name": "Floatzel",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Screw Tail",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "40+",
+        "effect": "Does 40 damage plus 20 more damage for each Water Energy attached to Floatzel but not used to pay for this attack's Energy cost. You can't add more than 40 damage in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masahiko Ishii",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-27",
+    "localId": "27",
+    "name": "Gengar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Life Drain",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, put damage counters on the Defending Pokémon until it is 10 HP away from being Knocked Out."
+      },
+      {
+        "name": "Shadow Dance",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put 4 damage counters on your opponent's Pokémon in any way you like. Then, switch Gengar with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-28",
+    "localId": "28",
+    "name": "Heracross",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pitch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Horn Slash",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": "30+",
+        "effect": "Flip a coin. If heads, this attack does 30 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-29",
+    "localId": "29",
+    "name": "Hippowdon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vacuum Up",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Sand Eject",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your next turn, if an attack does damage to the Defending Pokémon (after applying Weakness and Resistance), that attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-30",
+    "localId": "30",
+    "name": "Lopunny",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Healing Wish",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin until you get tails. Remove a number of damage counters equal to the number of heads from 1 of your Pokémon."
+      },
+      {
+        "name": "Flop",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) You may switch Lopunny with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-31",
+    "localId": "31",
+    "name": "Machamp",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Revenge",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "20+",
+        "effect": "If any of your Pokémon were Knocked Out by damage from an opponent's attack during his or her last turn, this attack does 20 damage plus 50 more damage."
+      },
+      {
+        "name": "Dynamic Punch",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "60+",
+        "effect": "Flip a coin. If heads, this attack does 60 damage plus 30 more damage and the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-32",
+    "localId": "32",
+    "name": "Medicham",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Force Palm",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Count the number of damage counters on Medicham. Put that many damage counters on 1 of your opponent's Pokémon."
+      },
+      {
+        "name": "Spinning Kick",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Medicham does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-33",
+    "localId": "33",
+    "name": "Munchlax",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Snorlax from your hand onto Munchlax (this counts as evolving Munchlax) and remove all damage counters from Munchlax."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Heave",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "30x",
+        "effect": "Discard 2 cards from your hand. (If you can't discard 2 cards, this attack does nothing.) Flip 2 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-34",
+    "localId": "34",
+    "name": "Noctowl",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "See Beyond",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose a card from your hand and put it as a Prize card face up. Then, choose 1 of your face-down Prize cards without looking and put it into your hand. This attack does nothing if all of your Prize cards are face up."
+      },
+      {
+        "name": "Extrasensory",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "If you have the same number of cards in your hand as your opponent, this attack does 30 damage plus 50 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-35",
+    "localId": "35",
+    "name": "Pachirisu",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Minor Errand-Running",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a basic Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Thunder Jolt",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If tails, Pachirisu does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-36",
+    "localId": "36",
+    "name": "Purugly",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "High Hat",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 card from your opponent's hand without looking and discard it."
+      },
+      {
+        "name": "Body Slam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-37",
+    "localId": "37",
+    "name": "Snorlax",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Block",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Ease Up",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "Snorlax is now Asleep. If Snorlax is evolved from Munchlax, this attack does 40 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-38",
+    "localId": "38",
+    "name": "Steelix",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slam",
+        "cost": [
+          "Metal"
+        ],
+        "damage": "30x",
+        "effect": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Metal Slash",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Steelix can't attack during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-39",
+    "localId": "39",
+    "name": "Vespiquen",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leaf Honey",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Discard a Grass Energy attached to Vespiquen and remove all damage counters from 1 of your Benched Grass Pokémon."
+      },
+      {
+        "name": "Attack Order",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Does 10 damage times the number of Grass Pokémon in play (both yours and your opponent's)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-40",
+    "localId": "40",
+    "name": "Weavile",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Nasty Plot",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Search your deck for any 1 card and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Dark Pulse",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "10x",
+        "effect": "Does 10 damage times the total amount of Darkness Energy attached to all of your Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-41",
+    "localId": "41",
+    "name": "Wobbuffet",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Countercharge",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, move all damage counters from Wobbuffet to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-42",
+    "localId": "42",
+    "name": "Wynaut",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Wobbuffet from your hand onto Wynaut (this counts as evolving Wynaut) and remove all damage counters from Wynaut."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Astonish",
+        "cost": [],
+        "damage": null,
+        "effect": "Choose 1 card from your opponent's hand without looking. Look at the card you chose, then have your opponent shuffle that card into his or her deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-43",
+    "localId": "43",
+    "name": "Budew",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Roselia from your hand onto Budew (this counts as evolving Budew) and remove all damage counters from Budew."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Errand-Running",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your deck for a Trainer card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-44",
+    "localId": "44",
+    "name": "Cascoon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Harden",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, if Cascoon would be damaged by an attack, prevent that attack's damage done to Cascoon if that damage is 30 or less."
+      },
+      {
+        "name": "Gooey Thread",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-45",
+    "localId": "45",
+    "name": "Cherrim",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Worry Seed",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Magical Leaf",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage and remove 3 damage counters from Cherrim."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-46",
+    "localId": "46",
+    "name": "Drifloon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Blowing Wind",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, put 1 of your Benched Pokémon and all cards attached to on top of your deck. Shuffle your deck afterward."
+      },
+      {
+        "name": "Ominous Wind",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused and can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-47",
+    "localId": "47",
+    "name": "Dusclops",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Roam",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, put 2 damage counters on each of your opponent's Pokémon. If tails, put 2 damage counters on 1 of your Pokémon."
+      },
+      {
+        "name": "Gravity Wave",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 30,
+        "effect": "Does 10 damage to each of your opponent's Benched Pokémon that doesn't have a Retreat Cost. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-48",
+    "localId": "48",
+    "name": "Elekid",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Electabuzz from your hand onto Elekid (this counts as evolving Elekid) and remove all damage counters from Elekid."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Outlet",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your deck for a Lightning Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-49",
+    "localId": "49",
+    "name": "Grotle",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Synthesis",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Grass Energy card and attach it to 1 of your Pokémon. Shuffle your deck afterward."
+      },
+      {
+        "name": "Cut",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-50",
+    "localId": "50",
+    "name": "Haunter",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnosis",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Dream Eater",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 60,
+        "effect": "If the Defending Pokémon is not Asleep, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-51",
+    "localId": "51",
+    "name": "Hippopotas",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Yawn",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Sand Attack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-52",
+    "localId": "52",
+    "name": "Luxio",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fasten Claws",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 30 more damage."
+      },
+      {
+        "name": "Thunder Fang",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-53",
+    "localId": "53",
+    "name": "Machoke",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Karate Chop",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "40-",
+        "effect": "Does 40 damage minus 10 damage for each damage counter on Machoke."
+      },
+      {
+        "name": "Seismic Toss",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-54",
+    "localId": "54",
+    "name": "Magneton",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tri Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20x",
+        "effect": "Flip 3 coins. This attack does 20 damage times the number of heads."
+      },
+      {
+        "name": "Magnetic Ray",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Before doing damage, you may choose 1 of your opponent's Benched Pokémon that has any Energy attached to it and switch that Pokémon with 1 of the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-55",
+    "localId": "55",
+    "name": "Mantyke",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Mantine from your hand onto Mantyke (this counts as evolving Mantyke) and remove all damage counters from Mantyke."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Call for Friends",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your deck for a  grass Basic Pokémon, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-56",
+    "localId": "56",
+    "name": "Monferno",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flame Dance",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": "Search your discard pile for a Fire Energy card and attach it to Monferno."
+      },
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20x",
+        "effect": "Flip 3 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-57",
+    "localId": "57",
+    "name": "Nuzleaf",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dirty Trick",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, discard an Energy card attached to 1 of your opponent's Pokémon."
+      },
+      {
+        "name": "Razor Wind",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-58",
+    "localId": "58",
+    "name": "Prinplup",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Aqua Shower",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Does 10 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Brine",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon that has any damage counters on it. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-59",
+    "localId": "59",
+    "name": "Rapidash",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Overrun",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Blaze Up",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If tails, discard a Fire Energy attached to Rapidash and this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-60",
+    "localId": "60",
+    "name": "Rhydon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Storm Up",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "If there is any Stadium card in play, this attack does 30 damage plus 20 more damage. Discard that Stadium card."
+      },
+      {
+        "name": "Crash Impact",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Rhydon does 10 damage to itself. Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-61",
+    "localId": "61",
+    "name": "Riolu",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wild Kick",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-62",
+    "localId": "62",
+    "name": "Seaking",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flail",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Does 10 damage times the number of damage counters on Seaking."
+      },
+      {
+        "name": "Horn Drill",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-63",
+    "localId": "63",
+    "name": "Silcoon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Harden",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, if Silcoon would be damaged by an attack, prevent that attack's damage done to Silcoon if that damage is 30 or less."
+      },
+      {
+        "name": "Entangling String",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon can't attack during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-64",
+    "localId": "64",
+    "name": "Staravia",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Whirlwind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Clutch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-65",
+    "localId": "65",
+    "name": "Unown A",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Analyze",
+        "effect": "Once during your turn (before your attack), if Unown A is on your Bench, you may look at the top 2 cards of your deck and put them back on top of your deck in any order."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-66",
+    "localId": "66",
+    "name": "Unown B",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Bounce",
+        "effect": "Once during your turn (before your attack), if Unown B is on your Bench, you may flip a coin. If heads, discard all cards attached to any 1 of your Unown and shuffle that Pokémon back into your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-67",
+    "localId": "67",
+    "name": "Unown C",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Call",
+        "effect": "Once during your turn (before your attack), if Unown C is on your Bench, you may flip a coin. If heads, search your deck for any 1 Unown and put it onto your Bench. Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-68",
+    "localId": "68",
+    "name": "Unown D",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Draw",
+        "effect": "Once during your turn (before your attack), if Unown D is on your Bench, you may flip a coin. If heads, each player may draw a card. (You draw your card first.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nakaoka",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-69",
+    "localId": "69",
+    "name": "Azurill",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Marill from your hand onto Azurill (this counts as evolving Azurill) and remove all damage counters from Azurill."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Delivery",
+        "cost": [],
+        "damage": null,
+        "effect": "Put any 1 card from your discard pile into your hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-70",
+    "localId": "70",
+    "name": "Bidoof",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amnesia",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+      },
+      {
+        "name": "Scavenge",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your discard pile for a Trainer card, show it to your opponent, and put it into your hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-71",
+    "localId": "71",
+    "name": "Bonsly",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Sudowoodo from your hand onto Bonsly (this counts as evolving Bonsly) and remove all damage counters from Bonsly."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fake Tears",
+        "cost": [],
+        "damage": null,
+        "effect": "Flip a coin. If heads, your opponent can't play any Trainer cards from his or her hand during your opponent's next turn, and any damage done to Bonsly by attacks is reduced by 30 (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-72",
+    "localId": "72",
+    "name": "Buizel",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Splash About",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10+",
+        "effect": "If Buizel has less Energy attached to it than the Defending Pokémon, this attack does 10 damage plus 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-73",
+    "localId": "73",
+    "name": "Buneary",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Splash",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Jump Kick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-74",
+    "localId": "74",
+    "name": "Chatot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Me First",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Tone-Deaf",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-75",
+    "localId": "75",
+    "name": "Cherubi",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sleep Powder",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Leech Seed",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "If this attack does any damage to the Defending Pokémon (after applying Weakness and Resistance), remove 1 damage counter from Cherubi."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-76",
+    "localId": "76",
+    "name": "Chimchar",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Ember",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, discard a Fire Energy attached to Chimchar."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-77",
+    "localId": "77",
+    "name": "Clefairy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sing",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Moon Impact",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If Clefairy is evolved from Cleffa, this attack does 20 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-78",
+    "localId": "78",
+    "name": "Cleffa",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Clefairy from your hand onto Cleffa (this counts as evolving Cleffa) and remove all damage counters from Cleffa."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Eeek",
+        "cost": [],
+        "damage": null,
+        "effect": "Draw a card."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-79",
+    "localId": "79",
+    "name": "Combee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Soliciting Nectar",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Switch 1 of your opponent's Benched Pokémon with 1 of the Defending Pokémon. The new Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Gust",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-80",
+    "localId": "80",
+    "name": "Duskull",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Disable",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+      },
+      {
+        "name": "Night Shade",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-81",
+    "localId": "81",
+    "name": "Electabuzz",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunderpunch",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "Flip a coin. If heads, this attack does 30 damage plus 10 more damage. If tails, Electabuzz does 10 damage to itself."
+      },
+      {
+        "name": "Shock Wave",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed. If Electabuzz is evolved from Elekid, this attack does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-82",
+    "localId": "82",
+    "name": "Gastly",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pain Payback",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Move 1 damage counter from Gastly to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-83",
+    "localId": "83",
+    "name": "Glameow",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Charm",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Pose",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-84",
+    "localId": "84",
+    "name": "Goldeen",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Horn Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Take Down",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Goldeen does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-85",
+    "localId": "85",
+    "name": "Hoothoot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnosis",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Kick Shot",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-86",
+    "localId": "86",
+    "name": "Machop",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Low Kick",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-87",
+    "localId": "87",
+    "name": "Magnemite",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Metal Sound",
+        "cost": [
+          "Metal"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Resonance",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If the Defending Pokémon is Confused, this attack does 20 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-88",
+    "localId": "88",
+    "name": "Marill",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rollout",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "If Marill is evolved from Azurill, this attack does 10 damage plus 20 more damage."
+      },
+      {
+        "name": "Splashing Turn",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "Switch Marill with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-89",
+    "localId": "89",
+    "name": "Meditite",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Detect",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Meditite during your opponent's next turn."
+      },
+      {
+        "name": "Meditate",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Does 10 damage plus 10 more damage for each damage counter on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-90",
+    "localId": "90",
+    "name": "Mime Jr.",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Mr. Mime from your hand onto Mime Jr. (this counts as evolving Mime Jr.) and remove all damage counters from Mime Jr."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mime",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck. Then, draw a number of cards equal to the number of cards in your opponent's hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-91",
+    "localId": "91",
+    "name": "Misdreavus",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Astonish",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 card from your opponent's hand without looking. Look at the card you chose, then have your opponent shuffle that card into his or her deck."
+      },
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-92",
+    "localId": "92",
+    "name": "Onix",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tunneling",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Choose up to 2 of your opponent's Benched Pokémon. This attack does 10 damage to each of them. (Don't apply Weakness and Resistance for Benched Pokémon.) Onix can't attack during your next turn."
+      },
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-93",
+    "localId": "93",
+    "name": "Piplup",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Water Splash",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-94",
+    "localId": "94",
+    "name": "Ponyta",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Flame Tail",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-95",
+    "localId": "95",
+    "name": "Rhyhorn",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Horn Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Take Down",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Rhyhorn does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-96",
+    "localId": "96",
+    "name": "Roselia",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Toxic Spikes",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Poisoned. If Roselia is evolved from Budew, this attack does 10 damage to the Defending Pokémon."
+      },
+      {
+        "name": "Sweet Spike",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon is now Asleep. Remove 2 damage counters from 1 of your Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-97",
+    "localId": "97",
+    "name": "Seedot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bide",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, if Seedot would be Knocked Out by damage from an attack, Seedot is not Knocked Out and its remaining HP becomes 10 instead."
+      },
+      {
+        "name": "Rollout",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-98",
+    "localId": "98",
+    "name": "Shinx",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spark",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-99",
+    "localId": "99",
+    "name": "Skorupi",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Pin Missile",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Flip 4 coins. This attack does 10 damage time the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-100",
+    "localId": "100",
+    "name": "Sneasel",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Slap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      },
+      {
+        "name": "Feint Attack",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-101",
+    "localId": "101",
+    "name": "Starly",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gust",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-102",
+    "localId": "102",
+    "name": "Stunky",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Severe Gas",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-103",
+    "localId": "103",
+    "name": "Turtwig",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-104",
+    "localId": "104",
+    "name": "Wurmple",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Needling Sting",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+      },
+      {
+        "name": "String Shot",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-105",
+    "localId": "105",
+    "name": "Double Full Heal",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-106",
+    "localId": "106",
+    "name": "Energy Restore",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideyuki Nakajima",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-107",
+    "localId": "107",
+    "name": "Energy Switch",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-108",
+    "localId": "108",
+    "name": "Night Pokémon Center",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-109",
+    "localId": "109",
+    "name": "PlusPower",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-110",
+    "localId": "110",
+    "name": "Poké Ball",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Shin-ichi Yoshikawa",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-111",
+    "localId": "111",
+    "name": "Pokédex HANDY910is",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-112",
+    "localId": "112",
+    "name": "Professor Rowan",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-113",
+    "localId": "113",
+    "name": "Rival",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-114",
+    "localId": "114",
+    "name": "Speed Stadium",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-115",
+    "localId": "115",
+    "name": "Super Scoop Up",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-116",
+    "localId": "116",
+    "name": "Warp Point",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-117",
+    "localId": "117",
+    "name": "Energy Search",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kai Ishikawa",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-118",
+    "localId": "118",
+    "name": "Potion",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Shin-ichi Yoshikawa",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-119",
+    "localId": "119",
+    "name": "Switch",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-120",
+    "localId": "120",
+    "name": "Empoleon",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Supreme Command",
+        "effect": "Once during your turn (before your attack), you may choose up to 2 cards from your opponent's hand without looking and put them face down next to the Defending Pokémon. (These cards are not in play or in your opponent's hand.) At the end of your opponent's next turn, return those cards to your opponent's hand. This power can't be used if Empoleon is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hydro Impact",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 80 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Empoleon can't attack during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-121",
+    "localId": "121",
+    "name": "Infernape",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 120,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Burning Head",
+        "effect": "Once during your turn (before your attack), you may look at the top 3 cards of your deck, choose 1 of them, and put it into your hand. Discard the other 2 cards. This power can't be used if Infernape is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Flare Up",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 150,
+        "effect": "Search your discard pile for 8 Fire Energy cards, show them to your opponent, and shuffle them into your deck. (This attack does nothing if you don't have 8 Fire Energy cards in your discard pile.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-122",
+    "localId": "122",
+    "name": "Torterra",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 160,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Forest Murmurs",
+        "effect": "Once during your turn (before your attack), if you have more Prize cards left than your opponent, you may choose 1 of your opponent's Benched Pokémon and switch it with 1 of the Defending Pokémon. This power can't be used if Torterra is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Vigorous Dash",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Torterra does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-123",
+    "localId": "123",
+    "name": "Grass Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-124",
+    "localId": "124",
+    "name": "Fire Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-125",
+    "localId": "125",
+    "name": "Water Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-126",
+    "localId": "126",
+    "name": "Lightning Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-127",
+    "localId": "127",
+    "name": "Psychic Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-128",
+    "localId": "128",
+    "name": "Fighting Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-129",
+    "localId": "129",
+    "name": "Darkness Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  },
+  {
+    "id": "dp1-130",
+    "localId": "130",
+    "name": "Metal Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "dp1",
+      "name": "Diamond & Pearl"
+    }
+  }
+]

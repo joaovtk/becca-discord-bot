@@ -1,0 +1,664 @@
+[
+  {
+    "id": "pop2-1",
+    "localId": "1",
+    "name": "Entei",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stomp",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage."
+      },
+      {
+        "name": "Fire Spin",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Discard 2 Basic Energy cards attached to Entei or this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-2",
+    "localId": "2",
+    "name": "Pidgeot",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Beating Wings",
+        "effect": "Once during your turn (before your attack), if Pidgeot is your Active Pokémon, you may shuffle 1 of your Benched Pokémon and all cards attached to it into your deck. This power can't be used if Pidgeot is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sharp Beak",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-3",
+    "localId": "3",
+    "name": "Raikou",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Roar",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any."
+      },
+      {
+        "name": "Thunder",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If tails, Raikou does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-4",
+    "localId": "4",
+    "name": "Suicune",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Mirror Coat",
+        "effect": "If Suicune is Burned or Poisoned by an opponent's attack (even if Suicune is Knocked Out), the Attacking Pokémon is now affected by the same Special Conditions (1 if there is only 1)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bubblebeam",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-5",
+    "localId": "5",
+    "name": "Tauros",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Does 10 damage plus 10 more damage for each damage counter on Tauros."
+      },
+      {
+        "name": "Take Down",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Tauros does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-6",
+    "localId": "6",
+    "name": "Venusaur",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wide Solarbeam",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 20 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Hard Plant",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Venusaur can't use Hard Plant during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-7",
+    "localId": "7",
+    "name": "Ivysaur",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Seed",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-8",
+    "localId": "8",
+    "name": "Mr. Briney's Compassion",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-9",
+    "localId": "9",
+    "name": "Multi Technical Machine 01",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Paralyzing Gaze",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "\"Big Mama\" Tagawa\"Big Mama\" Tagawa",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-10",
+    "localId": "10",
+    "name": "Pokémon Park",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Kazuo Yazawa",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-11",
+    "localId": "11",
+    "name": "TV Reporter",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-12",
+    "localId": "12",
+    "name": "Bulbasaur",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-13",
+    "localId": "13",
+    "name": "Cacnea",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sand Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-14",
+    "localId": "14",
+    "name": "Luvdisc",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Paralyzing Kiss",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If there are 2 Defending Pokémon in play, choose 1 of the Defending Pokémon. That Pokémon is now Paralyzed. (If there is only 1 Defending Pokémon, this attack does nothing.)"
+      },
+      {
+        "name": "Fast Stream",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Move 1 Energy card attached to the Defending Pokémon to the other Defending Pokémon. (Ignore this effect if your opponent has only 1 Defending Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-15",
+    "localId": "15",
+    "name": "Phanpy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Spin",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10×",
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      },
+      {
+        "name": "Body Slam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-16",
+    "localId": "16",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Thunder Jolt",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, Pikachu does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  },
+  {
+    "id": "pop2-17",
+    "localId": "17",
+    "name": "Celebi ex",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Time Reversal",
+        "effect": "Once during your turn, when you put Celebi ex from your hand onto your Bench, you may search your discard pile for a card, show it to your opponent, and put it on top of your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psychic Shield",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Prevent all effects of attacks, including damage, done to Celebi ex by your opponent's Pokémon-ex during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pop2",
+      "name": "POP Series 2"
+    }
+  }
+]

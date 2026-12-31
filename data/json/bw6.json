@@ -1,0 +1,5654 @@
+[
+  {
+    "id": "bw6-1",
+    "localId": "1",
+    "name": "Hoppip",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flail Around",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-2",
+    "localId": "2",
+    "name": "Skiploom",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bullet Seed",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Flip 4 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-3",
+    "localId": "3",
+    "name": "Jumpluff",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Leave It to the Wind",
+        "effect": "Once during your turn (before your attack), you may return this Pokémon and all cards attached to it to your hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Acrobatics",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Flip 2 coins. This attack does 30 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-4",
+    "localId": "4",
+    "name": "Yanma",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Whirlwind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-5",
+    "localId": "5",
+    "name": "Yanmega",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Agility",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn."
+      },
+      {
+        "name": "Cutting Wind",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-6",
+    "localId": "6",
+    "name": "Wurmple",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sleep Poison",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep and Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-7",
+    "localId": "7",
+    "name": "Silcoon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Harden",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, if this Pokémon would be damaged by an attack, prevent that attack's damage done to this Pokémon if that damage is 60 or less."
+      },
+      {
+        "name": "Bug Bite",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-8",
+    "localId": "8",
+    "name": "Beautifly",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Triple Energy",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Search your deck for 3 different types of basic Energy cards and attach them to your Pokémon in any way you like. Shuffle your deck afterward."
+      },
+      {
+        "name": "Drainpour",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Heal 40 damage from each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-9",
+    "localId": "9",
+    "name": "Cascoon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tangle Drag",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Switch 1 of your opponent's Benched Pokémon with the Defending Pokémon."
+      },
+      {
+        "name": "Spiral Drain",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Heal 20 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "match",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-10",
+    "localId": "10",
+    "name": "Nincada",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dig",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-11",
+    "localId": "11",
+    "name": "Ninjask",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Cast-off Shell",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon, you may search your deck for Shedinja and put it onto your Bench. Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Night Slash",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-12",
+    "localId": "12",
+    "name": "Roselia",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Whip",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      },
+      {
+        "name": "Relaxing Fragrance",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Heal 30 damage and remove all Special Conditions from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-13",
+    "localId": "13",
+    "name": "Roselia",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Needling Sting",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-14",
+    "localId": "14",
+    "name": "Roserade",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crosswise Whip",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "Flip 4 coins. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Poison Point",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-15",
+    "localId": "15",
+    "name": "Roserade",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Le Parfum",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon, you may search your deck for any card and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Squeeze",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage and the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-16",
+    "localId": "16",
+    "name": "Maractus",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stun Needle",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Reinforced Needle",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "If this Pokémon has a Pokémon Tool card attached to it, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "sui",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-17",
+    "localId": "17",
+    "name": "Foongus",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Spin",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-18",
+    "localId": "18",
+    "name": "Vulpix",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Singe",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-19",
+    "localId": "19",
+    "name": "Ninetales",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Bright Look",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon, you may switch 1 of your opponent’s Benched Pokémon with his or her Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hexed Flame",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": "Does 50 more damage for each Special Condition affecting the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-20",
+    "localId": "20",
+    "name": "Magmar",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Magma Punch",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-21",
+    "localId": "21",
+    "name": "Magmortar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flame Screen",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 40,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Flamethrower",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-22",
+    "localId": "22",
+    "name": "Ho-Oh-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 160,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Rebirth",
+        "effect": "Once during your turn (before your attack), if this Pokémon is in your discard pile, you may flip a coin. If heads, put this Pokémon onto your Bench and attach 3 different types of basic Energy cards from your discard pile to this Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rainbow Burn",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 20 more damage for each different type of basic Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-23",
+    "localId": "23",
+    "name": "Magikarp",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Soggy Rush",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin until you get tails. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-24",
+    "localId": "24",
+    "name": "Gyarados",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sharp Fang",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      },
+      {
+        "name": "Swing Around",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip 2 coins. This attack does 30 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-25",
+    "localId": "25",
+    "name": "Wailmer",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lullaby",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-26",
+    "localId": "26",
+    "name": "Wailord",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 200,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Cannon",
+        "cost": [
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, this attack does 30 damage times the amount of Water Energy attached to this Pokémon."
+      },
+      {
+        "name": "Giant Wave",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This Pokémon can't use Giant Wave during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "match",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-27",
+    "localId": "27",
+    "name": "Feebas",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Add-a-Dash",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Flip 2 coins. For each heads, draw a card."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-28",
+    "localId": "28",
+    "name": "Milotic",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Clear Search",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Search your deck for any 3 cards and put them into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Water Pulse",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-29",
+    "localId": "29",
+    "name": "Spheal",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Unstoppable Roll",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip 2 coins. If both of them are heads, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-30",
+    "localId": "30",
+    "name": "Sealeo",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ice Ball",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Aurora Beam",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-31",
+    "localId": "31",
+    "name": "Walrein",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Aurora Beam",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      },
+      {
+        "name": "Ice Entomb",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Defending Pokémon is now Paralyzed. This Pokémon can't use Ice Entomb during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-32",
+    "localId": "32",
+    "name": "Buizel",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wave Splash",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-33",
+    "localId": "33",
+    "name": "Floatzel",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wave Splash",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Waterfall",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-34",
+    "localId": "34",
+    "name": "Tympole",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bubble",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-35",
+    "localId": "35",
+    "name": "Palpitoad",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Supersonic",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Hyper Voice",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-36",
+    "localId": "36",
+    "name": "Seismitoad",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Echoed Voice",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "During your next turn, this Pokémon's Echoed Voice attack does 50 more damage (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Drain Punch",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Heal 20 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-37",
+    "localId": "37",
+    "name": "Alomomola",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mysterious Beam",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Double Slap",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip 2 coins. This attack does 50 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-38",
+    "localId": "38",
+    "name": "Mareep",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cotton Guard",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Thunder Jolt",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this Pokémon does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-39",
+    "localId": "39",
+    "name": "Flaaffy",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cotton Guard",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Power Gem",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-40",
+    "localId": "40",
+    "name": "Ampharos",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Electromagnetic Wall",
+        "effect": "As long as this Pokémon is your Active Pokémon, whenever your opponent attaches an Energy from his or her hand to 1 of his or her Pokémon, put 3 damage counters on that Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Electrobullet",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-41",
+    "localId": "41",
+    "name": "Electrike",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-42",
+    "localId": "42",
+    "name": "Electrike",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Turn",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-43",
+    "localId": "43",
+    "name": "Manectric",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Crush",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Does 20 damage times the amount of Energy attached to all of your opponent's Pokémon."
+      },
+      {
+        "name": "Flash Impact",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Does 20 damage to 1 of your Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-44",
+    "localId": "44",
+    "name": "Manectric",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Assist",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Attach 2 basic Energy cards from your discard pile to 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-45",
+    "localId": "45",
+    "name": "Emolga",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for 2 Basic Pokémon and put them onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Static Shock",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-46",
+    "localId": "46",
+    "name": "Mew-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 120,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Versatile",
+        "effect": "This Pokémon can use the attacks of any Pokémon in play (both yours and your opponent’s). (You still need the necessary Energy to use each attack.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Replace",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Move as many Energy attached to your Pokémon to your other Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-47",
+    "localId": "47",
+    "name": "Dustox",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hazardous Scales",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep, Burned, and Poisoned."
+      },
+      {
+        "name": "Aerial Ace",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-48",
+    "localId": "48",
+    "name": "Shedinja",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Empty Shell",
+        "effect": "If this Pokémon is Knocked Out, your opponent can’t take any Prize cards for it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Cursed Drop",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 3 damage counters on your opponent's Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-49",
+    "localId": "49",
+    "name": "Drifloon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sneaky Placement",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 1 damage counter on 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-50",
+    "localId": "50",
+    "name": "Drifloon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Gust",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-51",
+    "localId": "51",
+    "name": "Drifblim",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shadow Steal",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Does 50 damage times the number of Special Energy cards in your opponent's discard pile."
+      },
+      {
+        "name": "Plentiful Placement",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put 4 damage counters on 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-52",
+    "localId": "52",
+    "name": "Sigilyph",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Safeguard",
+        "effect": "Prevent all effects of attacks, including damage, done to this Pokémon by Pokémon-EX."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psychic",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Does 10 more damage for each Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-53",
+    "localId": "53",
+    "name": "Trubbish",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Poison Gas",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-54",
+    "localId": "54",
+    "name": "Garbodor",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Garbotoxin",
+        "effect": "If this Pokémon has a Pokémon Tool card attached to it, each Pokémon in play, in each player’s hand, and in each player’s discard pile has no Abilities (except for Garbotoxin)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sludge Toss",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-55",
+    "localId": "55",
+    "name": "Gothita",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Future Sight",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Look at the top 5 cards of your deck and put them back on top of your deck in any order."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-56",
+    "localId": "56",
+    "name": "Gothorita",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnoblast",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Mind Shock",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-57",
+    "localId": "57",
+    "name": "Gothitelle",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Doom Decree",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip 2 coins. If both of them are heads, the Defending Pokémon is Knocked Out."
+      },
+      {
+        "name": "Black Magic",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Does 20 more damage for each of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-58",
+    "localId": "58",
+    "name": "Golett",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Nap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Heal 40 damage from this Pokémon."
+      },
+      {
+        "name": "Pound",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-59",
+    "localId": "59",
+    "name": "Golurk",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Devolution Punch",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Devolve the Defending Pokémon and put the highest Stage Evolution card on it into your opponent's hand."
+      },
+      {
+        "name": "Ghost Hammer",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "During your opponent's next turn, this Pokémon has no Weakness."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-60",
+    "localId": "60",
+    "name": "Cubone",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Beat",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-61",
+    "localId": "61",
+    "name": "Marowak",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bone Lock",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Vortex Chop",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "If the Defending Pokémon has any Resistance, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-62",
+    "localId": "62",
+    "name": "Nosepass",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rock Throw",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-63",
+    "localId": "63",
+    "name": "Baltoy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spinning Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Reverse Spin",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent shuffles his or her hand into his or her deck and draws 4 cards."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-64",
+    "localId": "64",
+    "name": "Claydol",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rapid Spin",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon. Then, your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Rock Smash",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-65",
+    "localId": "65",
+    "name": "Roggenrola",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stone Edge",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      },
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-66",
+    "localId": "66",
+    "name": "Boldore",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rock Cannon",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin until you get tails. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Earthquake",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-67",
+    "localId": "67",
+    "name": "Gigalith",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Revenge Cannon",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Does 10 more damage for each damage counter on each of your Benched Pokémon."
+      },
+      {
+        "name": "Reckless Charge",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This Pokémon does 40 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-68",
+    "localId": "68",
+    "name": "Throh",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Squeeze",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage and the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Superpower",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "You may do 20 more damage. If you do, this Pokémon does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-69",
+    "localId": "69",
+    "name": "Sawk",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Defensive Stance",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Heal 30 damage from this Pokémon. Switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Karate Chop",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Does 70 damage minus 10 damage for each damage counter on this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-70",
+    "localId": "70",
+    "name": "Stunfisk",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Muddy Water",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Rumble",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "HiRON",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-71",
+    "localId": "71",
+    "name": "Terrakion-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rock Tumble",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "This attack's damage isn't affected by Resistance."
+      },
+      {
+        "name": "Pump-up Smash",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Attach 2 basic Energy cards from your hand to your Benched Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-72",
+    "localId": "72",
+    "name": "Murkrow",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-73",
+    "localId": "73",
+    "name": "Honchkrow",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Whirlwind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "You may have your opponent switch the Defending Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Diving Swipe",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Discard a random card from your opponent's hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-74",
+    "localId": "74",
+    "name": "Houndour",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Darkness Fang",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-75",
+    "localId": "75",
+    "name": "Houndoom",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Fire Fang",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "The Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-76",
+    "localId": "76",
+    "name": "Stunky",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Acid Spray",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-77",
+    "localId": "77",
+    "name": "Skuntank",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smogscreen",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Poisoned. If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      },
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-78",
+    "localId": "78",
+    "name": "Aron",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Take Down",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "This Pokémon does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-79",
+    "localId": "79",
+    "name": "Lairon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Metal Claw",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Wreak Havoc",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin until you get tails. For each heads, discard the top card of your opponent's deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-80",
+    "localId": "80",
+    "name": "Aggron",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Toppling Wind",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon, you may discard the top 3 cards of your opponent’s deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Giga Horn",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Flip 2 coins. If both of them are tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-81",
+    "localId": "81",
+    "name": "Registeel-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Triple Laser",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to 3 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Protect Charge",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-82",
+    "localId": "82",
+    "name": "Probopass",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Magnetic Lines",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "You may move an Energy attached to the Defending Pokémon to 1 of your opponent's Benched Pokémon."
+      },
+      {
+        "name": "Heavy Nose",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "If the Defending Pokémon already has any damage counters on it, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "match",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-83",
+    "localId": "83",
+    "name": "Durant",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pull Out",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put a card from your discard pile on top of your deck."
+      },
+      {
+        "name": "Iron Head",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin until you get tails. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-84",
+    "localId": "84",
+    "name": "Altaria",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Fight Song",
+        "effect": "Your Dragon Pokémon’s attacks do 20 more damage to the Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Glide",
+        "cost": [
+          "Water",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "HiRON",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-85",
+    "localId": "85",
+    "name": "Rayquaza-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 170,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Celestial Roar",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon."
+      },
+      {
+        "name": "Dragon Burst",
+        "cost": [
+          "Fire",
+          "Lightning"
+        ],
+        "damage": 60,
+        "effect": "Discard all basic Fire Energy or all basic Lightning Energy attached to this Pokémon. This attack does 60 damage times the number of Energy cards you discarded."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-86",
+    "localId": "86",
+    "name": "Gible",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Water",
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-87",
+    "localId": "87",
+    "name": "Gible",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sand-Attack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      },
+      {
+        "name": "Knock Away",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-88",
+    "localId": "88",
+    "name": "Gabite",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Shred",
+        "cost": [
+          "Water",
+          "Fighting"
+        ],
+        "damage": 40,
+        "effect": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-89",
+    "localId": "89",
+    "name": "Gabite",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Dragon Call",
+        "effect": "Once during your turn (before your attack), you may search your deck for a Dragon Pokémon, reveal it, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dragonslice",
+        "cost": [
+          "Water",
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-90",
+    "localId": "90",
+    "name": "Garchomp",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mach Cut",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 60,
+        "effect": "Discard a Special Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Dragonblade",
+        "cost": [
+          "Water",
+          "Fighting"
+        ],
+        "damage": 100,
+        "effect": "Discard the top 2 cards of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-91",
+    "localId": "91",
+    "name": "Garchomp",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Jet Headbutt",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      },
+      {
+        "name": "Sand Tomb",
+        "cost": [
+          "Water",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-92",
+    "localId": "92",
+    "name": "Giratina-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shred",
+        "cost": [
+          "Grass",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+      },
+      {
+        "name": "Dragon Pulse",
+        "cost": [
+          "Grass",
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard the top 3 cards of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-93",
+    "localId": "93",
+    "name": "Deino",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Deep Growl",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Power Breath",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-94",
+    "localId": "94",
+    "name": "Deino",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Guard Press",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 10 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-95",
+    "localId": "95",
+    "name": "Zweilous",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crunch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Psychic",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-96",
+    "localId": "96",
+    "name": "Zweilous",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Draw In",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach 2 Darkness Energy cards from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Dragon Headbutt",
+        "cost": [
+          "Psychic",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-97",
+    "localId": "97",
+    "name": "Hydreigon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Dark Trance",
+        "effect": "As often as you like during your turn (before your attack), you may move a Darkness Energy attached to 1 of your Pokémon to another of your Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dragonblast",
+        "cost": [
+          "Psychic",
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 140,
+        "effect": "Discard 2 Darkness Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-98",
+    "localId": "98",
+    "name": "Hydreigon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Consume",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Heal from this Pokémon the same amount of damage you did to the Defending Pokémon."
+      },
+      {
+        "name": "Destructor Beam",
+        "cost": [
+          "Psychic",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-99",
+    "localId": "99",
+    "name": "Aipom",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Hit",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-100",
+    "localId": "100",
+    "name": "Ambipom",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Hit",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      },
+      {
+        "name": "Hand Fling",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Does 10 damage times the number of cards in your hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-101",
+    "localId": "101",
+    "name": "Slakoth",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smack 'n' Slack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "This Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-102",
+    "localId": "102",
+    "name": "Vigoroth",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ambush",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-103",
+    "localId": "103",
+    "name": "Slaking",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Unobservant",
+        "effect": "If your opponent’s Active Pokémon is a Basic Pokémon, this Pokémon can’t attack."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crushing Blow",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-104",
+    "localId": "104",
+    "name": "Swablu",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sing",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-105",
+    "localId": "105",
+    "name": "Swablu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-106",
+    "localId": "106",
+    "name": "Bidoof",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bang Heads",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Both this Pokémon and the Defending Pokémon are now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "match",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-107",
+    "localId": "107",
+    "name": "Bibarel",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amnesia",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+      },
+      {
+        "name": "Tumbling Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Both this Pokémon and the Defending Pokémon are now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-108",
+    "localId": "108",
+    "name": "Audino",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wake-up Beam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Remove all Special Conditions from the Defending Pokémon."
+      },
+      {
+        "name": "Drain Slap",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Heal 30 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-109",
+    "localId": "109",
+    "name": "Minccino",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Reckless Charge",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "This Pokémon does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-110",
+    "localId": "110",
+    "name": "Bouffalant",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Bouffer",
+        "effect": "Any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Gold Breaker",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "If the Defending Pokémon is a Pokémon-EX, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-111",
+    "localId": "111",
+    "name": "Rufflet",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Chirp",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for 2 Pokémon with Fighting Resistance, reveal them, and put them into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Sharp Beak",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-112",
+    "localId": "112",
+    "name": "Braviary",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Fury Attack",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip 3 coins. This attack does 50 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-113",
+    "localId": "113",
+    "name": "Devolution Spray",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-114",
+    "localId": "114",
+    "name": "Giant Cape",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-115",
+    "localId": "115",
+    "name": "Rescue Scarf",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-116",
+    "localId": "116",
+    "name": "Tool Scrapper",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-117",
+    "localId": "117",
+    "name": "Blend Energy Grass Fire Psychic Darkness",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-118",
+    "localId": "118",
+    "name": "Blend Energy Water Lightning Fighting Metal",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-119",
+    "localId": "119",
+    "name": "Ho-Oh-EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 160,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Rebirth",
+        "effect": "Once during your turn (before your attack), if this Pokémon is in your discard pile, you may flip a coin. If heads, put this Pokémon onto your Bench and attach 3 different types of basic Energy cards from your discard pile to this Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rainbow Burn",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 20 more damage for each different type of basic Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-120",
+    "localId": "120",
+    "name": "Mew-EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 120,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Versatile",
+        "effect": "This Pokémon can use the attacks of any Pokémon in play (both yours and your opponent’s). (You still need the necessary Energy to use each attack.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Replace",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Move as many Energy attached to your Pokémon to your other Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-121",
+    "localId": "121",
+    "name": "Terrakion-EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rock Tumble",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "This attack's damage isn't affected by Resistance."
+      },
+      {
+        "name": "Pump-up Smash",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Attach 2 basic Energy cards from your hand to your Benched Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-122",
+    "localId": "122",
+    "name": "Registeel-EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Triple Laser",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to 3 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Protect Charge",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-123",
+    "localId": "123",
+    "name": "Rayquaza-EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 170,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Celestial Roar",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon."
+      },
+      {
+        "name": "Dragon Burst",
+        "cost": [
+          "Fire",
+          "Lightning"
+        ],
+        "damage": 60,
+        "effect": "Discard all basic Fire Energy or all basic Lightning Energy attached to this Pokémon. This attack does 60 damage times the number of Energy cards you discarded."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-124",
+    "localId": "124",
+    "name": "Giratina-EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shred",
+        "cost": [
+          "Grass",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+      },
+      {
+        "name": "Dragon Pulse",
+        "cost": [
+          "Grass",
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard the top 3 cards of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-125",
+    "localId": "125",
+    "name": "Serperior",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Royal Heal",
+        "effect": "At any time between turns, heal 10 damage from each of your Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leaf Tornado",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Move as many Grass Energy attached to your Pokémon to your other Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-126",
+    "localId": "126",
+    "name": "Reuniclus",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Damage Swap",
+        "effect": "As often as you like during your turn (before your attack), you may move 1 damage counter from 1 of your Pokémon to another of your Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psywave",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 30,
+        "effect": "Does 10 more damage for each Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-127",
+    "localId": "127",
+    "name": "Krookodile",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dark Clamp",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Bombast",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Does 40 damage times the number of Prize cards you have taken."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  },
+  {
+    "id": "bw6-128",
+    "localId": "128",
+    "name": "Rayquaza",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dragon Pulse",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 40,
+        "effect": "Discard the top 2 cards of your deck."
+      },
+      {
+        "name": "Shred",
+        "cost": [
+          "Fire",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bw6",
+      "name": "Dragons Exalted"
+    }
+  }
+]

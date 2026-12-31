@@ -1,0 +1,874 @@
+[
+  {
+    "id": "dv1-1",
+    "localId": "1",
+    "name": "Dratini",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wrap",
+        "cost": [
+          "Grass",
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-2",
+    "localId": "2",
+    "name": "Dratini",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnotic Gaze",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Tail Whap",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-3",
+    "localId": "3",
+    "name": "Dragonair",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Whap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Dragon Pulse",
+        "cost": [
+          "Grass",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Discard the top card of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-4",
+    "localId": "4",
+    "name": "Dragonair",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Healing Melody",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Heal 10 damage from each of your Pokémon."
+      },
+      {
+        "name": "Slam",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-5",
+    "localId": "5",
+    "name": "Dragonite",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Hurricane Tail",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip 4 coins. This attack does 60 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-6",
+    "localId": "6",
+    "name": "Bagon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Fire",
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-7",
+    "localId": "7",
+    "name": "Shelgon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Knock Away",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      },
+      {
+        "name": "Rollout",
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-8",
+    "localId": "8",
+    "name": "Salamence",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Scornful Storm",
+        "effect": "Once during your turn (before your attack), you may have your opponent discard cards from his or her hand until he or she has 4 cards left in his or her hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shred",
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "BERUBURI",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-9",
+    "localId": "9",
+    "name": "Latias",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Assist",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach a basic Energy card from your discard pile to 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Sky Heal",
+        "cost": [
+          "Fire",
+          "Psychic"
+        ],
+        "damage": 40,
+        "effect": "If Latios is on your Bench, heal 20 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-10",
+    "localId": "10",
+    "name": "Latios",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sky Blade",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "If Latias is on your Bench, this attack does 20 more damage."
+      },
+      {
+        "name": "Speed Wing",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-11",
+    "localId": "11",
+    "name": "Rayquaza",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dragon Pulse",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 40,
+        "effect": "Discard the top 2 cards of your deck."
+      },
+      {
+        "name": "Shred",
+        "cost": [
+          "Fire",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-12",
+    "localId": "12",
+    "name": "Axew",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Signs of Evolution",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, search your deck for Fraxure, reveal it, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Scratch",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-13",
+    "localId": "13",
+    "name": "Axew",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lunge",
+        "cost": [
+          "Fighting",
+          "Metal"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-14",
+    "localId": "14",
+    "name": "Fraxure",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Grit",
+        "effect": "If this Pokémon is affected by a Special Condition, each of its attacks does 40 more damage (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Fighting",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-15",
+    "localId": "15",
+    "name": "Fraxure",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Sharp Fang",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "match",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-16",
+    "localId": "16",
+    "name": "Haxorus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Axe Slugger",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "If the Defending Pokémon is a Colorless Pokémon, this attack does 60 more damage."
+      },
+      {
+        "name": "Dragon Pulse",
+        "cost": [
+          "Fighting",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard the top card of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-17",
+    "localId": "17",
+    "name": "Druddigon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tight Jaw",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Dragon Tail",
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Flip 2 coins. This attack does 80 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-18",
+    "localId": "18",
+    "name": "Exp. Share",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-19",
+    "localId": "19",
+    "name": "First Ticket",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-20",
+    "localId": "20",
+    "name": "Super Rod",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  },
+  {
+    "id": "dv1-21",
+    "localId": "21",
+    "name": "Kyurem",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      },
+      {
+        "name": "Blizzard",
+        "cost": [
+          "Water",
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dv1",
+      "name": "Dragon Vault"
+    }
+  }
+]

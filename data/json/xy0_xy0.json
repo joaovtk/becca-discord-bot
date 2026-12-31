@@ -1,0 +1,1563 @@
+[
+  {
+    "id": "xy0-1",
+    "localId": "1",
+    "name": "Weedle",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "String Shot",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-2",
+    "localId": "2",
+    "name": "Pansage",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-3",
+    "localId": "3",
+    "name": "Chespin",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vine Whip",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Seed Bomb",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-4",
+    "localId": "4",
+    "name": "Quilladin",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leech Seed",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Heal 10 damage from this Pokémon."
+      },
+      {
+        "name": "Needle Arm",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-5",
+    "localId": "5",
+    "name": "Chesnaught",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Needle Arm",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Tumbling Attack",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "effect": "Flip a coin. If heads, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-6",
+    "localId": "6",
+    "name": "Slugma",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Combustion",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-7",
+    "localId": "7",
+    "name": "Pansear",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-8",
+    "localId": "8",
+    "name": "Fennekin",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Live Coal",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-9",
+    "localId": "9",
+    "name": "Braixen",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Firebreathing",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      },
+      {
+        "name": "Flame Tail",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-10",
+    "localId": "10",
+    "name": "Delphox",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Will-O-Wisp",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Fire Blast",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-11",
+    "localId": "11",
+    "name": "Panpour",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-12",
+    "localId": "12",
+    "name": "Froakie",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Water Drip",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-13",
+    "localId": "13",
+    "name": "Frogadier",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Drip",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Aqua Wave",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "Flip 2 coins. This attack does 20 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-14",
+    "localId": "14",
+    "name": "Greninja",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mat Block",
+        "cost": [
+          "Water"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, discard an Energy attached to your opponent's Active Pokémon."
+      },
+      {
+        "name": "Aqua Edge",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-15",
+    "localId": "15",
+    "name": "Clauncher",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-16",
+    "localId": "16",
+    "name": "Poochyena",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-17",
+    "localId": "17",
+    "name": "Mightyena",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hard Bite",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-18",
+    "localId": "18",
+    "name": "Inkay",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-19",
+    "localId": "19",
+    "name": "Pawniard",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pierce",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Cut",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-20",
+    "localId": "20",
+    "name": "Bisharp",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wicked Jab",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Metal Claw",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-21",
+    "localId": "21",
+    "name": "Honedge",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Continuous Slash",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "30x",
+        "effect": "Flip a coin until you get tails. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-22",
+    "localId": "22",
+    "name": "Snubbull",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-23",
+    "localId": "23",
+    "name": "Granbull",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Double Stomp",
+        "cost": [
+          "Fairy",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip 2 coins. This attack does 20 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-24",
+    "localId": "24",
+    "name": "Swirlix",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Draining Kiss",
+        "cost": [
+          "Fairy"
+        ],
+        "damage": 10,
+        "effect": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-25",
+    "localId": "25",
+    "name": "Farfetch'd",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-26",
+    "localId": "26",
+    "name": "Snorlax",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rock Smash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      },
+      {
+        "name": "Strength",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-27",
+    "localId": "27",
+    "name": "Miltank",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sitdown Splash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-28",
+    "localId": "28",
+    "name": "Skitty",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Jump On",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-29",
+    "localId": "29",
+    "name": "Bidoof",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rollout",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-30",
+    "localId": "30",
+    "name": "Bunnelby",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-31",
+    "localId": "31",
+    "name": "Fletchling",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Razor Wind",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-32",
+    "localId": "32",
+    "name": "Furfrou",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tight Jaw",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Sharp Fang",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-33",
+    "localId": "33",
+    "name": "Furfrou",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tight Jaw",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Sharp Fang",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-34",
+    "localId": "34",
+    "name": "Crushing Hammer",
+    "rarity": "None",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-35",
+    "localId": "35",
+    "name": "Poké Ball",
+    "rarity": "None",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-36",
+    "localId": "36",
+    "name": "Pokémon Catcher",
+    "rarity": "None",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-37",
+    "localId": "37",
+    "name": "Potion",
+    "rarity": "None",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-38",
+    "localId": "38",
+    "name": "Switch",
+    "rarity": "None",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  },
+  {
+    "id": "xy0-39",
+    "localId": "39",
+    "name": "Tierno",
+    "rarity": "None",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy0",
+      "name": "Kalos Starter Set"
+    }
+  }
+]

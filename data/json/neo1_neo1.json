@@ -1,0 +1,4277 @@
+[
+  {
+    "id": "neo1-1",
+    "localId": "1",
+    "name": "Ampharos",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gigaspark",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed and this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-2",
+    "localId": "2",
+    "name": "Azumarill",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Bubble Shower",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed and this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-3",
+    "localId": "3",
+    "name": "Bellossom",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sweet Nectar",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, remove all damage counters from 1 of your Pokémon."
+      },
+      {
+        "name": "Flower Dance",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "30x",
+        "effect": "Does 30 damage times the number of cards with Bellossom in their names that you have in play (including this one)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-4",
+    "localId": "4",
+    "name": "Feraligatr",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Berserk",
+        "effect": "When you play Feraligatr from your hand, flip a coin. If heads, discard the top 5 cards from your opponent's deck. If tails, discard the top 5 cards from your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Chomp",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "50+",
+        "effect": "Flip a number of coins equal to the number of damage counters on Feraligatr. This attack does 50 damage plus 10 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-5",
+    "localId": "5",
+    "name": "Feraligatr",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Downpour",
+        "effect": "As often as you like during your turn (before your attack, you may discard a -Energy card from your hand. This power can´t be used if Feligatr is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Riptide",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "10+",
+        "effect": "Does 10 damage plus 10 damage times the number of Energy cards in your discard pile. Then, shuffle all Energy cards from your discard pile into your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-6",
+    "localId": "6",
+    "name": "Heracross",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Final Blow",
+        "effect": "If Heracross's remaining HP are 20 or less, you may make its Megahorn attack's base damage 120 instead of 60. This power can't be used if Heracross is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Megahorn",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-7",
+    "localId": "7",
+    "name": "Jumpluff",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sleep Powder",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Leech Seed",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "If this attack damages the Defending Pokémon (after applying Weakness and Resistance), remove 1 damage counter from Jumpluff, if it has any."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-8",
+    "localId": "8",
+    "name": "Kingdra",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Agility",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Kingdra."
+      },
+      {
+        "name": "Dragon Tornado",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 50,
+        "effect": "If this attack doesn't Knock Out the Defending Pokémon, and if there are any Pokémon on your opponent's Bench, choose 1 of them and switch it with the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-9",
+    "localId": "9",
+    "name": "Lugia",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Elemental Blast",
+        "cost": [
+          "Fire",
+          "Water",
+          "Lightning"
+        ],
+        "damage": 90,
+        "effect": "Discard a Energy card, a Energy card, and a Energy card attached to Lugia in order to use this attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Hironobu Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-10",
+    "localId": "10",
+    "name": "Meganium",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Herbal Scent",
+        "effect": "When you play Meganium from your hand, you may flip a coin. If heads, remove all damage counters from all Grass Pokémon in play."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Body Slam",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-11",
+    "localId": "11",
+    "name": "Meganium",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Wild Growth",
+        "effect": "As long as Meganium is in play, each Grass Energy card attached to your Grass Pokémon instead provides GrassGrass. This power stops working while Meganium is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Soothing Scent",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": 40,
+        "effect": "The Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-12",
+    "localId": "12",
+    "name": "Pichu",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zzzap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Does 20 damage to each Pokémon in play that has a Pokémon Power. Don't apply Weakness and Resistance."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-13",
+    "localId": "13",
+    "name": "Skarmory",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Claw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      },
+      {
+        "name": "Steel Wing",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, all damage done by attacks to Skarmory during your opponent's next turn is reduced by 20 (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-14",
+    "localId": "14",
+    "name": "Slowking",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Mind Games",
+        "effect": "Whenever your opponent plays a Trainer card, you may flip a coin. If heads, that card does nothing. Put it on top of your opponent's deck. This power can't be used if Slowking is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mind Blast",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage and the Defending Pokémon is now Confused. If tails, this attack does 20 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-15",
+    "localId": "15",
+    "name": "Steelix",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Tail Crush",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "Flip a coin. If heads, this attack does 30 damage plus 20 more damage; if tails, this attack does 30 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-16",
+    "localId": "16",
+    "name": "Togetic",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Super Metronome",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, choose an attack of 1 of your opponent's Pokémon. Super Metronome copies that attack except for its Energy cost. (You must still do anything else in order to use that attack.) (No matter what type the Defending Pokémon is, Togetic's type is still .) Togetic performs that attack. (Togetic can make that attack even if it does not have the appropriate number or type of Energy attached to it necessary to make the attack.)"
+      },
+      {
+        "name": "Fly",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Togetic; if tails, this attack does nothing (not even damage)."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-17",
+    "localId": "17",
+    "name": "Typhlosion",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Fire Recharge",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, attach a Fire Energy card from your discard pile to 1 of your Fire Pokémon. This power can't be used if Typhlosion is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Flame Burst",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "60+",
+        "effect": "Flip a coin. If heads, this attack does 60 damage plus 20 more damage and does 20 damage to Typhlosion. If tails, this attack does 60 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin-ichi Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-18",
+    "localId": "18",
+    "name": "Typhlosion",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Fire Boost",
+        "effect": "When you play Typhlosion from your hand, you may flip a coin. If heads, search your deck for up to 4 Fire Energy cards and attach them to Typhlosion. Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Flame Wheel",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": 80,
+        "effect": "Discard 3 Energy cards attached to Typhlosion in order to use this attack. Do 20 damage to each Benched Pokémon (yours and your opponent's). (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-19",
+    "localId": "19",
+    "name": "Metal Energy",
+    "rarity": "Rare",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Milky Isobe",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-20",
+    "localId": "20",
+    "name": "Cleffa",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Eeeeeeek",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck, then draw 7 cards."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-21",
+    "localId": "21",
+    "name": "Donphan",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flail",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10x",
+        "effect": "Does 10 damage times the number of damage counters on Donphan."
+      },
+      {
+        "name": "Rapid Spin",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 50,
+        "effect": "If your opponent has any Benched Pokémon, he or she chooses 1 of them and switches it with his or her Active Pokémon, then, if you have any Benched Pokémon, you switch 1 of them with your Active Pokémon. (Do the damage before switching the Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-22",
+    "localId": "22",
+    "name": "Elekid",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Playful Punch",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, do 20 damage to your opponent's Active Pokémon. (Apply Weakness and Resistance.) Either way, this ends your turn. This power can't be used if Elekid is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-23",
+    "localId": "23",
+    "name": "Magby",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sputter",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "All Pokémon Powers stop working until the end of your next turn."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-24",
+    "localId": "24",
+    "name": "Murkrow",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mean Look",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon can't retreat as long as Murkrow remains your Active Pokémon. (Benching or evolving either Pokémon ends this effect.)"
+      },
+      {
+        "name": "Feint Attack",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. This attack's damage isn't affected by Weakness, Resistance, Pokémon Powers, or any other effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Shin-ichi Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-25",
+    "localId": "25",
+    "name": "Sneasel",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      },
+      {
+        "name": "Beat Up",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "20x",
+        "effect": "Flip a coin for each of your Pokémon in play (including this one). This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-26",
+    "localId": "26",
+    "name": "Aipom",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pilfer",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Shuffle Aipom and all cards attached to it into your deck. Flip a coin. If heads, shuffle a card from your discard pile into your deck."
+      },
+      {
+        "name": "Tail Rap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Hironobu Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-27",
+    "localId": "27",
+    "name": "Ariados",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spider Web",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon can't retreat. (Benching or evolving that Pokémon ends this effect.)"
+      },
+      {
+        "name": "Poison Bite",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "If this attack damages the Defending Pokémon, the Defending Pokémon is now Poisoned and you remove a number of damage counters from Ariados equal to half that damage (rounded up to the nearest 10). If Ariados has fewer damage counters than that, remove all of them."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-28",
+    "localId": "28",
+    "name": "Bayleef",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poisonpowder",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Pollen Shield",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "During your opponent's next turn, Bayleef can't become Asleep, Confused, Paralyzed, or Poisoned. (All other effects of attacks, Pokémon Powers, and Trainer cards still happen.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-29",
+    "localId": "29",
+    "name": "Bayleef",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sweet Scent",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads and if any of your Pokémon have any damage counters on them, then remove 2 damage counters from 1 of them (or 1 if it only has 1). If tails and if any of your opponent's Pokémon have any damage counters on them, choose 1 of them and remove 2 damage counters from it (or 1 if it only has 1)."
+      },
+      {
+        "name": "Double Razor Leaf",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": "40x",
+        "effect": "Flip 2 coins. This attack does 40 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-30",
+    "localId": "30",
+    "name": "Clefairy",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Doubleslap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      },
+      {
+        "name": "Squaredance",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a number of coins equal to the total number of Pokémon in play. For each heads, you may search your deck for a basic Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-31",
+    "localId": "31",
+    "name": "Croconaw",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Screech",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Until the end of your next turn, if an attack damages the Defending Pokémon (after applying Weakness and Resistance), that attack does 20 more damage to the Defending Pokémon."
+      },
+      {
+        "name": "Jaw Clamp",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Until the end of your opponent's next turn, as long as Croconaw is your Active Pokémon, the Defending Pokémon can't retreat, and if the effect of an attack, Pokémon Power, or Trainer card would change that player's Active Pokémon, that part of the effect does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-32",
+    "localId": "32",
+    "name": "Croconaw",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Sweep Away",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Discard the top 3 cards from your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-33",
+    "localId": "33",
+    "name": "Electabuzz",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Punch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Swift",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": "This attack's damage isn't affected by Weakness, Resistance, Pokémon Powers, or any other effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin-ichi Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-34",
+    "localId": "34",
+    "name": "Flaaffy",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Discharge",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "30x",
+        "effect": "Discard all Energy cards attached to Flaaffy in order to use this attack. Flip a number of coins equal to the number of Energy cards you discarded. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Electric Current",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Take 1 Energy card attached to Flaaffy and attach it to 1 of your Benched Pokémon. If you have no Benched Pokémon, discard that Energy card."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-35",
+    "localId": "35",
+    "name": "Furret",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage; if tails, this attack does 20 damage."
+      },
+      {
+        "name": "Slam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30x",
+        "effect": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-36",
+    "localId": "36",
+    "name": "Gloom",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Strange Powder",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused; if tails, the Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Sticky Nectar",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage and, until the end of your opponent's next turn, as long as Gloom is your Active Pokémon, the Defending Pokémon can't retreat, and if the effect of an attack, Pokémon Power, or Trainer card would change that player's Active Pokémon, that part of the effect does nothing. If tails, this attack does 20 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-37",
+    "localId": "37",
+    "name": "Granbull",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Raging Charge",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "This attack does 10 damage plus 10 damage for each damage counter on Granbull. Then, Granbull does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-38",
+    "localId": "38",
+    "name": "Lanturn",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Hydroelectric Power",
+        "effect": "You may make Floodlight do 10 more damage for each Water Energy attached to Lanturn but not used to pay for Floodlight's Energy cost. This power can't be used if Lanturn is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Floodlight",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-39",
+    "localId": "39",
+    "name": "Ledian",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Baton Pass",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "If you have any Pokémon on your Bench, remove all Energy cards from Ledian and attach them to 1 of those Pokémon, then switch Ledian with that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-40",
+    "localId": "40",
+    "name": "Magmar",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Slap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Magma Punch",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-41",
+    "localId": "41",
+    "name": "Miltank",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Milk Drink",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip 2 coins. Remove 2 damage counters times the number of heads from Miltank. If it has fewer damage counters than that, remove all of them."
+      },
+      {
+        "name": "Body Slam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-42",
+    "localId": "42",
+    "name": "Noctowl",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Pokemon Power",
+        "name": "Glaring Gaze",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, look at your opponent's hand. If your opponent has any Trainer cards there, choose 1 of them. Your opponent shuffles that card into his or her deck. This power can't be used if Noctowl is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-43",
+    "localId": "43",
+    "name": "Phanpy",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Endure",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, then if, during your opponent's next turn, Phanpy would be Knocked Out by an attack, Phanpy isn't Knocked Out and its remaining HP become 10 instead."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-44",
+    "localId": "44",
+    "name": "Piloswine",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Freeze",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon can't attack. (Benching or evolving the Defending Pokémon ends this effect.)"
+      },
+      {
+        "name": "Blizzard",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. If tails, this attack does 10 damage to each of your own Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-45",
+    "localId": "45",
+    "name": "Quagsire",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Surf",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Earthquake",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Does 10 damage to each of your own Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-46",
+    "localId": "46",
+    "name": "Quilava",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ember",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Discard 1 Energy card attached to Quilava in order to use this attack."
+      },
+      {
+        "name": "Fire Wind",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": "If your opponent has any Benched Pokémon, choose 1 of them. Flip 2 coins. For each heads, this attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-47",
+    "localId": "47",
+    "name": "Quilava",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smokescreen",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      },
+      {
+        "name": "Char",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": "If the Defending Pokémon doesn't have a Char counter on it, flip a coin. If heads, put a Char counter on it. A Char counter requires your opponent to flip a coin after every turn. If tails, put 2 damage counters on the Pokémon with that Char counter. (Char counters stay on the Pokémon as long as it's in play.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-48",
+    "localId": "48",
+    "name": "Seadra",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bubble",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Mud Splash",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "If your opponent has any Benched Pokémon, choose 1 of them and flip a coin. If heads, this attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin-ichi Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-49",
+    "localId": "49",
+    "name": "Skiploom",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poisonpowder",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Stun Spore",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-50",
+    "localId": "50",
+    "name": "Sunflora",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Petal Dance",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": "30x",
+        "effect": "Flip 3 coins. This attack does 30 damage times the number of heads. Sunflora is now Confused (after doing damage)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-51",
+    "localId": "51",
+    "name": "Togepi",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Barb",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-52",
+    "localId": "52",
+    "name": "Xatu",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Prophecy",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Look at the top 3 cards of either player's deck and rearrange them as you like."
+      },
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-53",
+    "localId": "53",
+    "name": "Chikorita",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Deflector",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, whenever Chikorita takes damage, divide that damage in half (rounded down to the nearest 10). (Any other effects still happen.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-54",
+    "localId": "54",
+    "name": "Chikorita",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Growl",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If the Defending Pokémon attacks Chikorita during your opponent's next turn, any damage done to Chikorita is reduced by 10 (before applying Weakness and Resistance). (Benching or evolving either Pokémon ends this effect.)"
+      },
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-55",
+    "localId": "55",
+    "name": "Chinchou",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Supersonic",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Flail",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10x",
+        "effect": "Does 10 damage times the number of damage counters on Chinchou."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-56",
+    "localId": "56",
+    "name": "Cyndaquil",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leer",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon can't attack Cyndaquil during your opponent's next turn. (Benching or evolving either Pokémon ends this effect.)"
+      },
+      {
+        "name": "Swift",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "This attack's damage isn't affected by Weakness, Resistance, Pokémon Powers, or any other effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-57",
+    "localId": "57",
+    "name": "Cyndaquil",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fireworks",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If tails, discard 1 Energy card attached to Cyndaquil."
+      },
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage; if tails, this attack does 10 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin-ichi Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-58",
+    "localId": "58",
+    "name": "Girafarig",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Agility",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Girafarig."
+      },
+      {
+        "name": "Psybeam",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-59",
+    "localId": "59",
+    "name": "Gligar",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Hironobu Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-60",
+    "localId": "60",
+    "name": "Hoothoot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnosis",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-61",
+    "localId": "61",
+    "name": "Hoppip",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hop",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Sprout",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Basic Pokémon named Hoppip and put it onto your Bench. Shuffle your deck afterward. (You can't use this attack if your Bench is full.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-62",
+    "localId": "62",
+    "name": "Horsea",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fin Slap",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "20+",
+        "effect": "If an attack damaged Horsea during your opponent's last turn, this attack does 20 damage plus 10 more damage. If not, this attack does 20 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-63",
+    "localId": "63",
+    "name": "Ledyba",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Supersonic",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Comet Punch",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": "10x",
+        "effect": "Flip 4 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-64",
+    "localId": "64",
+    "name": "Mantine",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Undulate",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Mantine."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-65",
+    "localId": "65",
+    "name": "Mareep",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Static Electricity",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "For each Mareep in play, you may search your deck for a Energy card and attach it to Mareep. Shuffle your deck afterward."
+      },
+      {
+        "name": "Thundershock",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-66",
+    "localId": "66",
+    "name": "Marill",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Defense Curl",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all damage done to Marill during your opponent's next turn. (Any other effects of attacks still happen.)"
+      },
+      {
+        "name": "Bubble Bomb",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed. If tails, Marill does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-67",
+    "localId": "67",
+    "name": "Natu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Telekinesis",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. Don't apply Weakness and Resistance for this attack. (Any other effects that would happen after applying Weakness and Resistance still happen.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-68",
+    "localId": "68",
+    "name": "Oddish",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hide",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Oddish."
+      },
+      {
+        "name": "Absorb",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Remove a number of damage counters from Oddish equal to half the damage done to the Defending Pokémon (after applying Weakness and Resistance) (rounded up to the nearest 10). If Oddish has fewer damage counters than that, remove all of them."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-69",
+    "localId": "69",
+    "name": "Onix",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Screech",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Until the end of your next turn, if an attack damages the Defending Pokémon (after applying Weakness and Resistance), that attack does 20 more damage to the Defending Pokémon."
+      },
+      {
+        "name": "Rage",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "10+",
+        "effect": "Does 10 damage plus 10 more damage for each damage counter on Onix."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-70",
+    "localId": "70",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage; if tails, this attack does 10 damage."
+      },
+      {
+        "name": "Agility",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Pikachu."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-71",
+    "localId": "71",
+    "name": "Sentret",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-72",
+    "localId": "72",
+    "name": "Shuckle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Withdraw",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all damage done to Shuckle during your opponent's next turn. (Any other effects of attacks still happen.)"
+      },
+      {
+        "name": "Wrap",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-73",
+    "localId": "73",
+    "name": "Slowpoke",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Psyshock",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10+",
+        "effect": "Does 10 damage plus 10 more damage for each Energy attached to Slowpoke but not used to pay for this attack's Energy cost. You can't add more than 20 damage in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-74",
+    "localId": "74",
+    "name": "Snubbull",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Roar",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads and if your opponent has any Benched Pokémon, he or she chooses 1 of them and switches it with the Defending Pokémon. (Do the damage before switching the Pokémon.)"
+      },
+      {
+        "name": "Lick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-75",
+    "localId": "75",
+    "name": "Spinarak",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scary Face",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, until the end of your opponent's next turn the Defending Pokémon can't attack or retreat."
+      },
+      {
+        "name": "String Shot",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-76",
+    "localId": "76",
+    "name": "Stantler",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stomp",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage; if tails, this attack does 20 damage."
+      },
+      {
+        "name": "Mystifying Horns",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-77",
+    "localId": "77",
+    "name": "Sudowoodo",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flail",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10x",
+        "effect": "Does 10 damage times the number of damage counters on Sudowoodo."
+      },
+      {
+        "name": "Rock Throw",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-78",
+    "localId": "78",
+    "name": "Sunkern",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Growth",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, you may attach up to 2 Energy cards from your hand to Sunkern."
+      },
+      {
+        "name": "Mega Drain",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "Remove a number of damage counters from Sunkern equal to half the damage done to the Defending Pokémon (after applying Weakness and Resistance) (rounded up to the nearest 10). If Sunkern has fewer damage counters than that, remove all of them."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-79",
+    "localId": "79",
+    "name": "Swinub",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Powder Snow",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-80",
+    "localId": "80",
+    "name": "Totodile",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Rage",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Does 10 damage plus 10 more damage for each damage counter on Totodile."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-81",
+    "localId": "81",
+    "name": "Totodile",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leer",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon can't attack Totodile during your opponent's next turn. (Benching or evolving either Pokémon ends this effect.)"
+      },
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10x",
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hironobu Yoshida",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-82",
+    "localId": "82",
+    "name": "Wooper",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amnesia",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+      },
+      {
+        "name": "Slam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20x",
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-83",
+    "localId": "83",
+    "name": "Arcade Game",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-84",
+    "localId": "84",
+    "name": "Ecogym",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-85",
+    "localId": "85",
+    "name": "Energy Charge",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-86",
+    "localId": "86",
+    "name": "Focus Band",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-87",
+    "localId": "87",
+    "name": "Mary",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-88",
+    "localId": "88",
+    "name": "PokéGear",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-89",
+    "localId": "89",
+    "name": "Super Energy Retrieval",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-90",
+    "localId": "90",
+    "name": "Time Capsule",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-91",
+    "localId": "91",
+    "name": "Bill's Teleporter",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-92",
+    "localId": "92",
+    "name": "Card-Flip Game",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-93",
+    "localId": "93",
+    "name": "Gold Berry",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-94",
+    "localId": "94",
+    "name": "Miracle Berry",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-95",
+    "localId": "95",
+    "name": "New Pokédex",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-96",
+    "localId": "96",
+    "name": "Professor Elm",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-97",
+    "localId": "97",
+    "name": "Sprout Tower",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-98",
+    "localId": "98",
+    "name": "Super Scoop Up",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-99",
+    "localId": "99",
+    "name": "Berry",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-100",
+    "localId": "100",
+    "name": "Double Gust",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-101",
+    "localId": "101",
+    "name": "Moo-Moo Milk",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-102",
+    "localId": "102",
+    "name": "Pokémon March",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-103",
+    "localId": "103",
+    "name": "Super Rod",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-104",
+    "localId": "104",
+    "name": "Darkness Energy",
+    "rarity": "Rare",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Milky Isobe",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-105",
+    "localId": "105",
+    "name": "Recycle Energy",
+    "rarity": "Rare",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Kazama",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-106",
+    "localId": "106",
+    "name": "Fighting Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-107",
+    "localId": "107",
+    "name": "Fire Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-108",
+    "localId": "108",
+    "name": "Grass Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-109",
+    "localId": "109",
+    "name": "Lightning Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-110",
+    "localId": "110",
+    "name": "Psychic Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  },
+  {
+    "id": "neo1-111",
+    "localId": "111",
+    "name": "Water Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "neo1",
+      "name": "Neo Genesis"
+    }
+  }
+]

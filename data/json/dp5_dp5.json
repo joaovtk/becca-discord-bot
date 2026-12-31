@@ -1,0 +1,4215 @@
+[
+  {
+    "id": "dp5-1",
+    "localId": "1",
+    "name": "Articuno",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Freezing Screech",
+        "effect": "Once during your turn, when you put Articuno from your hand onto your Bench, you may flip a coin. If heads, choose 1 of the Defending Pokémon. That Pokémon is now Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Blizzard",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. If tails, this attack does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-2",
+    "localId": "2",
+    "name": "Cresselia",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Future Sight",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Look at the top 5 cards of either player's deck and put them back on top of that player's deck in any order."
+      },
+      {
+        "name": "Healing Light",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Remove 1 damage counter from each of your Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-3",
+    "localId": "3",
+    "name": "Darkrai",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Darkness Shade",
+        "effect": "Once during your turn, when you put Darkrai from your hand onto your Bench, you may choose 1 of the Defending Pokémon. That Pokémon is now Asleep."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dark Slumber",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": "At the end of your opponent's next turn, the Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Dark Resolve",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "If the Defending Pokémon is Asleep, remove 4 damage counters from Darkrai."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-4",
+    "localId": "4",
+    "name": "Dialga",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Time Shift",
+        "cost": [
+          "Metal"
+        ],
+        "damage": null,
+        "effect": "Draw cards until you have 6 cards in your hand."
+      },
+      {
+        "name": "Diamond Blast",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "Flip a coin. If heads, this attack does 60 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-5",
+    "localId": "5",
+    "name": "Glaceon",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Snow Cloak",
+        "cost": [
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Glaceon during your opponent's next turn."
+      },
+      {
+        "name": "Speed Slide",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "This attack's damage isn't affected by Resistance, Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-6",
+    "localId": "6",
+    "name": "Kabutops",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Primal Shell",
+        "effect": "As long as Kabutops is your Active Pokémon, your opponent can't play any Trainer cards from his or her hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Chop Up",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Does 10 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-7",
+    "localId": "7",
+    "name": "Leafeon",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bind Down",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Leaf Guard",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your opponent's next turn, any damage done to Leafeon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-8",
+    "localId": "8",
+    "name": "Manaphy",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Aqua Skin",
+        "effect": "When you attach a Water Energy card from your hand to Manaphy, remove 2 damage counters from Manaphy."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Chase Up",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, search your deck for any 1 card and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Fountain",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "You may attach up to 2 basic Water Energy cards from your hand to your Benched Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-9",
+    "localId": "9",
+    "name": "Mewtwo",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Absorption",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your discard pile for up to 2 Energy cards and attach them to Mewtwo."
+      },
+      {
+        "name": "Recover",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Discard a Psychic Energy attached to Mewtwo and remove 6 damage counters from Mewtwo."
+      },
+      {
+        "name": "Psyburn",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-10",
+    "localId": "10",
+    "name": "Moltres",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Flame Charge",
+        "effect": "Once during your turn, when you put Moltres from your hand onto your Bench, you may flip a coin. If heads, search your discard pile for up to 3 Fire Energy cards and attach them to Moltres."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scorching Wing",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard all Fire Energy attached to Moltres."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-11",
+    "localId": "11",
+    "name": "Palkia",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zone Shift",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Pearl Blast",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "You may return an Energy card attached to Palkia to your hand. If you do, choose an Energy card attached to the Defending Pokémon and return it to your opponent's hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-12",
+    "localId": "12",
+    "name": "Phione",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Evolution Wish",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a card that evolves from 1 of your Pokémon and put it onto that Pokémon. (This counts as evolving that Pokémon.) Shuffle your deck afterward."
+      },
+      {
+        "name": "Water Pulse",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-13",
+    "localId": "13",
+    "name": "Rotom",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dual Trans",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your discard pile for up to 2 basic Energy cards and attach them to 1 of your Pokémon."
+      },
+      {
+        "name": "Reflect Energy",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Move an Energy card attached to Rotom to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-14",
+    "localId": "14",
+    "name": "Zapdos",
+    "rarity": "Rare Holo",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Sheet Lightning",
+        "effect": "Once during your turn, when you put Zapdos from your hand onto your Bench, you may flip a coin. If heads, put 1 damage counter on each of your opponent's Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Raging Thunder",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Does 40 damage to 1 of your Pokémon, and don't apply Weakness and Resistance to this damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-15",
+    "localId": "15",
+    "name": "Aerodactyl",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Primal Claw",
+        "effect": "After your opponent's Pokémon uses a Poké-Power, put 2 damage counters on that Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Supersonic",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-16",
+    "localId": "16",
+    "name": "Bronzong",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Cursed Alloy",
+        "effect": "As long as Bronzong is your Active Pokémon, put 1 damage counter on each of your opponent's Pokémon that has any Poké-Powers between turns."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pain Amplifier",
+        "cost": [],
+        "damage": null,
+        "effect": "Put 1 damage counter on each of your opponent's Pokémon that already has damage counters on it."
+      },
+      {
+        "name": "Coating",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your opponent's next turn, any damage done to Bronzong by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fire",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-17",
+    "localId": "17",
+    "name": "Empoleon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dual Splash",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 2 of your opponent's Pokémon. This attack does 30 damage to each of them. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Surf Together",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Does 50 damage plus 10 more damage for each of your Benched Pokémon. Flip a coin. If tails, this attack does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-18",
+    "localId": "18",
+    "name": "Espeon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Sunlight Veil",
+        "effect": "Each of your Pokémon that evolves from Eevee gets +20 HP. You can't use more than 1 Sunlight Veil Poké-Body each turn."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Morning Sun",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "You may move an Energy card attached to Espeon to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-19",
+    "localId": "19",
+    "name": "Flareon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fire Fang",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+      },
+      {
+        "name": "Kindle",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Discard an Energy card attached to Flareon and then discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-20",
+    "localId": "20",
+    "name": "Glaceon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ice Shot",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Icy Wind",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-21",
+    "localId": "21",
+    "name": "Hippowdon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vacuum Sand",
+        "cost": [],
+        "damage": 20,
+        "effect": "Search your discard pile for a Fighting Energy card and attach it to Hippowdon."
+      },
+      {
+        "name": "Sand Impact",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin for each Fighting Energy attached to Hippowdon. This attack does 50 damage plus 20 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-22",
+    "localId": "22",
+    "name": "Infernape",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mach Punch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Mega Bravo",
+        "cost": [
+          "Fire"
+        ],
+        "damage": "40x",
+        "effect": "Discard all Fire Energy attached to Infernape. This attack does 40 damage times the amount of Fire Energy you discarded."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-23",
+    "localId": "23",
+    "name": "Jolteon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunder Fang",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Lightning Strike",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "You may discard 2 Energy attached to Jolteon. If you do, this attack's base damage is 90 instead of 50."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-24",
+    "localId": "24",
+    "name": "Leafeon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spiral Drain",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Remove 1 damage counter from Leafeon."
+      },
+      {
+        "name": "Leaf Blade",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin. If heads, this attack does 50 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-25",
+    "localId": "25",
+    "name": "Minun",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "(+) Spark",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "If Plusle is on your Bench, this attack does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-26",
+    "localId": "26",
+    "name": "Omastar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Primal Swirl",
+        "effect": "Once during your turn, when you play Omastar from your hand to evolve 1 of your Pokémon, you may remove the highest Stage Evolution card from each of your opponent's Benched Evolved Pokémon and put those cards back into his or her hand. You can't use more than 1 Primal Swirl Poké-Power each turn."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Send Back",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-27",
+    "localId": "27",
+    "name": "Phione",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Charm",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Whirlpool",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-28",
+    "localId": "28",
+    "name": "Plusle",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "(-) Boost",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If Minun is on your Bench, this attack does 20 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-29",
+    "localId": "29",
+    "name": "Scizor",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Special Blow",
+        "cost": [
+          "Metal"
+        ],
+        "damage": "30+",
+        "effect": "If the Defending Pokémon has any Special Energy cards attached to it, this attack does 30 damage plus 50 more damage."
+      },
+      {
+        "name": "X-Scissor",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin. If heads, this attack does 50 damage plus 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-30",
+    "localId": "30",
+    "name": "Torterra",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Earthquake",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Frenzy Plant",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Torterra can't use Frenzy Plant during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-31",
+    "localId": "31",
+    "name": "Toxicroak",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Paralyze Poison",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Poisoned. Flip a coin. If heads, the Defending Pokémon is now Paralyzed and Poisoned."
+      },
+      {
+        "name": "Slash",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-32",
+    "localId": "32",
+    "name": "Umbreon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Moonlight Veil",
+        "effect": "Each of your Pokémon that evolves from Eevee has no Weakness, and that Pokémon's Retreat Cost is 0."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "The Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-33",
+    "localId": "33",
+    "name": "Unown P",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "PUT",
+        "effect": "Once during your turn (before your attack), if Unown P is on your Bench, you may put 1 damage counter on 1 of your Pokémon (excluding any Unown)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "20+",
+        "effect": "Each player discards the top card of his or her deck. This attack does 20 damage plus 20 more damage for each Unown discarded in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-34",
+    "localId": "34",
+    "name": "Vaporeon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cleanse Away",
+        "cost": [
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Remove 2 damage counters from each of your Benched Pokémon."
+      },
+      {
+        "name": "Hyper Whirlpool",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin until you get tails. For each heads, discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-35",
+    "localId": "35",
+    "name": "Ambipom",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Astonish",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Choose 1 card from your opponent's hand without looking. Look at that card you chose, then have your opponent shuffle that card into his or her deck."
+      },
+      {
+        "name": "Hang High",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-36",
+    "localId": "36",
+    "name": "Fearow",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fury Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20x",
+        "effect": "Flip 3 coins. This attack does 20 damage times the number of heads."
+      },
+      {
+        "name": "Drill Peck",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-37",
+    "localId": "37",
+    "name": "Grotle",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Planting",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Attach a Grass Energy card from your hand to 1 of your Pokémon."
+      },
+      {
+        "name": "Body Slam",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-38",
+    "localId": "38",
+    "name": "Kangaskhan",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Comet Punch",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20x",
+        "effect": "Flip 4 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-39",
+    "localId": "39",
+    "name": "Lickitung",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lap Up",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Slam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20x",
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-40",
+    "localId": "40",
+    "name": "Manectric",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunder Wave",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Volt Crush",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "Flip a coin. If heads, discard an Energy attached to Manectric and this attack does 40 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-41",
+    "localId": "41",
+    "name": "Monferno",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fire Fang",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Burned."
+      },
+      {
+        "name": "Mid-air Strike",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "Flip a coin. If heads, this attack does 30 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-42",
+    "localId": "42",
+    "name": "Mothim",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Disturbance Scales",
+        "effect": "Any damage done by attacks from your Pokémon to the Defending Pokémon isn't affected by Resistance."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Get Help",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "30x",
+        "effect": "Does 30 damage times the number of different types of Wormadam on your Bench."
+      },
+      {
+        "name": "Quick Touch",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "You may switch Mothim with 1 of your Benched Pokémon. If you do, move as many Energy cards attached to Mothim as you like to the new Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-43",
+    "localId": "43",
+    "name": "Pachirisu",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Trans Tail",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your discard pile for a Lightning Energy card, show it to your opponent, and put it into your hand."
+      },
+      {
+        "name": "Thundershock",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-44",
+    "localId": "44",
+    "name": "Prinplup",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ice Blade",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Wash Over",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Does 10 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-45",
+    "localId": "45",
+    "name": "Raichu",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Agility",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Raichu during your opponent's next turn."
+      },
+      {
+        "name": "Thunderbolt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard all Energy cards attached to Raichu."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-46",
+    "localId": "46",
+    "name": "Scyther",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Fury Cutter",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip 3 coins. If 1 of them is heads, this attack does 10 damage plus 10 more damage. If 2 of them are heads, this attack does 10 damage plus 20 more damage. If all of them are heads, this attack does 10 damage plus 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-47",
+    "localId": "47",
+    "name": "Staravia",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 30 more damage."
+      },
+      {
+        "name": "Drill Peck",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-48",
+    "localId": "48",
+    "name": "Sudowoodo",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flail",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Does 10 damage times the number of damage counters on Sudowoodo."
+      },
+      {
+        "name": "Wood Hammer",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 50,
+        "effect": "Sudowoodo does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-49",
+    "localId": "49",
+    "name": "Unown Q",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "QUICK",
+        "effect": "Once during your turn (before your attack), if Unown Q is on your Bench, you may discard all cards attached to Unown Q and attach Unown Q to 1 of your Pokémon as a Pokémon Tool card. As long as Unown Q is attached to a Pokémon, you pay Colorless less to retreat that Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-50",
+    "localId": "50",
+    "name": "Aipom",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Hand Trick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Return Aipom and all cards attached to it to your hand. (If you don't have any Benched Pokémon, this attack does nothing.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-51",
+    "localId": "51",
+    "name": "Aipom",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Last Resort",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-52",
+    "localId": "52",
+    "name": "Bronzor",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnosis",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fire",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-53",
+    "localId": "53",
+    "name": "Buneary",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Drawup Power",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your deck for an Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Extend Ears",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Remove 1 damage counter from each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-54",
+    "localId": "54",
+    "name": "Burmy Sandy Cloak",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Iron Defense",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Burmy Sandy Cloak during your opponent's next turn."
+      },
+      {
+        "name": "Tackle",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-55",
+    "localId": "55",
+    "name": "Chatot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mimic",
+        "cost": [],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck. Then, draw a number of cards equal to the number of cards in your opponent's hand."
+      },
+      {
+        "name": "Chatter",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-56",
+    "localId": "56",
+    "name": "Chimchar",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Lunge",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-57",
+    "localId": "57",
+    "name": "Chimchar",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10x",
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-58",
+    "localId": "58",
+    "name": "Chingling",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Chimecho from your hand onto Chingling (this counts as evolving Chingling) and remove all damage counters from Chingling."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Uproar",
+        "cost": [],
+        "damage": null,
+        "effect": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-59",
+    "localId": "59",
+    "name": "Combee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Honey Scent",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Remove 2 damage counters from 1 of your Pokémon."
+      },
+      {
+        "name": "Flitter",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-60",
+    "localId": "60",
+    "name": "Croagunk",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Light Punch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-61",
+    "localId": "61",
+    "name": "Drifloon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Delivery",
+        "cost": [],
+        "damage": null,
+        "effect": "Flip a coin. If heads, put any 1 card from your discard pile into your hand."
+      },
+      {
+        "name": "Reaction",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": "Switch Drifloon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-62",
+    "localId": "62",
+    "name": "Eevee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for as many Eevee as you like and put them onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Lunge",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-63",
+    "localId": "63",
+    "name": "Eevee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Sand Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-64",
+    "localId": "64",
+    "name": "Electrike",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Random Spark",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-65",
+    "localId": "65",
+    "name": "Glameow",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Rip Claw",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-66",
+    "localId": "66",
+    "name": "Hippopotas",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Grainy Sand",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+      },
+      {
+        "name": "Double-edge",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Hippopotas does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-67",
+    "localId": "67",
+    "name": "Kabuto",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Ancient Guidance",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, search your deck for Helix Fossil, Dome Fossil, or Old Amber and put it onto your Bench. Shuffle your deck afterward. This power can't be used if Kabuto is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shell Attack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-68",
+    "localId": "68",
+    "name": "Munchlax",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Snorlax from your hand onto Munchlax (this counts as evolving Munchlax) and remove all damage counters from Munchlax."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Lick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-69",
+    "localId": "69",
+    "name": "Omanyte",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Call Up",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, search your discard pile for Helix Fossil, Dome Fossil, or Old Amber and put it onto your Bench. This power can't be used if Omanyte is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Wash Over",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-70",
+    "localId": "70",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+      },
+      {
+        "name": "Volt Tackle",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Pikachu does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-71",
+    "localId": "71",
+    "name": "Piplup",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Splash",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+      },
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-72",
+    "localId": "72",
+    "name": "Piplup",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Splatter",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-73",
+    "localId": "73",
+    "name": "Shellos East Sea",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Surf",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Muddy Water",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-74",
+    "localId": "74",
+    "name": "Spearow",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Claw",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-75",
+    "localId": "75",
+    "name": "Starly",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Whirlwind",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Flap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-76",
+    "localId": "76",
+    "name": "Stunky",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Gas",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-77",
+    "localId": "77",
+    "name": "Turtwig",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rollout",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Daisuke Ito",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-78",
+    "localId": "78",
+    "name": "Turtwig",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-79",
+    "localId": "79",
+    "name": "Dawn Stadium",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-80",
+    "localId": "80",
+    "name": "Dusk Ball",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-81",
+    "localId": "81",
+    "name": "Energy Restore",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideyuki Nakajima",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-82",
+    "localId": "82",
+    "name": "Fossil Excavator",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-83",
+    "localId": "83",
+    "name": "Mom's Kindness",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-84",
+    "localId": "84",
+    "name": "Old Amber",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 50,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Hard Amber",
+        "effect": "As long as Old Amber is on your Bench, prevent all damage done to Old Amber by attacks (both yours and your opponent's)."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-85",
+    "localId": "85",
+    "name": "Poké Ball",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-86",
+    "localId": "86",
+    "name": "Quick Ball",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-87",
+    "localId": "87",
+    "name": "Super Scoop Up",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-88",
+    "localId": "88",
+    "name": "Warp Point",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-89",
+    "localId": "89",
+    "name": "Dome Fossil",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": 50,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Rock Reaction",
+        "effect": "When you attach a Fighting Energy card from your hand to Dome Fossil (excluding effects of attacks or Poké-Powers), search your deck for a card that evolves from Dome Fossil and put it onto Dome Fossil (this counts as evolving Dome Fossil). Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-90",
+    "localId": "90",
+    "name": "Energy Search",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-91",
+    "localId": "91",
+    "name": "Helix Fossil",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": 50,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Aqua Reaction",
+        "effect": "When you attach a Water Energy card from your hand to Helix Fossil (excluding effects of attacks or Poké-Powers), search your deck for a card that evolves from Helix Fossil and put it onto Helix Fossil (this counts as evolving Helix Fossil). Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-92",
+    "localId": "92",
+    "name": "Call Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Takumi Akabane",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-93",
+    "localId": "93",
+    "name": "Darkness Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Takumi Akabane",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-94",
+    "localId": "94",
+    "name": "Health Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Takumi Akabane",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-95",
+    "localId": "95",
+    "name": "Metal Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Takumi Akabane",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-96",
+    "localId": "96",
+    "name": "Recover Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Takumi Akabane",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-97",
+    "localId": "97",
+    "name": "Garchomp",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Dragon Pulse",
+        "effect": "Once during your turn (before your attack), when you put Garchomp LV.X from your hand onto your Active Garchomp, you may flip 3 coins. For each heads, put 1 damage counter on each of your opponent's Benched Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Restore",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your discard pile for a Pokémon (excluding Pokémon LV.X) and put it onto your Bench as a Basic Pokémon. Then, you may search your discard pile for up to 3 basic Energy cards and attach them to that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-98",
+    "localId": "98",
+    "name": "Glaceon",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Chilly Breath",
+        "effect": "As long as Glaceon is your Active Pokémon, your opponent's Pokémon can't use any Poké-Powers."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Avalanche",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Flip a coin. If heads, this attack does 20 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-99",
+    "localId": "99",
+    "name": "Leafeon",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Energy Forcing",
+        "effect": "Once during your turn (before your attack), you may attach an Energy card from your hand to 1 of your Pokémon. This power can't be used if Leafeon is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Verdant Dance",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "Does 30 damage plus 10 more damage for each Energy attached to all of your Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  },
+  {
+    "id": "dp5-100",
+    "localId": "100",
+    "name": "Porygon-Z",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 130,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Mode Crash",
+        "effect": "Once during your turn (before your attack), when you put Porygon-Z LV.X from your hand onto your Active Porygon-Z, you may discard all of your opponent's Special Energy cards in play."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dp5",
+      "name": "Majestic Dawn"
+    }
+  }
+]

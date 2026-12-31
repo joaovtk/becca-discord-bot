@@ -1,0 +1,4104 @@
+[
+  {
+    "id": "hgss2-1",
+    "localId": "1",
+    "name": "Jirachi",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Stardust Song",
+        "effect": "Once during your turn, when you put Jirachi from your hand onto your Bench, you may flip 3 coins. For each heads, search your discard pile for a Psychic Energy card and attach it to Jirachi."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Time Hollow",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Choose a number of your opponent's Stage 1 or Stage 2 Evolved Pokémon up to the amount of Energy attached to Jirachi. Remove the highest Stage Evolution card from each of those Pokémon and put those cards back into your opponent's hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-2",
+    "localId": "2",
+    "name": "Magmortar",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hard Crush",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50×",
+        "effect": "Discard the top 3 cards from your deck. This attack does 50 damage times the number of Energy cards you discarded."
+      },
+      {
+        "name": "Mantle Bazooka",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard 2 Fire Energy attached to Magmortar."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-3",
+    "localId": "3",
+    "name": "Manaphy",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Deep Sea Swirl",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck. Then, draw 5 cards."
+      },
+      {
+        "name": "Wave Splash",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-4",
+    "localId": "4",
+    "name": "Metagross",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Psychic Float",
+        "effect": "If you have any Psychic Energy attached to your Active Pokémon, the Retreat Cost for that Pokémon is 0."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pulse Blast",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      },
+      {
+        "name": "Double Leg Hammer",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Choose 2 of your opponent's Benched Pokémon. This attack does 40 damage to each of them. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-5",
+    "localId": "5",
+    "name": "Mismagius",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Magical Trans",
+        "effect": "Once during your turn (before your attack), you may move a Psychic Energy attached to 1 of your Pokémon to another of your Pokémon. This power can't be used if Mismagius is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psychic Pulse",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 30,
+        "effect": "Does 10 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-6",
+    "localId": "6",
+    "name": "Octillery",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Switch Cannon",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Switch Octillery with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Ink Bomb",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-7",
+    "localId": "7",
+    "name": "Politoed",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Leap Frog",
+        "effect": "Once during your turn (before your attack), you may choose a Water Pokémon on your Bench and switch it with your Active Pokémon. This power can't be used if Politoed is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Big Chorus",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip a coin for each Water Pokémon you have in play. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-8",
+    "localId": "8",
+    "name": "Shaymin",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Celebration Wind",
+        "effect": "Once during your turn, when you put Shaymin from your hand onto your Bench, you may move as many Energy cards attached to your Pokémon as you like to any of your other Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Energy Bloom",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Remove 3 damage counters from each of your Pokémon that has any Energy attached to it."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-9",
+    "localId": "9",
+    "name": "Sudowoodo",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Push Over",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "20×",
+        "effect": "Does 20 damage times the amount of Fighting Energy attached to Sudowoodo."
+      },
+      {
+        "name": "Rumble",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Sachiko Adachi",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-10",
+    "localId": "10",
+    "name": "Torterra",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Giga Drain",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Remove from Torterra the number of damage counters equal to the damage you did to the Defending Pokémon."
+      },
+      {
+        "name": "Land Crush",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-11",
+    "localId": "11",
+    "name": "Xatu",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Psywave",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "20×",
+        "effect": "Does 20 damage times the amount of Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-12",
+    "localId": "12",
+    "name": "Beedrill",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Twineedle",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "50×",
+        "effect": "Flip 2 coins. This attack does 50 damage times the number of heads."
+      },
+      {
+        "name": "Paralyze Poison",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Poisoned. Flip a coin. If heads, the Defending Pokémon is also Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-13",
+    "localId": "13",
+    "name": "Blastoise",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Wash Out",
+        "effect": "As often as you like during your turn (before your attack), you may move a Water Energy attached to 1 of your Benched Pokémon to your Active Pokémon. This power can't be used if Blastoise is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hydro Launcher",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Return 2 Water Energy attached to Blastoise to your hand. Choose 1 of your opponent's Pokémon. This attack does 100 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-14",
+    "localId": "14",
+    "name": "Crobat",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Supersonic",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Hurricane Wing",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip 4 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-15",
+    "localId": "15",
+    "name": "Fearow",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Repeating Drill",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 5 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-16",
+    "localId": "16",
+    "name": "Floatzel",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Water Acceleration",
+        "effect": "Once during your turn (before your attack), you may attach a Water Energy card from your hand to Floatzel. This power can't be used if Floatzel is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Waterfall",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-17",
+    "localId": "17",
+    "name": "Kingdra",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Arrow",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Stream Pump",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "You may do 50 damage plus 30 more damage. If you do, return an Energy card attached to Kingdra to your hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-18",
+    "localId": "18",
+    "name": "Lanturn",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Reflect Energy",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Move an Energy card attached to Lanturn to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "sui",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-19",
+    "localId": "19",
+    "name": "Lucario",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bulk Up",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "During your next turn, each of Lucario's attacks does 30 more damage to the Defending Pokémon (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Magnum Punch",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-20",
+    "localId": "20",
+    "name": "Ninetales",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Heat Acceleration",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "Search your discard pile for up to 3 Fire Energy cards and attach them to 1 of your Pokémon."
+      },
+      {
+        "name": "Searing Flame",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-21",
+    "localId": "21",
+    "name": "Poliwrath",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Steamroll",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Dynamic Punch",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "Flip a coin. If heads, this attack does 60 damage plus 40 more damage and the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-22",
+    "localId": "22",
+    "name": "Primeape",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Low Kick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Bebop Punch",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. Flip a coin until you get tails. This attack does 50 damage times the number of heads to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sachiko Adachi",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-23",
+    "localId": "23",
+    "name": "Roserade",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Energy Signal",
+        "effect": "When you attach a Grass Energy card or Psychic Energy card from your hand to Roserade during your turn, you may use this power. If you attach a Grass Energy card, the Defending Pokémon is now Confused. If you attach a Psychic Energy card, the Defending Pokémon is now Poisoned. This power can't be used if Roserade is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Power Blow",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Does 20 damage times the amount of Energy attached to Roserade."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Takashi Yamaguchi",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-24",
+    "localId": "24",
+    "name": "Steelix",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Guard Press",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "During your opponent's next turn, any damage done to Steelix by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Steel Swing",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80×",
+        "effect": "Flip 2 coins. This attack does 80 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-25",
+    "localId": "25",
+    "name": "Torkoal",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Hot Snort",
+        "effect": "Once during your turn, when you put Torkoal from your hand onto your Bench, you may flip a coin. If heads, the Defending Pokémon is now Burned."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-26",
+    "localId": "26",
+    "name": "Tyranitar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Crush",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "Flip a coin. If heads, this attack does 40 damage plus 20 more damage."
+      },
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-27",
+    "localId": "27",
+    "name": "Ursaring",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Confront",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Cross Chop",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin. If heads, this attack does 50 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-28",
+    "localId": "28",
+    "name": "Cherrim",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Sunny Heal",
+        "effect": "Once during your turn (before your attack), you may remove 1 damage counter from your Active Pokémon. This power can't be used if Cherrim is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Seed Bomb",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-29",
+    "localId": "29",
+    "name": "Dunsparce",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Return",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Draw cards until you have 6 cards in your hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Takashi Yamaguchi",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-30",
+    "localId": "30",
+    "name": "Golbat",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mean Look",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-31",
+    "localId": "31",
+    "name": "Grotle",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Sleep Powder",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-32",
+    "localId": "32",
+    "name": "Kakuna",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Speed Evolution",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a card that evolves from Kakuna and put it onto Kakuna. (This counts as evolving Kakuna.) Shuffle your deck afterward."
+      },
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-33",
+    "localId": "33",
+    "name": "Metang",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Crane",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Search your discard pile for up to 2 Psychic Energy cards and attach them to your Pokémon in any way you like."
+      },
+      {
+        "name": "Psypunch",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-34",
+    "localId": "34",
+    "name": "Minun",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Basic Pokémon and put them onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Tag Team Boost",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10+",
+        "effect": "If Plusle is on your Bench, this attack does 10 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-35",
+    "localId": "35",
+    "name": "Numel",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flare Bonus",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard a Fire Energy card from your hand. Then, draw 3 cards."
+      },
+      {
+        "name": "Combustion",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-36",
+    "localId": "36",
+    "name": "Plusle",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw 2 cards."
+      },
+      {
+        "name": "Thunder Jolt",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If tails, Plusle does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-37",
+    "localId": "37",
+    "name": "Poliwhirl",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnoblast",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Light Punch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-38",
+    "localId": "38",
+    "name": "Pupitar",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Boost Gas",
+        "effect": "If Pupitar has any Energy attached to it, the Retreat Cost of Pupitar is 0."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Does 20 damage plus 10 more damage for each damage counter on Pupitar."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-39",
+    "localId": "39",
+    "name": "Pupitar",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Speed Attack",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-40",
+    "localId": "40",
+    "name": "Seadra",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Muddy Water",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Razor Fin",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-41",
+    "localId": "41",
+    "name": "Tauros",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smash Kick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Crimson Bull",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip 3 coins. This attack does 30 damage times the number of heads. Tauros is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-42",
+    "localId": "42",
+    "name": "Wartortle",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Arrow",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Surf",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-43",
+    "localId": "43",
+    "name": "Aipom",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Code",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Move an Energy card attached to the Defending Pokémon to another of your opponent's Pokémon."
+      },
+      {
+        "name": "Tail Smash",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-44",
+    "localId": "44",
+    "name": "Beldum",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Reaction",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "You may switch Beldum with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-45",
+    "localId": "45",
+    "name": "Buizel",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Muddy Water",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-46",
+    "localId": "46",
+    "name": "Carnivine",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Drawup Power",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for an Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Spit Up",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-47",
+    "localId": "47",
+    "name": "Cherubi",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-48",
+    "localId": "48",
+    "name": "Chinchou",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Lightning Ball",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-49",
+    "localId": "49",
+    "name": "Horsea",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Fin Smack",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-50",
+    "localId": "50",
+    "name": "Larvitar",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mountain Eater",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard the top card of your opponent's deck. Then, remove 2 damage counters from Larvitar."
+      },
+      {
+        "name": "Reckless Charge",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Larvitar does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-51",
+    "localId": "51",
+    "name": "Larvitar",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Knuckle Punch",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-52",
+    "localId": "52",
+    "name": "Magmar",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Live Coal",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Magma Punch",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-53",
+    "localId": "53",
+    "name": "Mankey",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Punch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Karate Chop",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "40-",
+        "effect": "Does 40 damage minus 10 damage for each damage counter on Mankey."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sachiko Adachi",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-54",
+    "localId": "54",
+    "name": "Misdreavus",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sharpshooting",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-55",
+    "localId": "55",
+    "name": "Natu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Teleport",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Switch Natu with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-56",
+    "localId": "56",
+    "name": "Onix",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Energy Healer",
+        "effect": "Whenever you attach an Energy card from your hand to Onix, remove a damage counter from Onix."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Boundless Power",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Onix can't attack during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-57",
+    "localId": "57",
+    "name": "Onix",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Swing Around",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip 2 coins. This attack does 20 damage plus 20 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-58",
+    "localId": "58",
+    "name": "Poliwag",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Razor Fin",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-59",
+    "localId": "59",
+    "name": "Remoraid",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rain Splash",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Water Arrow",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-60",
+    "localId": "60",
+    "name": "Riolu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Kick",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Double Chop",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-61",
+    "localId": "61",
+    "name": "Roselia",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Petal Dance",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "20×",
+        "effect": "Flip 3 coins. This attack does 20 damage times the number of heads. Roselia is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Takashi Yamaguchi",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-62",
+    "localId": "62",
+    "name": "Spearow",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Roost",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Remove 4 damage counters from Spearow. Spearow can't retreat during your next turn."
+      },
+      {
+        "name": "Flap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-63",
+    "localId": "63",
+    "name": "Squirtle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rain Splash",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Shell Attack",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-64",
+    "localId": "64",
+    "name": "Stantler",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Basic Pokémon and put them onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Mystifying Horns",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-65",
+    "localId": "65",
+    "name": "Teddiursa",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Take Down",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Teddiursa does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-66",
+    "localId": "66",
+    "name": "Tropius",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Green Call",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Flip 2 coins. For each heads, search your deck for a Grass Pokémon, show it to your opponent, and put it into your hand. If you do, shuffle your deck afterward."
+      },
+      {
+        "name": "Gust",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-67",
+    "localId": "67",
+    "name": "Turtwig",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leech Seed",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "If this attack does any damage to the Defending Pokémon (after applying Weakness and Resistance), remove 1 damage counter from Turtwig."
+      },
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-68",
+    "localId": "68",
+    "name": "Vulpix",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fireworks",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If tails, discard a Fire Energy attached to Vulpix."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-69",
+    "localId": "69",
+    "name": "Weedle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Speed Evolution",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a card that evolves from Weedle and put it onto Weedle. (This counts as evolving Weedle.) Shuffle your deck afterward."
+      },
+      {
+        "name": "Sting",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-70",
+    "localId": "70",
+    "name": "Zubat",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Glide",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Double Attack",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Choose 2 of your opponent's Benched Pokémon. This attack does 10 damage to each of them. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-71",
+    "localId": "71",
+    "name": "Cheerleader's Cheer",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-72",
+    "localId": "72",
+    "name": "Dual Ball",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Takashi Yamaguchi",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-73",
+    "localId": "73",
+    "name": "Emcee's Chatter",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-74",
+    "localId": "74",
+    "name": "Energy Returner",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-75",
+    "localId": "75",
+    "name": "Engineer's Adjustments",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-76",
+    "localId": "76",
+    "name": "Good Rod",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-77",
+    "localId": "77",
+    "name": "Interviewer's Questions",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-78",
+    "localId": "78",
+    "name": "Judge",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-79",
+    "localId": "79",
+    "name": "Life Herb",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-80",
+    "localId": "80",
+    "name": "PlusPower",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Takashi Yamaguchi",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-81",
+    "localId": "81",
+    "name": "Pokémon Circulator",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-82",
+    "localId": "82",
+    "name": "Rare Candy",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Noriko Hotta",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-83",
+    "localId": "83",
+    "name": "Super Scoop Up",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-84",
+    "localId": "84",
+    "name": "Crobat",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Severe Poison",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Poisoned. Put 4 damage counters instead of 1 on that Pokémon between turns."
+      },
+      {
+        "name": "Skill Dive",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-85",
+    "localId": "85",
+    "name": "Kingdra",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Spray Splash",
+        "effect": "Once during your turn (before your attack), you may put 1 damage counter on 1 of your opponent's Pokémon. This power can't be used if Kingdra is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dragon Steam",
+        "cost": [
+          "Water"
+        ],
+        "damage": 60,
+        "effect": "If your opponent has any Fire Pokémon in play, this attack's base damage is 20 instead of 60."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-86",
+    "localId": "86",
+    "name": "Lanturn",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Underwater Dive",
+        "effect": "Once during your turn (before your attack), you may use this power. Lanturn's type is Water until the end of your turn. This power can't be used if Lanturn is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Powerful Spark",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "Does 40 damage plus 10 more damage for each Energy attached to all of your Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-87",
+    "localId": "87",
+    "name": "Steelix",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Perfect Metal",
+        "effect": "Steelix can't be affected by any Special Conditions"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Energy Stream",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Search your discard pile for an Energy card and attach it to Steelix."
+      },
+      {
+        "name": "Gaia Crush",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "You may discard any Stadium card in play."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-88",
+    "localId": "88",
+    "name": "Tyranitar",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Darkness Howl",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "This attack does 20 damage to each Pokémon in play (both yours and your opponent's) (excluding any Darkness Pokémon). (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Power Claw",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "This attack's damage isn't affected by Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon."
+      },
+      {
+        "name": "Megaton Tail",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard the top 3 cards of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-89",
+    "localId": "89",
+    "name": "Ursaring",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Berserk",
+        "effect": "If Ursaring has any damage counters on it, each of Ursaring's attacks does 60 more damage (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hammer Arm",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Discard the top card from your opponent's deck."
+      },
+      {
+        "name": "Megaton Lariat",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-90",
+    "localId": "90",
+    "name": "Entei & Raikou LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Fire",
+      "Lightning"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Detonation Spin",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Discard a Fire Energy attached to Entei & Raikou LEGEND."
+      },
+      {
+        "name": "Thunder Fall",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard all Energy attached to Entei & Raikou LEGEND. This attack does 80 damage to each Pokémon that has any Poké-Powers (both yours and your opponent's). This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Shinji Higuchi + Sachiko Eba",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-91",
+    "localId": "91",
+    "name": "Entei & Raikou LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Fire",
+      "Lightning"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Detonation Spin",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Discard a Fire Energy attached to Entei & Raikou LEGEND."
+      },
+      {
+        "name": "Thunder Fall",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard all Energy attached to Entei & Raikou LEGEND. This attack does 80 damage to each Pokémon that has any Poké-Powers (both yours and your opponent's). This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      },
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Shinji Higuchi + Sachiko Eba",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-92",
+    "localId": "92",
+    "name": "Raikou & Suicune LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Lightning",
+      "Water"
+    ],
+    "hp": 160,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunderbolt Spear",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "Raikou & Suicune LEGEND does 50 damage to itself and don't apply Weakness to this damage."
+      },
+      {
+        "name": "Aurora Gain",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Remove 5 damage counters from Raikou & Suicune LEGEND."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      },
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shinji Higuchi + Noriko Takaya",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-93",
+    "localId": "93",
+    "name": "Raikou & Suicune LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Lightning",
+      "Water"
+    ],
+    "hp": 160,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunderbolt Spear",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "Raikou & Suicune LEGEND does 50 damage to itself and don't apply Weakness to this damage."
+      },
+      {
+        "name": "Aurora Gain",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Remove 5 damage counters from Raikou & Suicune LEGEND."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      },
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shinji Higuchi + Noriko Takaya",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-94",
+    "localId": "94",
+    "name": "Suicune & Entei LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Water",
+      "Fire"
+    ],
+    "hp": 160,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Torrent Blade",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Return 2 Water Energy attached to Suicune & Entei LEGEND to your hand. Choose 1 of your opponent's Benched Pokémon. This attack does 100 damage to that Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Bursting Inferno",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "The Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      },
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shinji Higuchi + Sachiko Eba",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-95",
+    "localId": "95",
+    "name": "Suicune & Entei LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Water",
+      "Fire"
+    ],
+    "hp": 160,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Torrent Blade",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Return 2 Water Energy attached to Suicune & Entei LEGEND to your hand. Choose 1 of your opponent's Benched Pokémon. This attack does 100 damage to that Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Bursting Inferno",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "The Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      },
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shinji Higuchi + Sachiko Eba",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  },
+  {
+    "id": "hgss2-TWO",
+    "localId": "TWO",
+    "name": "Alph Lithograph",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Milky Isobe",
+    "set": {
+      "id": "hgss2",
+      "name": "Unleashed"
+    }
+  }
+]

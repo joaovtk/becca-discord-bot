@@ -1,0 +1,3569 @@
+[
+  {
+    "id": "A2a-001",
+    "localId": "001",
+    "name": "Heracross",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Single-Horn Throw",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip 2 coins. If both of them are heads, this attack does 70 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Satoshi Shirai",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-002",
+    "localId": "002",
+    "name": "Burmy",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "miki kudo",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-003",
+    "localId": "003",
+    "name": "Mothim",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gust",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-004",
+    "localId": "004",
+    "name": "Combee",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bug Bite",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-005",
+    "localId": "005",
+    "name": "Vespiquen",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Reckless Charge",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": 120,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-006",
+    "localId": "006",
+    "name": "Cherubi",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leafage",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-007",
+    "localId": "007",
+    "name": "Cherrim",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Worry Seed",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 40,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-008",
+    "localId": "008",
+    "name": "Cherrim",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leech Seed",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 60,
+        "effect": "Heal 20 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-009",
+    "localId": "009",
+    "name": "Carnivine",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Power Link",
+        "effect": "If you have Arceus or Arceus ex in play, attacks used by this Pokémon do +30 damage to your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Vine Whip",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shiburingaru",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-010",
+    "localId": "010",
+    "name": "Leafeon ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Forest Breath",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may take a {G} Energy from your Energy Zone and attach it to 1 of your {G} Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Solar Beam",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-011",
+    "localId": "011",
+    "name": "Houndour",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-012",
+    "localId": "012",
+    "name": "Houndoom",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Corner",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-013",
+    "localId": "013",
+    "name": "Heatran",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Speed Link",
+        "effect": "If you have Arceus or Arceus ex in play, this Pokémon has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ragin' Mad Strike",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": "40+",
+        "effect": "If this Pokémon has damage on it, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kazumasa Yasukuni",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-014",
+    "localId": "014",
+    "name": "Marill",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tika Matsuno",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-015",
+    "localId": "015",
+    "name": "Azumarill",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Waterfall",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "miki kudo",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-016",
+    "localId": "016",
+    "name": "Barboach",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mud-Slap",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-017",
+    "localId": "017",
+    "name": "Whiscash",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thrash",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "effect": "Flip a coin. If heads, this attack does 60 more damage. If tails, this Pokémon also does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shinya Komatsu",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-018",
+    "localId": "018",
+    "name": "Snorunt",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Icicle",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sowsow",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-019",
+    "localId": "019",
+    "name": "Froslass",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Blizzard",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "This attack also does 10 damage to each of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-020",
+    "localId": "020",
+    "name": "Snover",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Corkscrew Punch",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "otumami",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-021",
+    "localId": "021",
+    "name": "Abomasnow",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Vigor Link",
+        "effect": "If you have Arceus or Arceus ex in play, attacks used by this Pokémon cost 1 less {C} Energy."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mega Punch",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-022",
+    "localId": "022",
+    "name": "Glaceon ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Snowy Terrain",
+        "effect": "During Pokémon Checkup, if this Pokémon is in the Active Spot, do 10 damage to your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Freezing Wind",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-023",
+    "localId": "023",
+    "name": "Origin Forme Palkia",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zone Smash",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "60+",
+        "effect": "Flip a coin. If heads, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "toriyufu",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-024",
+    "localId": "024",
+    "name": "Phione",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Pulse",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 40,
+        "effect": "Your opponent's Active Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "AKIRA EGAWA",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-025",
+    "localId": "025",
+    "name": "Pikachu",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spark",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": "This attack also does 10 damage to 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-026",
+    "localId": "026",
+    "name": "Raichu",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Resilience Link",
+        "effect": "If you have Arceus or Arceus ex in play, this Pokémon takes −30 damage from attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Spark",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 40,
+        "effect": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nisota Niso",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-027",
+    "localId": "027",
+    "name": "Electrike",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zap Kick",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-028",
+    "localId": "028",
+    "name": "Manectric",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flash",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 40,
+        "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-029",
+    "localId": "029",
+    "name": "Clefairy",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smack",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "rika",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-030",
+    "localId": "030",
+    "name": "Clefable",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Moonblast",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your opponent's next turn, attacks used by the Defending Pokémon do −30 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "sui",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-031",
+    "localId": "031",
+    "name": "Gastly",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Astonish",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, your opponent reveals a random card from their hand and shuffles it into their deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuu Nishida",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-032",
+    "localId": "032",
+    "name": "Haunter",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mumble",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Eri Yamaki",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-033",
+    "localId": "033",
+    "name": "Gengar",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnoblast",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 70,
+        "effect": "Your opponent's Active Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-034",
+    "localId": "034",
+    "name": "Unown",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "CHECK",
+        "effect": "Once during your turn, you may choose either player. Look at the top card of that player's deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tetsu Kayama",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-035",
+    "localId": "035",
+    "name": "Rotom",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Speed Link",
+        "effect": "If you have Arceus or Arceus ex in play, this Pokémon has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dash Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 20 damage to 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Anesaki Dynamic",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-036",
+    "localId": "036",
+    "name": "Sudowoodo",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fighting Headbutt",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": "If your opponent's Active Pokémon is a Pokémon {ex}, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-037",
+    "localId": "037",
+    "name": "Phanpy",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rollout",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Asako Ito",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-038",
+    "localId": "038",
+    "name": "Donphan",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rolling Spin",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 60,
+        "effect": "During your next turn, this Pokémon's Rolling Spin attack does +60 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-039",
+    "localId": "039",
+    "name": "Larvitar",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Corkscrew Punch",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-040",
+    "localId": "040",
+    "name": "Pupitar",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Speed Attack",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-041",
+    "localId": "041",
+    "name": "Tyranitar",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Power Link",
+        "effect": "If you have Arceus or Arceus ex in play, attacks used by this Pokémon do +30 damage to your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Land Crush",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-042",
+    "localId": "042",
+    "name": "Nosepass",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Satoshi Shirai",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-043",
+    "localId": "043",
+    "name": "Meditite",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Kick",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mina Nakai",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-044",
+    "localId": "044",
+    "name": "Medicham",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Kick Shot",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 80,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tetsu Kayama",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-045",
+    "localId": "045",
+    "name": "Gible",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-046",
+    "localId": "046",
+    "name": "Gabite",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sharp Scythe",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-047",
+    "localId": "047",
+    "name": "Garchomp ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 170,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Linear Attack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon."
+      },
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-048",
+    "localId": "048",
+    "name": "Zubat",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sekio",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-049",
+    "localId": "049",
+    "name": "Golbat",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-050",
+    "localId": "050",
+    "name": "Crobat",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Cunning Link",
+        "effect": "Once during your turn, if you have Arceus or Arceus ex in play, you may do 30 damage to your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Darkness Fang",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "AKIRA EGAWA",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-051",
+    "localId": "051",
+    "name": "Croagunk",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "SATOSHI NAKAI",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-052",
+    "localId": "052",
+    "name": "Toxicroak",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Toxic",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Poisoned. Do 20 damage to this Pokémon instead of the usual amount for this Special Condition."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-053",
+    "localId": "053",
+    "name": "Magnemite",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "OKACHEKE",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-054",
+    "localId": "054",
+    "name": "Magneton",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rolling Attack",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-055",
+    "localId": "055",
+    "name": "Magnezone",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Resilience Link",
+        "effect": "If you have Arceus or Arceus ex in play, this Pokémon takes −30 damage from attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Power Beam",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "toriyufu",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-056",
+    "localId": "056",
+    "name": "Mawile",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Iron Beam Breaker",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If your opponent's Active Pokémon is a {M} Pokémon, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "tetsuya koizumi",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-057",
+    "localId": "057",
+    "name": "Probopass ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 160,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Defensive Unit",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "During your opponent's next turn, this Pokémon takes −20 damage from attacks."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-058",
+    "localId": "058",
+    "name": "Bronzor",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-059",
+    "localId": "059",
+    "name": "Bronzong",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Psychic",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-060",
+    "localId": "060",
+    "name": "Origin Forme Dialga",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Time Mash",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Flip a coin. If tails, during your next turn, this Pokémon can't attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "akagi",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-061",
+    "localId": "061",
+    "name": "Giratina",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crisis Dive",
+        "cost": [
+          "Grass",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard 2 random Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-062",
+    "localId": "062",
+    "name": "Eevee",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Whap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-063",
+    "localId": "063",
+    "name": "Snorlax",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collapse",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "This Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "burari",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-064",
+    "localId": "064",
+    "name": "Hoothoot",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-065",
+    "localId": "065",
+    "name": "Noctowl",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Silent Wing",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Your opponent reveals their hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "DOM",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-066",
+    "localId": "066",
+    "name": "Starly",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Glide",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Apios",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-067",
+    "localId": "067",
+    "name": "Staravia",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-068",
+    "localId": "068",
+    "name": "Staraptor",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Brave Bird",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "This Pokémon also does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Minahamu",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-069",
+    "localId": "069",
+    "name": "Shaymin",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Sky Support",
+        "effect": "As long as this Pokémon is on your Bench, your Active Basic Pokémon's Retreat Cost is 1 less."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Flap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-070",
+    "localId": "070",
+    "name": "Arceus",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Power Blast",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard a random Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Nurikabe",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-071",
+    "localId": "071",
+    "name": "Arceus ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Fabled Luster",
+        "effect": "This Pokémon can't be affected by any Special Conditions."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ultimate Force",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70+",
+        "effect": "This attack does 20 more damage for each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-072",
+    "localId": "072",
+    "name": "Irida",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Atsushi Furusawa",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-073",
+    "localId": "073",
+    "name": "Celestic Town Elder",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yuu Nishida",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-074",
+    "localId": "074",
+    "name": "Barry",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-075",
+    "localId": "075",
+    "name": "Adaman",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "akagi",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-076",
+    "localId": "076",
+    "name": "Houndoom",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Corner",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "matazo",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-077",
+    "localId": "077",
+    "name": "Marill",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Taiga Kayama",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-078",
+    "localId": "078",
+    "name": "Unown",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "CHECK",
+        "effect": "Once during your turn, you may choose either player. Look at the top card of that player's deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "IKEDA Saki",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-079",
+    "localId": "079",
+    "name": "Sudowoodo",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fighting Headbutt",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Yuriko Akase",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-080",
+    "localId": "080",
+    "name": "Magnemite",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yukihiro Tada",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-081",
+    "localId": "081",
+    "name": "Shaymin",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Sky Support",
+        "effect": "As long as this Pokémon is on your Bench, your Active Basic Pokémon's Retreat Cost is 1 less."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Flap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MINAMINAMI Take",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-082",
+    "localId": "082",
+    "name": "Leafeon ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Forest Breath",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may take a {G} Energy from your Energy Zone and attach it to 1 of your {G} Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Solar Beam",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-083",
+    "localId": "083",
+    "name": "Glaceon ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Snowy Terrain",
+        "effect": "During Pokémon Checkup, if this Pokémon is in the Active Spot, do 10 damage to your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Freezing Wind",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-084",
+    "localId": "084",
+    "name": "Garchomp ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 170,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Linear Attack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon."
+      },
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-085",
+    "localId": "085",
+    "name": "Probopass ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 160,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Defensive Unit",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "During your opponent's next turn, this Pokémon takes −20 damage from attacks."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-086",
+    "localId": "086",
+    "name": "Arceus ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Fabled Luster",
+        "effect": "This Pokémon can't be affected by any Special Conditions."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ultimate Force",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70+",
+        "effect": "This attack does 20 more damage for each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-087",
+    "localId": "087",
+    "name": "Irida",
+    "rarity": "Two Star",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Atsushi Furusawa",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-088",
+    "localId": "088",
+    "name": "Celestic Town Elder",
+    "rarity": "Two Star",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yuu Nishida",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-089",
+    "localId": "089",
+    "name": "Barry",
+    "rarity": "Two Star",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-090",
+    "localId": "090",
+    "name": "Adaman",
+    "rarity": "Two Star",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "akagi",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-091",
+    "localId": "091",
+    "name": "Leafeon ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Forest Breath",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may take a {G} Energy from your Energy Zone and attach it to 1 of your {G} Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Solar Beam",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "saino misaki",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-092",
+    "localId": "092",
+    "name": "Glaceon ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Snowy Terrain",
+        "effect": "During Pokémon Checkup, if this Pokémon is in the Active Spot, do 10 damage to your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Freezing Wind",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "rika",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-093",
+    "localId": "093",
+    "name": "Garchomp ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 170,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Linear Attack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon."
+      },
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "toriyufu",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-094",
+    "localId": "094",
+    "name": "Probopass ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 160,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Defensive Unit",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "During your opponent's next turn, this Pokémon takes −20 damage from attacks."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masa",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-095",
+    "localId": "095",
+    "name": "Arceus ex",
+    "rarity": "Three Star",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Fabled Luster",
+        "effect": "This Pokémon can't be affected by any Special Conditions."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ultimate Force",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70+",
+        "effect": "This attack does 20 more damage for each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Takumi Wada",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  },
+  {
+    "id": "A2a-096",
+    "localId": "096",
+    "name": "Arceus ex",
+    "rarity": "Crown",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Fabled Luster",
+        "effect": "This Pokémon can't be affected by any Special Conditions."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ultimate Force",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70+",
+        "effect": "This attack does 20 more damage for each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A2a",
+      "name": "Triumphant Light"
+    }
+  }
+]

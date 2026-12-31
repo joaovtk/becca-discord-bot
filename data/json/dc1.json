@@ -1,0 +1,1238 @@
+[
+  {
+    "id": "dc1-1",
+    "localId": "1",
+    "name": "Team Magma's Numel",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ember",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-2",
+    "localId": "2",
+    "name": "Team Magma's Camerupt",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Burning Draft",
+        "effect": "Once during your turn (before your attack), you may attach a {F} or {R} Energy card from your discard pile to this Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Flame Ball",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Move a basic Energy from this Pokémon to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-3",
+    "localId": "3",
+    "name": "Team Aqua's Spheal",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-4",
+    "localId": "4",
+    "name": "Team Aqua's Sealeo",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Splatter",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 20 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Hail Storm",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60＋",
+        "effect": "If your opponent's Active Pokémon is a Team Magma Pokémon, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-5",
+    "localId": "5",
+    "name": "Team Aqua's Walrein",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Power Blow",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "This attack does 30 damage times the amount of Energy attached to this Pokémon."
+      },
+      {
+        "name": "Dual Blizzard",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard 2 {W} Energy attached to this Pokémon. This attack does 80 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-6",
+    "localId": "6",
+    "name": "Team Aqua's Kyogre EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 190,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Power Saver",
+        "effect": "If there are 4 or fewer Team Aqua Pokémon in play, this Pokémon can't attack."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aqua Impact",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "80＋",
+        "effect": "This attack does 20 more damage for each {C} in your opponent's Active Pokémon's Retreat Cost."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-7",
+    "localId": "7",
+    "name": "Team Aqua's Grimer",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Mud-Slap",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-8",
+    "localId": "8",
+    "name": "Team Aqua's Muk",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Sludge Festival",
+        "effect": "The Retreat Cost of each Pokémon in play (except for Team Aqua Pokémon) is {C} more."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Pester",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60＋",
+        "effect": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-9",
+    "localId": "9",
+    "name": "Team Aqua's Seviper",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Venomous Fang",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Poisoned."
+      },
+      {
+        "name": "Venom Tail",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "If your opponent's Active Pokémon is affected by a Special Condition, discard an Energy attached to that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-10",
+    "localId": "10",
+    "name": "Team Magma's Baltoy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Telekinesis",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 20 damage to 1 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-11",
+    "localId": "11",
+    "name": "Team Magma's Claydol",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Magma Switch",
+        "effect": "Once during your turn (before your attack), you may move a basic Energy from 1 of your Pokémon to 1 of your Team Magma Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Power Beam",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-12",
+    "localId": "12",
+    "name": "Team Magma's Aron",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-13",
+    "localId": "13",
+    "name": "Team Magma's Lairon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Take Down",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "This Pokémon does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-14",
+    "localId": "14",
+    "name": "Team Magma's Aggron",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rock Stomp",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "40×",
+        "effect": "Discard as many {F} Energy attached to your Pokémon as you like. This attack does 40 damage times the amount of {F} Energy you discarded."
+      },
+      {
+        "name": "Boulder Storm",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This attack does 20 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-15",
+    "localId": "15",
+    "name": "Team Magma's Groudon EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 190,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Power Saver",
+        "effect": "If there are 4 or fewer Team Magma Pokémon in play, this Pokémon can't attack."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Magma Quake",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "80＋",
+        "effect": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-16",
+    "localId": "16",
+    "name": "Team Aqua's Poochyena",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Roar",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent switches his or her Active Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Bite",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-17",
+    "localId": "17",
+    "name": "Team Magma's Poochyena",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Infiltrate",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent reveals his or her hand."
+      },
+      {
+        "name": "Bite",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-18",
+    "localId": "18",
+    "name": "Team Aqua's Mightyena",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Teampact",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip a coin for each Team Aqua Pokémon you have in play. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Crunch",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Flip a coin. If heads, discard an Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-19",
+    "localId": "19",
+    "name": "Team Magma's Mightyena",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Hostile Fang",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "80＋",
+        "effect": "If your opponent's Active Pokémon is a Team Aqua Pokémon, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-20",
+    "localId": "20",
+    "name": "Team Aqua's Carvanha",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fin Smack",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": "10×",
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-21",
+    "localId": "21",
+    "name": "Team Aqua's Sharpedo",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Aqua Search",
+        "effect": "Once during your turn (before your attack), you may search your deck for a Team Aqua Pokémon, reveal it, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sharp Fang",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-22",
+    "localId": "22",
+    "name": "Team Magma's Zangoose",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Basic Team Magma Pokémon and put them onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Team Play",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "This attack does 20 damage times the number of Team Magma Pokémon on your Bench."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-23",
+    "localId": "23",
+    "name": "Aqua Diffuser",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Aqua Diffuser",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Confused and Poisoned."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-24",
+    "localId": "24",
+    "name": "Magma Pointer",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Magma Pointer",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "This attack does 20 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-25",
+    "localId": "25",
+    "name": "Team Aqua Admin",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "GAME FREAK inc.",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-26",
+    "localId": "26",
+    "name": "Team Aqua Grunt",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "GAME FREAK inc.",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-27",
+    "localId": "27",
+    "name": "Team Aqua's Great Ball",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-28",
+    "localId": "28",
+    "name": "Team Aqua's Secret Base",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-29",
+    "localId": "29",
+    "name": "Team Magma Admin",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "GAME FREAK inc.",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-30",
+    "localId": "30",
+    "name": "Team Magma Grunt",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "GAME FREAK inc.",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-31",
+    "localId": "31",
+    "name": "Team Magma's Great Ball",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-32",
+    "localId": "32",
+    "name": "Team Magma's Secret Base",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-33",
+    "localId": "33",
+    "name": "Double Aqua Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  },
+  {
+    "id": "dc1-34",
+    "localId": "34",
+    "name": "Double Magma Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "dc1",
+      "name": "Double Crisis"
+    }
+  }
+]

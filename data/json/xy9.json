@@ -1,0 +1,4992 @@
+[
+  {
+    "id": "xy9-1",
+    "localId": "1",
+    "name": "Chikorita",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Blot",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-2",
+    "localId": "2",
+    "name": "Bayleef",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Body Slam",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Vine Whip",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-3",
+    "localId": "3",
+    "name": "Meganium",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Overgrow",
+        "effect": "If this Pokémon's remaining HP is 50 or less, its attacks do 70 more damage to your opponent's Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Green Force",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Heal from this Pokémon the same amount of damage you did to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-4",
+    "localId": "4",
+    "name": "Seedot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-5",
+    "localId": "5",
+    "name": "Kricketot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bug Hunch",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 3 Grass Pokémon, reveal them, and put them into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-6",
+    "localId": "6",
+    "name": "Kricketune",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Screech",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your next turn, any damage done to the Defending Pokémon by attacks is increased by 60 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Slash",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-7",
+    "localId": "7",
+    "name": "Petilil",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Aromatherapy",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Heal 10 damage from each of your Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-8",
+    "localId": "8",
+    "name": "Lilligant",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Boo-Hoo",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "If your opponent attaches an Energy card from his or her hand to the Defending Pokémon during his or her next turn, that Pokémon will be Asleep."
+      },
+      {
+        "name": "Leaf Slice",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-9",
+    "localId": "9",
+    "name": "Durant",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mountain Munch",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Discard the top card of your opponent's deck."
+      },
+      {
+        "name": "Scrape Down",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If this Pokémon has any damage counters on it, discard the top 4 cards of your opponent's deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-10",
+    "localId": "10",
+    "name": "Growlithe",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "match",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-11",
+    "localId": "11",
+    "name": "Arcanine",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flop",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Flamethrower",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "match",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-12",
+    "localId": "12",
+    "name": "Numel",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Combustion",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-13",
+    "localId": "13",
+    "name": "Camerupt",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Eruption",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "effect": "Each player discards the top card of his or her deck. This attack does 60 more damage for each Energy card discarded in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-14",
+    "localId": "14",
+    "name": "Emboar EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spiral Punch",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin until you get tails. This attack does 20 more damage for each heads."
+      },
+      {
+        "name": "Strong Flare",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "Discard 2 Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-15",
+    "localId": "15",
+    "name": "Heatmor",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Reinforced Flame",
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20+",
+        "effect": "If this Pokémon has a Pokémon Tool card attached to it, this attack does 20 more damage."
+      },
+      {
+        "name": "Heat Blast",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "match",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-16",
+    "localId": "16",
+    "name": "Psyduck",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stampede",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-17",
+    "localId": "17",
+    "name": "Golduck",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Derail",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "Discard a Special Energy attached to your opponent's Active Pokémon."
+      },
+      {
+        "name": "Hydro Splash",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-18",
+    "localId": "18",
+    "name": "Golduck BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "BREAK",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Hyper Transfer",
+        "effect": "As often as you like during your turn (before your attack), you may move a basic Energy from 1 of your Pokémon to another of your Pokémon."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-19",
+    "localId": "19",
+    "name": "Slowpoke",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Tail Lure",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Pokémon, reveal it, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-20",
+    "localId": "20",
+    "name": "Slowbro",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Careless Head",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 50 more damage."
+      },
+      {
+        "name": "Walk-Off Homer",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If you use this attack when you have only 1 Prize card left, you win this game."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-21",
+    "localId": "21",
+    "name": "Slowking",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Royal Flash",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, move an Energy from your opponent's Active Pokémon to 1 of his or her Benched Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psych Up",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "During your next turn, this Pokémon's Psych Up attack does 40 more damage (before applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-22",
+    "localId": "22",
+    "name": "Shellder",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Razor Shell",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-23",
+    "localId": "23",
+    "name": "Shellder",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Clamp",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-24",
+    "localId": "24",
+    "name": "Cloyster",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sudden Grip",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "If this Pokémon evolved from Shellder during this turn, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Surf",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Saya Tsuruta",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-25",
+    "localId": "25",
+    "name": "Staryu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smack",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Hiroki Asanuma",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-26",
+    "localId": "26",
+    "name": "Gyarados EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stormy Seas",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin until you get tails. For each heads, search your deck for a Water Energy card and attach it to this Pokémon. Shuffle your deck afterward."
+      },
+      {
+        "name": "Splash Burn",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "This attack does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-27",
+    "localId": "27",
+    "name": "M Gyarados EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 240,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Blast Geyser",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "120+",
+        "effect": "You may do 20 more damage for each Water Energy attached to this Pokémon. If you do, discard the top 2 cards of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-28",
+    "localId": "28",
+    "name": "Lapras",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Errand-Running",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Trainer card, reveal it, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Water Splash",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-29",
+    "localId": "29",
+    "name": "Corsola",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spike Cannon",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Power Gem",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-30",
+    "localId": "30",
+    "name": "Suicune",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Wind Charm",
+        "effect": "As long as this Pokémon is your Active Pokémon, prevent all effects of your opponent's attacks, except damage, done to each of your Pokémon. (Existing effects are not removed.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aurora Beam",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 110,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-31",
+    "localId": "31",
+    "name": "Palkia EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Aqua Turbo",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 40,
+        "effect": "Search your deck for 2 Water Energy cards and attach them to 1 of your Benched Pokémon. Shuffle your deck afterward."
+      },
+      {
+        "name": "Pearl Hurricane",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 120,
+        "effect": "This attack does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-32",
+    "localId": "32",
+    "name": "Manaphy EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Aqua Tube",
+        "effect": "Each of your Pokémon that has any Water Energy attached to it has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mineral Pump",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 60,
+        "effect": "Heal 30 damage from each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-33",
+    "localId": "33",
+    "name": "Tympole",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Get Loud",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Round",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "This attack does 10 damage times the number of your Pokémon that have the Round attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-34",
+    "localId": "34",
+    "name": "Palpitoad",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Frog Hop",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      },
+      {
+        "name": "Mud Shot",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ayaka Yoshida",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-35",
+    "localId": "35",
+    "name": "Seismitoad",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Siphon Off",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Attach 3 Energy cards from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Shaky Fall",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 90,
+        "effect": "Your opponent's Active Pokémon is now Confused. That Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-36",
+    "localId": "36",
+    "name": "Ducklett",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lunge",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-37",
+    "localId": "37",
+    "name": "Swanna",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Brave Bird",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This Pokémon does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "sui",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-38",
+    "localId": "38",
+    "name": "Froakie",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bubble",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-39",
+    "localId": "39",
+    "name": "Frogadier",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Duplicates",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 3 Frogadier and put them onto your Bench. Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-40",
+    "localId": "40",
+    "name": "Greninja",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shadow Stitching",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Until the end of your opponent's next turn, each Pokémon your opponent has in play, in his or her hand, and in his or her discard pile has no Abilities. (This includes cards that come into play on that turn.)"
+      },
+      {
+        "name": "Moonlight Slash",
+        "cost": [
+          "Water"
+        ],
+        "damage": "60+",
+        "effect": "You may return a Water Energy from this Pokémon to your hand. If you do, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-41",
+    "localId": "41",
+    "name": "Greninja BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 170,
+    "stage": "BREAK",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Giant Water Shuriken",
+        "effect": "Once during your turn (before your attack), if this Pokémon is your Active Pokémon, you may discard a Water Energy card from your hand. If you do, put 6 damage counters on 1 of your opponent's Pokémon."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-42",
+    "localId": "42",
+    "name": "Electabuzz",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Knuckle Punch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-43",
+    "localId": "43",
+    "name": "Electivire",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Knuckle Punch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Electroslug",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-44",
+    "localId": "44",
+    "name": "Shinx",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Roar",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent switches his or her Active Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Flop",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Saya Tsuruta",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-45",
+    "localId": "45",
+    "name": "Luxio",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Thunder Fang",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-46",
+    "localId": "46",
+    "name": "Luxray",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Snarl",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-47",
+    "localId": "47",
+    "name": "Luxray BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 170,
+    "stage": "BREAK",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wild Fury",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "130+",
+        "effect": "Flip a coin until you get tails. This attack does 40 more damage for each heads."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-48",
+    "localId": "48",
+    "name": "Blitzle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Reckless Charge",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "This Pokémon does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-49",
+    "localId": "49",
+    "name": "Zebstrika",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Zap Zone",
+        "effect": "Damage from the attacks of your Lightning Pokémon isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crashing Bolt",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "If your opponent's Active Pokémon has Fighting Resistance, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-50",
+    "localId": "50",
+    "name": "Drowzee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mumble",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Focused Wish",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-51",
+    "localId": "51",
+    "name": "Hypno",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Goodnight, Babies",
+        "effect": "Once during your turn (before your attack), you may leave both Active Pokémon Asleep."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Zen Headbutt",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-52",
+    "localId": "52",
+    "name": "Espeon EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Miraculous Shine",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Devolve each of your opponent's evolved Pokémon and put the highest Stage Evolution card on it into your opponent's hand."
+      },
+      {
+        "name": "Psyshock",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ayaka Yoshida",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-53",
+    "localId": "53",
+    "name": "Skorupi",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pin Missile",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip 4 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-54",
+    "localId": "54",
+    "name": "Drapion",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Claws",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      },
+      {
+        "name": "Heavy Impact",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-55",
+    "localId": "55",
+    "name": "Sigilyph",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Reflective Shield",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, if this Pokémon is damaged by an attack (even if this Pokémon is Knocked Out), put 5 damage counters on the Attacking Pokémon."
+      },
+      {
+        "name": "Psy Report",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 30,
+        "effect": "Your opponent reveals his or her hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-56",
+    "localId": "56",
+    "name": "Trubbish",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Acid Spray",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, discard an Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "OOYAMA",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-57",
+    "localId": "57",
+    "name": "Garbodor",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Garbotoxin",
+        "effect": "If this Pokémon has a Pokémon Tool card attached to it, each Pokémon in play, in each player's hand, and in each player's discard pile has no Abilities (except for Garbotoxin)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Offensive Bomb",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Your opponent's Active Pokémon is now Confused and Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-58",
+    "localId": "58",
+    "name": "Espurr",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-59",
+    "localId": "59",
+    "name": "Meowstic",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Present",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach up to 2 Energy cards from your hand to 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Psyshot",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-60",
+    "localId": "60",
+    "name": "Honedge",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stab",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 1 damage counter on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-61",
+    "localId": "61",
+    "name": "Doublade",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stab Deeply",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put 3 damage counters on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-62",
+    "localId": "62",
+    "name": "Aegislash",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Painful Sword",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Double the number of damage counters on each of your opponent's Pokémon."
+      },
+      {
+        "name": "Megaton Slash",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "This attack does 10 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-63",
+    "localId": "63",
+    "name": "Skrelp",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hide",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-64",
+    "localId": "64",
+    "name": "Phantump",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ascension",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a card that evolves from this Pokémon and put it onto this Pokémon. (This counts as evolving this Pokémon.) Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-65",
+    "localId": "65",
+    "name": "Trevenant",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Nervous Seed",
+        "effect": "As long as this Pokémon is your Active Pokémon, your opponent's Basic Pokémon's attacks cost Colorless more."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Energy Press",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70+",
+        "effect": "This attack does 10 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-66",
+    "localId": "66",
+    "name": "Trevenant BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 160,
+    "stage": "BREAK",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Silent Fear",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put 3 damage counters on each of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-67",
+    "localId": "67",
+    "name": "Sudowoodo",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Watch and Learn",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If your opponent's Pokémon used an attack during his or her last turn, use it as this attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-68",
+    "localId": "68",
+    "name": "Gible",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Never Enough",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Discard a card from your hand. If you do, draw 2 cards."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-69",
+    "localId": "69",
+    "name": "Gabite",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sand Tomb",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-70",
+    "localId": "70",
+    "name": "Garchomp",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Turbo Assault",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 60,
+        "effect": "Attach an Energy card from your discard pile to 1 of your Pokémon."
+      },
+      {
+        "name": "Bite Off",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "80+",
+        "effect": "If your opponent's Active Pokémon is a Pokémon-EX, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-71",
+    "localId": "71",
+    "name": "Pancham",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Light Punch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Confront",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-72",
+    "localId": "72",
+    "name": "Nuzleaf",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Corkscrew Punch",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Razor Wind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-73",
+    "localId": "73",
+    "name": "Shiftry",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Roll Up",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip 3 coins. If any of them are heads, your opponent reveals his or her hand. Then, for each heads, discard a card from your opponent's hand."
+      },
+      {
+        "name": "Otherworldly Return",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Put a Trainer card from your discard pile into your hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-74",
+    "localId": "74",
+    "name": "Darkrai EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dark Pulse",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "This attack does 20 more damage for each Darkness Energy attached to all of your Pokémon."
+      },
+      {
+        "name": "Dark Head",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "effect": "If your opponent's Active Pokémon is Asleep, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-75",
+    "localId": "75",
+    "name": "Pangoro",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Parting Shot",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon. During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 60 (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Buster Swing",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 90,
+        "effect": "This attack's damage isn't affected by Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-76",
+    "localId": "76",
+    "name": "Scizor EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Steel Wing",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 20,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Gale Thrust",
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "damage": "50+",
+        "effect": "If this Pokémon was on the Bench and became your Active Pokémon this turn, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-77",
+    "localId": "77",
+    "name": "M Scizor EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Iron Crusher",
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "damage": 120,
+        "effect": "You may discard a Special Energy attached to your opponent's Active Pokémon or a Stadium card in play."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-78",
+    "localId": "78",
+    "name": "Mawile",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tight Jaw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Cavernous Chomp",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-79",
+    "localId": "79",
+    "name": "Ferroseed",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Harden",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, if this Pokémon would be damaged by an attack, prevent that attack's damage done to this Pokémon if that damage is 60 or less."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Satoshi Shirai",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-80",
+    "localId": "80",
+    "name": "Ferrothorn",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Metal Claw",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      },
+      {
+        "name": "Spike Lash",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 10 damage to each of your opponent's Pokémon for each Colorless in that Pokémon's Retreat Cost. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-81",
+    "localId": "81",
+    "name": "Clefairy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sing",
+        "cost": [
+          "Fairy"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Asleep."
+      },
+      {
+        "name": "Double Slap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-82",
+    "localId": "82",
+    "name": "Clefable",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Moon Barrier",
+        "cost": [
+          "Fairy"
+        ],
+        "damage": 30,
+        "effect": "During your opponent's next turn, prevent all effects of attacks, including damage, done to this Pokémon by Dragon Pokémon."
+      },
+      {
+        "name": "Tumbling Attack",
+        "cost": [
+          "Fairy",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-83",
+    "localId": "83",
+    "name": "Togekiss EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mighty Wind",
+        "cost": [
+          "Fairy"
+        ],
+        "damage": 20,
+        "effect": "You may attach an Energy card from your hand to 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Hurricane Wing",
+        "cost": [
+          "Fairy",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50×",
+        "effect": "Flip 4 coins. This attack does 50 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-84",
+    "localId": "84",
+    "name": "Spritzee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-85",
+    "localId": "85",
+    "name": "Aromatisse",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dizzying Cologne",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If your opponent's Active Pokémon is a Pokémon-EX, this attack does 40 more damage."
+      },
+      {
+        "name": "Fairy Wind",
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-86",
+    "localId": "86",
+    "name": "Dragalge",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Severe Poison",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Poisoned. Put 4 damage counters instead of 1 on that Pokémon between turns."
+      },
+      {
+        "name": "Dragon Pulse",
+        "cost": [
+          "Water",
+          "Psychic"
+        ],
+        "damage": 60,
+        "effect": "Discard the top card of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fairy",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-87",
+    "localId": "87",
+    "name": "Rattata",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dangerous Suspicion",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card. Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-88",
+    "localId": "88",
+    "name": "Raticate",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Antibodies",
+        "effect": "This Pokémon can't be affected by any Special Conditions. (Remove any Special Conditions affecting this Pokémon.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dirty Shock",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Poisoned. Discard all Pokémon Tool cards attached to that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-89",
+    "localId": "89",
+    "name": "Raticate BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 110,
+    "stage": "BREAK",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Super Fang",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put damage counters on your opponent's Active Pokémon until its remaining HP is 10."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-90",
+    "localId": "90",
+    "name": "Dunsparce",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-91",
+    "localId": "91",
+    "name": "Stantler",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mystifying Horns",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "name": "Big Charge",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "If you have any Mega Evolution Pokémon on your Bench, this attack does 50 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-92",
+    "localId": "92",
+    "name": "Ho-Oh EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Purifying Fire",
+        "effect": "Once during your turn (before your attack), if this Pokémon has any basic Fire Energy attached to it, you may heal 50 damage from it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Elemental Feather",
+        "cost": [
+          "Grass",
+          "Water",
+          "Lightning"
+        ],
+        "damage": 130,
+        "effect": "This attack does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-93",
+    "localId": "93",
+    "name": "Glameow",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Act Cute",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent puts a card from his or her hand on the bottom of his or her deck."
+      },
+      {
+        "name": "Scratch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Saya Tsuruta",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-94",
+    "localId": "94",
+    "name": "Purugly",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Nyan Press",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "Flip a coin. If heads, this attack does 40 more damage. If tails, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-95",
+    "localId": "95",
+    "name": "Furfrou",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Tight Jaw",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-96",
+    "localId": "96",
+    "name": "All-Night Party",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-97",
+    "localId": "97",
+    "name": "Bursting Balloon",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-98",
+    "localId": "98",
+    "name": "Delinquent",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yusuke Ohmura",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-98a",
+    "localId": "98a",
+    "name": "Delinquent",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Megumi Mizutani",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-98b",
+    "localId": "98b",
+    "name": "Delinquent",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yusuke Ohmura",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-99",
+    "localId": "99",
+    "name": "Fighting Fury Belt",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-100",
+    "localId": "100",
+    "name": "Great Ball",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-101",
+    "localId": "101",
+    "name": "Gyarados Spirit Link",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-102",
+    "localId": "102",
+    "name": "Max Elixir",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-103",
+    "localId": "103",
+    "name": "Max Potion",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-104",
+    "localId": "104",
+    "name": "Misty's Determination",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-105",
+    "localId": "105",
+    "name": "Pokémon Catcher",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-106",
+    "localId": "106",
+    "name": "Potion",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-107",
+    "localId": "107",
+    "name": "Professor Sycamore",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yusuke Ohmura",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-107a",
+    "localId": "107a",
+    "name": "Professor Sycamore",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yusuke Ohmura",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-108",
+    "localId": "108",
+    "name": "Psychic's Third Eye",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yusuke Ohmura",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-109",
+    "localId": "109",
+    "name": "Puzzle of Time",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-110",
+    "localId": "110",
+    "name": "Reverse Valley",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-111",
+    "localId": "111",
+    "name": "Scizor Spirit Link",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-112",
+    "localId": "112",
+    "name": "Tierno",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-113",
+    "localId": "113",
+    "name": "Splash Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-114",
+    "localId": "114",
+    "name": "Gyarados EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stormy Seas",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin until you get tails. For each heads, search your deck for a Water Energy card and attach it to this Pokémon. Shuffle your deck afterward."
+      },
+      {
+        "name": "Splash Burn",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "This attack does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-115",
+    "localId": "115",
+    "name": "M Gyarados EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 240,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Blast Geyser",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "120+",
+        "effect": "You may do 20 more damage for each Water Energy attached to this Pokémon. If you do, discard the top 2 cards of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-116",
+    "localId": "116",
+    "name": "Manaphy EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Aqua Tube",
+        "effect": "Each of your Pokémon that has any Water Energy attached to it has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mineral Pump",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 60,
+        "effect": "Heal 30 damage from each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-117",
+    "localId": "117",
+    "name": "Espeon EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Miraculous Shine",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Devolve each of your opponent's evolved Pokémon and put the highest Stage Evolution card on it into your opponent's hand."
+      },
+      {
+        "name": "Psyshock",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-118",
+    "localId": "118",
+    "name": "Darkrai EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dark Pulse",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "This attack does 20 more damage for each Darkness Energy attached to all of your Pokémon."
+      },
+      {
+        "name": "Dark Head",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "effect": "If your opponent's Active Pokémon is Asleep, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-119",
+    "localId": "119",
+    "name": "Scizor EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Steel Wing",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 20,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Gale Thrust",
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "damage": "50+",
+        "effect": "If this Pokémon was on the Bench and became your Active Pokémon this turn, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-120",
+    "localId": "120",
+    "name": "M Scizor EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Iron Crusher",
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "damage": 120,
+        "effect": "You may discard a Special Energy attached to your opponent's Active Pokémon or a Stadium card in play."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-121",
+    "localId": "121",
+    "name": "Ho-Oh EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Purifying Fire",
+        "effect": "Once during your turn (before your attack), if this Pokémon has any basic Fire Energy attached to it, you may heal 50 damage from it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Elemental Feather",
+        "cost": [
+          "Grass",
+          "Water",
+          "Lightning"
+        ],
+        "damage": 130,
+        "effect": "This attack does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-122",
+    "localId": "122",
+    "name": "Skyla",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Megumi Mizutani",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  },
+  {
+    "id": "xy9-123",
+    "localId": "123",
+    "name": "Gyarados EX",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stormy Seas",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin until you get tails. For each heads, search your deck for a Water Energy card and attach it to this Pokémon. Shuffle your deck afterward."
+      },
+      {
+        "name": "Splash Burn",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "This attack does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy9",
+      "name": "BREAKpoint"
+    }
+  }
+]

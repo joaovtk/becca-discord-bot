@@ -1,0 +1,4396 @@
+[
+  {
+    "id": "bwp-BW01",
+    "localId": "BW01",
+    "name": "Snivy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slam",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20x",
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW02",
+    "localId": "BW02",
+    "name": "Tepig",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ember",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW03",
+    "localId": "BW03",
+    "name": "Oshawott",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Pulse",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW04",
+    "localId": "BW04",
+    "name": "Reshiram",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Outrage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Blue Flare",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard 2 Fire Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW05",
+    "localId": "BW05",
+    "name": "Zekrom",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Outrage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Bolt Strike",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This Pokémon does 40 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW06",
+    "localId": "BW06",
+    "name": "Snivy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Paralyzing Gaze",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Tail Smack",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW07",
+    "localId": "BW07",
+    "name": "Tepig",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Singe",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+      },
+      {
+        "name": "Firebreathing",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW08",
+    "localId": "BW08",
+    "name": "Oshawott",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sleep Pulse",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Surprise Attack",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW09",
+    "localId": "BW09",
+    "name": "Zoroark",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Nasty Plot",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a card and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Foul Play",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of the Defending Pokémon's attacks and use it as this attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW10",
+    "localId": "BW10",
+    "name": "Axew",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dragon Rage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip 2 coins. If either of them is tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW100",
+    "localId": "BW100",
+    "name": "N",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yusuke Ohmura",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW101",
+    "localId": "BW101",
+    "name": "Genesect",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Breaker Bazooka",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard all Grass Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW11",
+    "localId": "BW11",
+    "name": "Pansage",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bullet Seed",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip 4 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW12",
+    "localId": "BW12",
+    "name": "Zorua",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Jump On",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW13",
+    "localId": "BW13",
+    "name": "Minccino",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Tail Smack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW14",
+    "localId": "BW14",
+    "name": "Pansage",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bullet Seed",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip 4 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW15",
+    "localId": "BW15",
+    "name": "Pidove",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gust",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW16",
+    "localId": "BW16",
+    "name": "Axew",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dragon Rage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip 2 coins. If either of them is tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW17",
+    "localId": "BW17",
+    "name": "Ducklett",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW18",
+    "localId": "BW18",
+    "name": "Darumaka",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Searing Flame",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW19",
+    "localId": "BW19",
+    "name": "Zoroark",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Punishment",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "If the Defending Pokémon is a Stage 2 Pokémon, this attack does 20 more damage."
+      },
+      {
+        "name": "Snarl",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your opponent's next turn, damage from the Defending Pokémon attacks is reduced by 20."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW20",
+    "localId": "BW20",
+    "name": "Serperior",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Royal Heal",
+        "effect": "At any time between turns, heal 10 damage from each of your Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leaf Tornado",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Move as many Grass Energy attached to your Pokémon to your other Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW21",
+    "localId": "BW21",
+    "name": "Emboar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Inferno Fandango",
+        "effect": "As often as you like during your turn (before your attack), you may attach a Fire Energy card from your hand to 1 of your Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Heat Crash",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW22",
+    "localId": "BW22",
+    "name": "Samurott",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Shell Armor",
+        "effect": "Any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hydro Pump",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Does 10 more damage for each Water Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW23",
+    "localId": "BW23",
+    "name": "Reshiram",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Outrage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Blue Flare",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard 2 Fire Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW24",
+    "localId": "BW24",
+    "name": "Zekrom",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Outrage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Bolt Strike",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This Pokémon does 40 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW25",
+    "localId": "BW25",
+    "name": "Scraggy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Paralyzing Gaze",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "High Jump Kick",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW26",
+    "localId": "BW26",
+    "name": "Axew",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Big Bite",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW27",
+    "localId": "BW27",
+    "name": "Litwick",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "name": "Will-O-Wisp",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW28",
+    "localId": "BW28",
+    "name": "Tropical Beach",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW29",
+    "localId": "BW29",
+    "name": "Victory Cup",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW30",
+    "localId": "BW30",
+    "name": "Victory Cup",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW31",
+    "localId": "BW31",
+    "name": "Victory Cup",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW32",
+    "localId": "BW32",
+    "name": "Victini",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Victory Star",
+        "effect": "Once during your turn, after you flip any coins for an attack, you may ignore all effects of those coin flips and begin flipping those coins again. You can't use more than 1 Victory Star Ability each turn."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Stored Power",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Move all Energy attached to this Pokémon to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW33",
+    "localId": "BW33",
+    "name": "Riolu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Run Around",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "n/a",
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Hook",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW34",
+    "localId": "BW34",
+    "name": "Luxio",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dazzle Blast",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Random Spark",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "n/a",
+        "effect": "This attack does 40 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW35",
+    "localId": "BW35",
+    "name": "Meowth",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Nap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "n/a",
+        "effect": "Heal 20 damage from this Pokémon."
+      },
+      {
+        "name": "Jump On",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW36",
+    "localId": "BW36",
+    "name": "Reshiram-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Glinting Claw",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      },
+      {
+        "name": "Brave Fire",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "Flip a coin. If tails, this Pokémon does 50 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW37",
+    "localId": "BW37",
+    "name": "Kyurem-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Frozen Wings",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Discard a Special Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Hail Blizzard",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This Pokémon can't use Hail Blizzard during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW38",
+    "localId": "BW38",
+    "name": "Zekrom-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Glinting Claw",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      },
+      {
+        "name": "Strong Volt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "Discard 2 Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW39",
+    "localId": "BW39",
+    "name": "Battle City",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW40",
+    "localId": "BW40",
+    "name": "Volcarona",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Scorching Scales",
+        "effect": "Put 4 damage counters instead of 2 on your opponent's Burned Pokémon between turns."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Burning Wind",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "You may discard an Energy attached to this Pokémon. If you do, the Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW41",
+    "localId": "BW41",
+    "name": "Thundurus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Charge",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Lightning Energy card and attach it to this Pokémon. Shuffle your deck afterward."
+      },
+      {
+        "name": "Disaster Volt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW42",
+    "localId": "BW42",
+    "name": "Tornadus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Wheel",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Move an Energy from 1 of your Benched Pokémon to this Pokémon."
+      },
+      {
+        "name": "Hurricane",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Move a basic Energy from this Pokémon to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW43",
+    "localId": "BW43",
+    "name": "Landorus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Abundant Harvest",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Attach a basic Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Gaia Hammer",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Does 10 damage to each Benched Pokémon (both yours and your opponent's). (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW44",
+    "localId": "BW44",
+    "name": "Kyurem",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Outrage",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Glaciate",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW45",
+    "localId": "BW45",
+    "name": "Mewtwo-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 170,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "X Ball",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 20 damage times the amount of Energy attached to this Pokémon and the Defending Pokémon."
+      },
+      {
+        "name": "Psydrive",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW46",
+    "localId": "BW46",
+    "name": "Darkrai-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Dark Cloak",
+        "effect": "Each of your Pokémon that has any Darkness Energy attached to it has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Night Spear",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW47",
+    "localId": "BW47",
+    "name": "Rayquaza-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 170,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Celestial Roar",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon."
+      },
+      {
+        "name": "Dragon Burst",
+        "cost": [
+          "Fire",
+          "Lightning"
+        ],
+        "damage": 60,
+        "effect": "Discard all basic Fire Energy or all basic Lightning Energy attached to this Pokémon. This attack does 60 damage times the number of Energy cards you discarded."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW48",
+    "localId": "BW48",
+    "name": "Altaria",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Fight Song",
+        "effect": "Your Dragon Pokémon's attacks do 20 more damage to the Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Glide",
+        "cost": [
+          "Water",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "HiRON",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW49",
+    "localId": "BW49",
+    "name": "Lilligant",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lead",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Supporter card, reveal it, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Dream Dance",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Both this Pokémon and the Defending Pokémon are now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW50",
+    "localId": "BW50",
+    "name": "Tropical Beach",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW51",
+    "localId": "BW51",
+    "name": "Crobat",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Night Sight",
+        "effect": "Once during your turn (before your attack), you may draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ultra-Toxic Fang",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "The Defending Pokémon is now Poisoned. Put 4 damage counters instead of 1 on that Pokémon between turns."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW52",
+    "localId": "BW52",
+    "name": "Lillipup",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Knock Away",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW53",
+    "localId": "BW53",
+    "name": "Flygon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Sand Slammer",
+        "effect": "At any time between turns, if this Pokémon is your Active Pokémon, put 1 damage counter on each of your opponent's Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Flying Beatdown",
+        "cost": [
+          "Grass",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "You may discard a Grass Energy and a Fighting Energy attached to this Pokémon. If you do, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "BERUBURI",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW54",
+    "localId": "BW54",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 10 more damage."
+      },
+      {
+        "name": "Electro Ball",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW55",
+    "localId": "BW55",
+    "name": "Elgyem",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Weak Barrier",
+        "effect": "If this Pokémon has any Psychic Energy attached to it, this Pokémon has no Weakness."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Quick Blow",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW56",
+    "localId": "BW56",
+    "name": "Empoleon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fury Attack",
+        "cost": [
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Flip 3 coins. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Cold Crush",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "You may discard an Energy attached to this Pokémon. If you do, discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW57",
+    "localId": "BW57",
+    "name": "Haxorus",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Armor Press",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Dual Chop",
+        "cost": [
+          "Fighting",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Flip 2 coins. This attack does 90 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW58",
+    "localId": "BW58",
+    "name": "Black Kyurem",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dual Claw",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      },
+      {
+        "name": "Flash Freeze",
+        "cost": [
+          "Water",
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW59",
+    "localId": "BW59",
+    "name": "White Kyurem",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Damage Rush",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin until you get tails. This attack does 20 damage times the number of heads."
+      },
+      {
+        "name": "Cold Fire",
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Flip a coin. If heads, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW60",
+    "localId": "BW60",
+    "name": "Keldeo",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Swords Dance",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your next turn, this Pokémon's Aqua Blade attack's base damage is 120."
+      },
+      {
+        "name": "Aqua Blade",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW61",
+    "localId": "BW61",
+    "name": "Keldeo-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 170,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Rush In",
+        "effect": "Once during your turn (before your attack), if this Pokémon is on your Bench, you may switch this Pokémon with your Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Secret Sword",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Does 20 more damage for each Water Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW62",
+    "localId": "BW62",
+    "name": "Black Kyurem-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dragon Fang",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Freeze Shock",
+        "cost": [
+          "Water",
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "This Pokémon can't attack during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW63",
+    "localId": "BW63",
+    "name": "White Kyurem-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dragon Stream",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin. If heads, attach a basic Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Ice Burn",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "Discard 2 Fire Energy attached to this Pokémon. The Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW64",
+    "localId": "BW64",
+    "name": "Drifblim",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shadow Steal",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Does 50 damage times the number of Special Energy cards in your opponent's discard pile."
+      },
+      {
+        "name": "Plentiful Placement",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put 4 damage counters on 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW65",
+    "localId": "BW65",
+    "name": "Jigglypuff",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Continuous Tumble",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin until you get tails. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW66",
+    "localId": "BW66",
+    "name": "Ninetales",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Bright Look",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon, you may switch 1 of your opponent's Benched Pokémon with his or her Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hexed Flame",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": "Does 50 more damage for each Special Condition affecting the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW67",
+    "localId": "BW67",
+    "name": "Ampharos",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Random Spark",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Electricannon",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "You may discard all Lightning Energy attached to this Pokémon. If you do, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW68",
+    "localId": "BW68",
+    "name": "Meloetta",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sing",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Psyburn",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW69",
+    "localId": "BW69",
+    "name": "Meloetta",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Acrobatics",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip 2 coins. This attack does 20 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW70",
+    "localId": "BW70",
+    "name": "Virizion",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Justified",
+        "effect": "Each of this Pokémon's attacks does 50 more damage to Darkness Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leaf Blade",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW71",
+    "localId": "BW71",
+    "name": "Terrakion",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Justified",
+        "effect": "Each of this Pokémon's attacks does 50 more damage to Darkness Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crushing Blow",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW72",
+    "localId": "BW72",
+    "name": "Cobalion",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Justified",
+        "effect": "Each of this Pokémon's attacks does 50 more damage to Darkness Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Iron Head",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin until you get tails. This attack does 20 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW73",
+    "localId": "BW73",
+    "name": "Darkrai",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hide in Shadows",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Dark Hole",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW74",
+    "localId": "BW74",
+    "name": "Giratina",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hex",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "If the Defending Pokémon is affected by a Special Condition, this attack does 50 more damage."
+      },
+      {
+        "name": "Shadow Claw",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Discard a random card from your opponent's hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW75",
+    "localId": "BW75",
+    "name": "Metagross",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Plasma Search",
+        "effect": "Once during your turn (before your attack), you may search your deck for a Team Plasma card, reveal it, and put it into your hand. Shuffle your deck afterward. You may not use an Ability with the same name during your turn."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mind Bend",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW76",
+    "localId": "BW76",
+    "name": "Electrode",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Electribeam",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Self Destruct",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "This Pokémon does 100 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW77",
+    "localId": "BW77",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Whap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Thundershock",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW78",
+    "localId": "BW78",
+    "name": "Raichu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, this attack does 20 more damage."
+      },
+      {
+        "name": "Thunder Blast",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW79",
+    "localId": "BW79",
+    "name": "Landorus",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Extrasensory",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "If you have the same number of cards in your hand as your opponent, this attack does 30 more damage."
+      },
+      {
+        "name": "Rock Tomb",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW80",
+    "localId": "BW80",
+    "name": "Druddigon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Taunt",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Switch 1 of your opponent's Benched Pokémon with the Defending Pokémon."
+      },
+      {
+        "name": "Boost Claw",
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your next turn, each of this Pokémon's attacks does 30 more damage (before applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW81",
+    "localId": "BW81",
+    "name": "Thundurus-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 170,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Raiden Knuckle",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": "Attach an Energy card from your discard pile to 1 of your Benched Team Plasma Pokémon."
+      },
+      {
+        "name": "Thunderous Noise",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "If this Pokémon has any Plasma Energy attached to it, discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW82",
+    "localId": "BW82",
+    "name": "Deoxys-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 170,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Power Connect",
+        "effect": "Your Team Plasma Pokémon's attacks (excluding Deoxys-EX) do 10 more damage to the Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Helix Force",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "If this Pokémon has any Plasma Energy attached to it, this attack does 30 more damage for each Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW83",
+    "localId": "BW83",
+    "name": "Lugia-EX",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 180,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Overflow",
+        "effect": "If your opponent's Pokémon is Knocked Out by damage from an attack of this Pokémon, take 1 more Prize card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Plasma Gale",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard a Plasma Energy attached to this Pokémon. If you can't discard a Plasma Energy, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW84",
+    "localId": "BW84",
+    "name": "Porygon-Z",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Plasma Transfer",
+        "effect": "As often as you like during your turn (before your attack), you may move a Plasma Energy attached to 1 of your Pokémon to another of your Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tri Attack",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip 3 coins. This attack does 50 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW85",
+    "localId": "BW85",
+    "name": "Lucario",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Intuition",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon, you may draw 2 cards."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fast Punch",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW86",
+    "localId": "BW86",
+    "name": "Genesect",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Signal Beam",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Overdrive Smash",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your next turn, this Pokémon's Overdrive Smash attack does 60 more damage (before applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW87",
+    "localId": "BW87",
+    "name": "Leafeon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      },
+      {
+        "name": "Energy Assist",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Attach a basic Energy card from your discard pile to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW88",
+    "localId": "BW88",
+    "name": "Flareon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sand-Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      },
+      {
+        "name": "Fire Slash",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "You may discard a Fire Energy attached to this Pokémon. If you do, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW89",
+    "localId": "BW89",
+    "name": "Vaporeon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Muddy Water",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Spiral Drain",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Heal 20 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW90",
+    "localId": "BW90",
+    "name": "Glaceon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      },
+      {
+        "name": "Reflect Energy",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Move an Energy from this Pokémon to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW91",
+    "localId": "BW91",
+    "name": "Jolteon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Electrigun",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "You may discard a Lightning Energy attached to this Pokémon. If you do, this attack does 40 more damage."
+      },
+      {
+        "name": "Pin Missile",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip 4 coins. This attack does 40 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW92",
+    "localId": "BW92",
+    "name": "Espeon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Solar Revelation",
+        "effect": "Prevent all effects of your opponent's attacks, except damage, done to each of your Pokémon that has any Energy attached to it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psy Report",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Your opponent reveals his or her hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW93",
+    "localId": "BW93",
+    "name": "Umbreon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shadow Drain",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Heal from this Pokémon the same amount of damage you did to the Defending Pokémon."
+      },
+      {
+        "name": "Slashing Strike",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This Pokémon can't use Slashing Strike during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW94",
+    "localId": "BW94",
+    "name": "Eevee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Growl",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW95",
+    "localId": "BW95",
+    "name": "Champions Festival",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW96",
+    "localId": "BW96",
+    "name": "Tornadus-EX",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 170,
+    "stage": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Blow Through",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "If there is any Stadium card in play, this attack does 30 more damage."
+      },
+      {
+        "name": "Power Blast",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Flip a coin. If tails, discard an Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW97",
+    "localId": "BW97",
+    "name": "Eevee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Growl",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW98",
+    "localId": "BW98",
+    "name": "Mew",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Psyscan",
+        "effect": "Once during your turn (before your attack), if this Pokémon is your Active Pokémon, you may have your opponent reveal his or her hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psychic Exchange",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck. Then, draw 6 cards."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  },
+  {
+    "id": "bwp-BW99",
+    "localId": "BW99",
+    "name": "Genesect",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      },
+      {
+        "name": "Breaker Bazooka",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard all Grass Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "bwp",
+      "name": "BW Black Star Promos"
+    }
+  }
+]

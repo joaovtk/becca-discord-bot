@@ -1,0 +1,2765 @@
+[
+  {
+    "id": "swsh4.5-1",
+    "localId": "1",
+    "name": "Yanma",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-2",
+    "localId": "2",
+    "name": "Yanmega",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bug Bite",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Nosedive",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-3",
+    "localId": "3",
+    "name": "Celebi",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Woodland Stroll",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may look at the top 6 cards of your deck, reveal an Energy card you find there, and put it into your hand. Shuffle the other cards back into your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leaf Step",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuu Nishida",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-4",
+    "localId": "4",
+    "name": "Cacnea",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pierce",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Uta",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-5",
+    "localId": "5",
+    "name": "Tropius",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Attach Leaves",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach up to 2 Grass Energy cards from your discard pile to your Benched Pokémon in any way you like."
+      },
+      {
+        "name": "Gust",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-6",
+    "localId": "6",
+    "name": "Rowlet",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Sky Circus",
+        "effect": "If you played Bird Keeper from your hand during this turn, ignore all Energy in this Pokémon's attack costs."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Wind Shard",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 60 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "HYOGONOSUKE",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-7",
+    "localId": "7",
+    "name": "Dartrix",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "AKIRA EGAWA",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-8",
+    "localId": "8",
+    "name": "Decidueye",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Deep Forest Camo",
+        "effect": "Prevent all damage done to this Pokémon by attacks from your opponent's Pokémon V and Pokémon-GX."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Splitting Arrow",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "This attack also does 20 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ryota Murayama",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-9",
+    "localId": "9",
+    "name": "Dhelmise V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 220,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Anchor Anger",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "30+",
+        "effect": "If any of your Grass Pokémon were Knocked Out by damage from an opponent's attack during their last turn, this attack does 90 more damage."
+      },
+      {
+        "name": "Giga Hammer",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 200,
+        "effect": "During your next turn, this Pokémon can't use Giga Hammer."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-10",
+    "localId": "10",
+    "name": "Dhelmise VMAX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 330,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Swinging Chain",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to 1 of your opponent's Pokémon for each Grass Energy attached to this Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Max Anchor",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 240,
+        "effect": "During your next turn, this Pokémon can't use Max Anchor."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-11",
+    "localId": "11",
+    "name": "Grookey",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip 3 coins. This attack does 10 damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-12",
+    "localId": "12",
+    "name": "Thwackey",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Lay of the Land",
+        "effect": "If you have a Stadium in play, this Pokémon has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Branch Poke",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "0313",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-13",
+    "localId": "13",
+    "name": "Rillaboom",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 170,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Voltage Beat",
+        "effect": "Once during your turn, you may search your deck for up to 2 Grass Energy cards and attach them to 1 of your Pokémon. Then, shuffle your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 140,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Anesaki Dynamic",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-14",
+    "localId": "14",
+    "name": "Gossifleur",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leafage",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-15",
+    "localId": "15",
+    "name": "Eldegoss",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Enriching Seeds",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Heal all damage from 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Surprise Attack",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "kodama",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-16",
+    "localId": "16",
+    "name": "Zarude",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Suctioning Vines",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Heal 30 damage from this Pokémon."
+      },
+      {
+        "name": "Jungle Blast",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 110,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-17",
+    "localId": "17",
+    "name": "Reshiram",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amazing Blaze",
+        "cost": [
+          "Fire",
+          "Lightning",
+          "Darkness"
+        ],
+        "damage": 270,
+        "effect": "This Pokémon also does 60 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-18",
+    "localId": "18",
+    "name": "Cinderace V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Field Runner",
+        "effect": "If a Stadium is in play, this Pokémon has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crimson Legs",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 140,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-19",
+    "localId": "19",
+    "name": "Cinderace VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 320,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Counter",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "If this Pokémon was damaged by an attack during your opponent's last turn, this attack does that much more damage."
+      },
+      {
+        "name": "Max Pyro Ball",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 170,
+        "effect": "Your opponent's Active Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-20",
+    "localId": "20",
+    "name": "Horsea",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Taira Akitsu",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-21",
+    "localId": "21",
+    "name": "Kyogre",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amazing Surge",
+        "cost": [
+          "Water",
+          "Lightning",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 80 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Anesaki Dynamic",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-22",
+    "localId": "22",
+    "name": "Buizel",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rain Splash",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "ryoma uratsuka",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-23",
+    "localId": "23",
+    "name": "Floatzel",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Surf",
+        "cost": [
+          "Water"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "AKIRA EGAWA",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-24",
+    "localId": "24",
+    "name": "Manaphy",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Ocean Search",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may look at the top 6 cards of your deck, reveal a Pokémon you find there, and put it into your hand. Shuffle the other cards back into your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Wave Splash",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Narumi Sato",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-25",
+    "localId": "25",
+    "name": "Volcanion",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Dynamite Steam",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "120×",
+        "effect": "Flip 2 coins. This attack does 120 damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-26",
+    "localId": "26",
+    "name": "Chewtle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Bite",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "sowsow",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-27",
+    "localId": "27",
+    "name": "Drednaw",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Exoskeleton",
+        "effect": "This Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Skull Bash",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-28",
+    "localId": "28",
+    "name": "Cramorant",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spit-Out Shot",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": null,
+        "effect": "This attack does 50 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "HYOGONOSUKE",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-29",
+    "localId": "29",
+    "name": "Snom",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tika Matsuno",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-30",
+    "localId": "30",
+    "name": "Frosmoth",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Ice Dance",
+        "effect": "As often as you like during your turn, you may attach a Water Energy card from your hand to 1 of your Benched Water Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aurora Beam",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-31",
+    "localId": "31",
+    "name": "Shinx",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Under Pressure",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10+",
+        "effect": "If your opponent has 3 or fewer Prize cards remaining, this attack does 50 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Uta",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-32",
+    "localId": "32",
+    "name": "Luxio",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Top Entry",
+        "effect": "Once during your turn, if you drew this Pokémon from your deck at the beginning of your turn and your Bench isn't full, before you put it into your hand, you may put it onto your Bench."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Zap Kick",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "NC Empire",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-33",
+    "localId": "33",
+    "name": "Luxray",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Raid",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "60+",
+        "effect": "If this Pokémon evolved from Luxio during this turn, this attack does 100 more damage."
+      },
+      {
+        "name": "Head Bolt",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hasuno",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-34",
+    "localId": "34",
+    "name": "Rotom",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Roto Choice",
+        "effect": "When you play this Pokémon from your hand onto your Bench during your turn, you may search your deck for up to 2 Item cards that have the word \"Rotom\" in their name, reveal them, and put them into your hand. Then, shuffle your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Thunder Shock",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "ryoma uratsuka",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-35",
+    "localId": "35",
+    "name": "Morpeko",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Famished",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Thunder Shock",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Saya Tsuruta",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-36",
+    "localId": "36",
+    "name": "Morpeko",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Famished",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Thunder Shock",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-37",
+    "localId": "37",
+    "name": "Morpeko V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spark",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Electro Wheel",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "Discard an Energy from this Pokémon. If you do, switch it with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-38",
+    "localId": "38",
+    "name": "Morpeko VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 300,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Discharge",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 180,
+        "effect": "This attack also does 20 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-39",
+    "localId": "39",
+    "name": "Indeedee V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Watch Over",
+        "effect": "Once during your turn, you may heal 20 damage from your Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psychic",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "This attack does 60 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-40",
+    "localId": "40",
+    "name": "Trapinch",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Land's Pulse",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10+",
+        "effect": "If a Stadium is in play, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-41",
+    "localId": "41",
+    "name": "Koffing",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ascension",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a card that evolves from this Pokémon and put it onto this Pokémon to evolve it. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Pani Kobayashi",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-42",
+    "localId": "42",
+    "name": "Galarian Weezing",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Neutralizing Gas",
+        "effect": "As long as this Pokémon is in the Active Spot, your opponent's Pokémon in play have no Abilities, except for Neutralizing Gas."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Severe Poison",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Poisoned. Put 4 damage counters instead of 1 on that Pokémon during Pokémon Checkup."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-43",
+    "localId": "43",
+    "name": "Spinarak",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hang Down",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Sting",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sowsow",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-44",
+    "localId": "44",
+    "name": "Crobat V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Dark Asset",
+        "effect": "When you play this Pokémon from your hand onto your Bench during your turn, you may draw cards until you have 6 cards in your hand. You can't use more than 1 Dark Asset Ability each turn."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Venomous Fang",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-45",
+    "localId": "45",
+    "name": "Crobat VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 300,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stealth Poison",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Your opponent's Active Pokémon is now Poisoned. Switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Max Cutter",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 180,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-46",
+    "localId": "46",
+    "name": "Yveltal",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amazing Destruction",
+        "cost": [
+          "Fire",
+          "Psychic",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is Knocked Out."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Hasuno",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-47",
+    "localId": "47",
+    "name": "Nickit",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Instigate",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Your opponent shuffles their hand and puts it on the bottom of their deck. If they put any cards on the bottom of their deck in this way, they draw 3 cards."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-48",
+    "localId": "48",
+    "name": "Thievul",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Goons",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 3 Basic Pokémon and put them onto your Bench. Then, shuffle your deck."
+      },
+      {
+        "name": "Corner",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-49",
+    "localId": "49",
+    "name": "Cufant",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Strength",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "0313",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-50",
+    "localId": "50",
+    "name": "Ditto V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "V Transformation",
+        "effect": "Once during your turn, you may choose a Basic Pokémon V from your discard pile and switch it with this Pokémon. Any attached cards, damage counters, Special Conditions, turns in play, and any other effects remain on the new Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Stick On",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach a basic Energy card from your discard pile to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Saki Hayashiro",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-51",
+    "localId": "51",
+    "name": "Ditto VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 320,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Transform",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Active Pokémon's attacks and use it as this attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-52",
+    "localId": "52",
+    "name": "Eevee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Signs of Evolution",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a card that evolves from Eevee, reveal it, and put it into your hand. Then, shuffle your deck."
+      },
+      {
+        "name": "Wild Kick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "so-taro",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-53",
+    "localId": "53",
+    "name": "Greedent V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 200,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crunch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Discard an Energy from your opponent's Active Pokémon."
+      },
+      {
+        "name": "Stumbling Press",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 180,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA Igarashi",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-54",
+    "localId": "54",
+    "name": "Cramorant V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 200,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beak Catch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck."
+      },
+      {
+        "name": "Spit Shot",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard all Energy from this Pokémon. This attack does 160 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-55",
+    "localId": "55",
+    "name": "Cramorant VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 320,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Jet",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80×",
+        "effect": "Flip a coin for each Energy attached to this Pokémon. This attack does 80 damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-56",
+    "localId": "56",
+    "name": "Indeedee",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Helping Hand",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a basic Energy card and attach it to 1 of your Benched Pokémon. Then, shuffle your deck."
+      },
+      {
+        "name": "Psychic",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-57",
+    "localId": "57",
+    "name": "Ball Guy",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-58",
+    "localId": "58",
+    "name": "Boss's Orders (Lysandre)",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-59",
+    "localId": "59",
+    "name": "Gym Trainer",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-60",
+    "localId": "60",
+    "name": "Professor's Research (Professor Juniper)",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-61",
+    "localId": "61",
+    "name": "Rusted Shield",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-62",
+    "localId": "62",
+    "name": "Rusted Sword",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-63",
+    "localId": "63",
+    "name": "Team Yell Towel",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Studio Bora Inc.",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-64",
+    "localId": "64",
+    "name": "Alcremie V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sugary Sprinkles",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Heal 30 damage from each of your Benched Pokémon."
+      },
+      {
+        "name": "Sweet Splash",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "If the Defending Pokémon is a Basic Pokémon, it can't attack during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ayaka Yoshida",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-65",
+    "localId": "65",
+    "name": "Ball Guy",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-66",
+    "localId": "66",
+    "name": "Bird Keeper",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-67",
+    "localId": "67",
+    "name": "Cara Liss",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-68",
+    "localId": "68",
+    "name": "Gym Trainer",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-69",
+    "localId": "69",
+    "name": "Piers",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Megumi Mizutani",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-70",
+    "localId": "70",
+    "name": "Poké Kid",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-71",
+    "localId": "71",
+    "name": "Rose",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Megumi Mizutani",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-72",
+    "localId": "72",
+    "name": "Skyla",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  },
+  {
+    "id": "swsh4.5-73",
+    "localId": "73",
+    "name": "Alcremie VMAX",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 310,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Adornment",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "For each of your Benched Pokémon, search your deck for a Psychic Energy card and attach it to that Pokémon. Then, shuffle your deck."
+      },
+      {
+        "name": "G-Max Whisk",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "60×",
+        "effect": "Discard any amount of Energy from your Pokémon. This attack does 60 damage for each card you discarded in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4.5",
+      "name": "Shining Fates"
+    }
+  }
+]

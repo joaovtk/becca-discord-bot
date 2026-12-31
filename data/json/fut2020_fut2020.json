@@ -1,0 +1,199 @@
+[
+  {
+    "id": "fut2020-1",
+    "localId": "1",
+    "name": "Pikachu on the Ball",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Whap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Lightning Shot",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "fut2020",
+      "name": "Pokémon Futsal 2020"
+    }
+  },
+  {
+    "id": "fut2020-2",
+    "localId": "2",
+    "name": "Eevee on the Ball",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Make the Assist",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach a basic Energy card from your hand to 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "fut2020",
+      "name": "Pokémon Futsal 2020"
+    }
+  },
+  {
+    "id": "fut2020-3",
+    "localId": "3",
+    "name": "Grookey on the Ball",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tenacious Defense",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      },
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "fut2020",
+      "name": "Pokémon Futsal 2020"
+    }
+  },
+  {
+    "id": "fut2020-4",
+    "localId": "4",
+    "name": "Scorbunny on the Ball",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fiery Dribbling",
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20×",
+        "effect": "Flip a coin until you get tails. This attack does 20 damage for each heads."
+      },
+      {
+        "name": "Reckless Charge",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "This Pokémon also does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "fut2020",
+      "name": "Pokémon Futsal 2020"
+    }
+  },
+  {
+    "id": "fut2020-5",
+    "localId": "5",
+    "name": "Sobble on the Ball",
+    "rarity": "None",
+    "category": "Pokemon",
+    "types": [],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spectacular Save",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to this Pokémon."
+      },
+      {
+        "name": "Rain Splash",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Illus. & Direc. The Pokémon Company Art Team",
+    "set": {
+      "id": "fut2020",
+      "name": "Pokémon Futsal 2020"
+    }
+  }
+]

@@ -1,0 +1,4909 @@
+[
+  {
+    "id": "pl4-1",
+    "localId": "1",
+    "name": "Charizard",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Fire Formation",
+        "effect": "Each of Charizard's attacks does 10 more damage for each Fire Pokémon on your Bench to your opponent's Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fire Wing",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Burning Tail",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Discard a Fire Energy attached to Charizard."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-2",
+    "localId": "2",
+    "name": "Froslass",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Snow Gift",
+        "effect": "Once during your turn, when you play Froslass from your hand to evolve 1 of your Pokémon, you may search your deck for any 1 card and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ground Frost",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "If there is any Stadium Card in play, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-3",
+    "localId": "3",
+    "name": "Heatran",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fire Fang",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Burned."
+      },
+      {
+        "name": "Magma Mantle",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "Discard the top 3 cards of your deck. This attack does 60 damage plus 20 more damage for each Fire or Metal Energy card you discarded."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Keiko Moritsugu",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-4",
+    "localId": "4",
+    "name": "Kabutops",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Primal Scythe",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "20+",
+        "effect": "You may discard Helix Fossil, Dome Fossil, or Old Amber from your hand. If you do, this attack does 20 damage plus 50 more damage."
+      },
+      {
+        "name": "Rock Slide",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Does 10 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-5",
+    "localId": "5",
+    "name": "Luxray",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flash",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      },
+      {
+        "name": "Gadget Bolt",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "If Luxray has a Pokémon Tool card attached to it, you may do 100 damage instead of 60 to the Defending Pokémon. If you do, discard that Pokémon Tool card."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-6",
+    "localId": "6",
+    "name": "Mothim",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cloak Party",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your deck for up to 3 in any combination of Burmy and Wormadam, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Energy Assist",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Seach your discard pile for a basic Energy card and attach it to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-7",
+    "localId": "7",
+    "name": "Probopass",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Competitiveness",
+        "effect": "If you don't have a Supporter card in play, each of Probopass's attacks does 30 more damage to the Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Top Chop",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Tumbling Attack",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin. If heads, this attack does 50 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-8",
+    "localId": "8",
+    "name": "Salamence",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Top Accelerator",
+        "effect": "Once during your turn (before your attack), you may reveal the top card of your deck. If that card is a basic Energy card, attach it to 1 of your Pokémon. If that card isn't a basic Energy card, discard it. This power can't be used if Salamence is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shoot Through",
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-9",
+    "localId": "9",
+    "name": "Swalot",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Damage Roller",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put damage counters on the Defending Pokémon until the Defending Pokémon has the same remaining HP as Swalot. (If the Defending Pokémon has the same or less remaining HP as Swalot, this attack does nothing.)"
+      },
+      {
+        "name": "Entangle Tackle",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "You may do 50 damage plus 30 more damage. If you do, this attack does 30 damage to 1 of your Pokémon, and don't apply Weakness and Resistance to this damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-10",
+    "localId": "10",
+    "name": "Tangrowth",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leaf Guard",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "During your opponent's next turn, any damage done to Tangrowth by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Swallow Up",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Before doing damage, count the remaining HP of the Defending Pokémon and Tangrowth. If the Defending Pokémon has fewer remaining HP than Tangrowth's, this attack does 120 damage instead."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-11",
+    "localId": "11",
+    "name": "Toxicroak",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Corner",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Convert Blow",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "If Toxicroak has any Psychic Energy attached to it, the Defending Pokémon is now Poisoned. If Toxicroak has any Fighting Energy attached to it, this attack does 30 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-12",
+    "localId": "12",
+    "name": "Zapdos G",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Charge Beam",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, search your discard pile for an Energy card and attach it to Zapdos G."
+      },
+      {
+        "name": "Lightning Strike",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "You may discard all Lightning attached to Zapdos G. If you do, this attack's base damage is 80 instead of 40."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ryota Saito",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-13",
+    "localId": "13",
+    "name": "Aerodactyl",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Unearth",
+        "effect": "Once during your turn (before your attack), you may search your deck for Helix Fossil, Dome Fossil, or Old Amber, show it your opponent, and put it into your hand. Shuffle your deck afterward. This power can't be used if Aerodactyl is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-14",
+    "localId": "14",
+    "name": "Bronzong",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Oracle Arrow",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon that has any damage counters on it. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Antigravity",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Retreat Cost for Bronzong is 0 until the end of your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-15",
+    "localId": "15",
+    "name": "Cherrim",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Cloudy Sky",
+        "effect": "If any of your Grass Pokémon or Fire Pokémon would be damaged by an attack, reduce that damage by 10 (after applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Worry Seed",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-16",
+    "localId": "16",
+    "name": "Gengar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Curse",
+        "effect": "Once during your turn (before your attack), you may move 1 damage counter from 1 of your opponent's Pokémon to another of your opponent's Pokémon. This power can't be used if Gengar is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Shadow Skip",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) You may switch Gengar with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-17",
+    "localId": "17",
+    "name": "Gengar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sharpshooting",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Poison Jab",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-18",
+    "localId": "18",
+    "name": "Glalie",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wreck",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If there is any Stadium card in play, this attack does 20 damage plus 50 more damage. Discard that Stadium card."
+      },
+      {
+        "name": "Avalanche",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hiroki Fuchino",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-19",
+    "localId": "19",
+    "name": "Golem",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lunge Out",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Tumble Down",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Discard as many Fighting Energy cards as you like from your hand. The attack does 30 damage times the number of Fighting Energy cards you discarded."
+      },
+      {
+        "name": "Rock Tumble",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This attack's damage isn't affected by Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-20",
+    "localId": "20",
+    "name": "Hariyama",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Push Out",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Vortex Chop",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "If the Defending Pokémon has any Resistance, this attack's base damage is 120 instead of 60."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-21",
+    "localId": "21",
+    "name": "Lopunny",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Relaxing Shower",
+        "effect": "Once during your turn (before your attack), you may discard an Energy card from your hand. If you do, remove 1 damage counter from each of your Pokémon. This power can't be used if Lopunny is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hover Heal",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Remove all Special Conditions from Lopunny."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-22",
+    "localId": "22",
+    "name": "Manectric",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Second Bite",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Does 20 damage plus 10 more damage for each damage counter on the Defending Pokémon."
+      },
+      {
+        "name": "Swift",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Mana Ibe",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-23",
+    "localId": "23",
+    "name": "Omastar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Time Spiral",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Evolved Pokémon. Remove the highest Stage Evolution card from that Pokémon and have your opponent shuffle that card into his or her deck."
+      },
+      {
+        "name": "Primal Tentacles",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "Does 30 damage plus 10 more damage for each Helix Fossil, Dome Fossil, and Old Amber in your discard pile."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+30"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-24",
+    "localId": "24",
+    "name": "Pelipper",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Pulse",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Continuous Crush",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Flip a coin until you get tails. For each heads, discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-25",
+    "localId": "25",
+    "name": "Pichu",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Baby Evolution",
+        "effect": "Once during your turn (before your attack), you may put Pikachu from your hand onto Pichu (this counts as evolving Pichu) and remove all damage counters from Pichu."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Baby Steps",
+        "cost": [],
+        "damage": null,
+        "effect": "Look at the top 5 cards of your deck, choose 1 of them, and put it into your hand. Shuffle the other cards back into your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-26",
+    "localId": "26",
+    "name": "Porygon-Z G",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Dowsing Code",
+        "effect": "Once during your turn, when you put Porygon-Z G from your hand onto your Bench, you may search your discard pile for up to 2 Pokémon Tool cards, show them to your opponent, and shuffle them into your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ambush",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nobuyuki Fujimoto",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-27",
+    "localId": "27",
+    "name": "Raichu",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Boosted Voltage",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "If Raichu has a Pokémon Tool card attached to it, this attack does 20 damage to each of your opponent's Benched Pokémon that isn't an Evolved Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Thunder Blast",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Discard a Lightning Energy card attached to Raichu."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-28",
+    "localId": "28",
+    "name": "Rapidash",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Wild Guard",
+        "effect": "Prevent all effects of attacks, including damage, done to Rapidash by your opponent's Pokémon SP."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fire Mane",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Rising Lunge",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin. If heads, this attack does 50 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Lee HyunJung",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-29",
+    "localId": "29",
+    "name": "Raticate",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Recruit",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Look at your opponent's hand, choose a Supporter card you find there, and discard it. Then, use the effect of that card as the effect of this attack."
+      },
+      {
+        "name": "Extend Fang",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If Raticate has a Pokémon Tool card attached to it, this attack does 20 damage plus 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-30",
+    "localId": "30",
+    "name": "Sceptile",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Green Breath",
+        "effect": "When you attach a Grass Energy card from your hand to Sceptile, remove 2 damage counters from Sceptile."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leaf Blast",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "20×",
+        "effect": "Does 20 damage times the amount of Grass Energy attached to Sceptile."
+      },
+      {
+        "name": "Poison Claws",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Reiko Tanoue",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-31",
+    "localId": "31",
+    "name": "Sceptile",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leaf Supply",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "You may attach a basic Energy card from your hand to 1 of your Pokémon."
+      },
+      {
+        "name": "Dual Cut",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70×",
+        "effect": "Flip 2 coins. This attack does 70 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+30"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-32",
+    "localId": "32",
+    "name": "Spiritomb",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Keystone Seal",
+        "effect": "As long as Spiritomb is your Active Pokémon, each player can't play any Trainer cards from his or her hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Darkness Grace",
+        "cost": [],
+        "damage": null,
+        "effect": "Search your deck for a card that evolves from 1 of your Pokémon and put it onto that Pokémon. (This counts as evolving that Pokémon.) If you do, put 1 damage counter on Spiritomb. Shuffle your deck afterward."
+      },
+      {
+        "name": "Will-o'-the-wisp",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-33",
+    "localId": "33",
+    "name": "Bronzong",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wide Laser",
+        "cost": [
+          "Metal"
+        ],
+        "damage": null,
+        "effect": "This attack does 10 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-34",
+    "localId": "34",
+    "name": "Bronzor",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Speed Dive",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Extrasensory",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "If you have the same number of cards in your hand as your opponent, this attack does 30 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-35",
+    "localId": "35",
+    "name": "Charmeleon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      },
+      {
+        "name": "Fire Punch",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-36",
+    "localId": "36",
+    "name": "Gastly",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lick",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Night Shade",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-37",
+    "localId": "37",
+    "name": "Graveler",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Double-edge",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Graveler does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Sachiko Adachi",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-38",
+    "localId": "38",
+    "name": "Grovyle",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Detect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Grovyle during your opponent's next turn."
+      },
+      {
+        "name": "Blade Arms",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Tomoaki Imakuni",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-39",
+    "localId": "39",
+    "name": "Grovyle",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+      },
+      {
+        "name": "Cut",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-40",
+    "localId": "40",
+    "name": "Gulpin",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Endure",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, if Gulpin would be Knocked Out by damage from an attack, Gulpin is not Knocked Out and its remaining HP becomes 10 instead."
+      },
+      {
+        "name": "Pound",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Sachiko Adachi",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-41",
+    "localId": "41",
+    "name": "Haunter",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Hidden Poison",
+        "effect": "If Haunter is your Active Pokémon and is damaged by an opponent's attack (even if Haunter is Knocked Out), the Attacking Pokémon is now Poisoned."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tongue Spring",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-42",
+    "localId": "42",
+    "name": "Haunter",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Psyshot",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Shadow Bind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-43",
+    "localId": "43",
+    "name": "Luxio",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Kick",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Discharge",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40×",
+        "effect": "Discard all Lightning Energy attached to Luxio. Flip a coin for each Energy card you discarded. This attack does 40 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-44",
+    "localId": "44",
+    "name": "Manectric",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Head Bolt",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-45",
+    "localId": "45",
+    "name": "Pelipper",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Ball",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Does 20 damage plus 10 more damage for each Water Energy attached to Pelipper."
+      },
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-46",
+    "localId": "46",
+    "name": "Ponyta",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ascension",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a card that evolves from Ponyta and put it onto Ponyta. (This counts as evolving Ponyta.) Shuffle your deck afterward."
+      },
+      {
+        "name": "Combustion",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-47",
+    "localId": "47",
+    "name": "Rapidash",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Searing Flame",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon is now Burned."
+      },
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-48",
+    "localId": "48",
+    "name": "Shelgon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scrunch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all damage done to Shelgon during your opponent's next turn."
+      },
+      {
+        "name": "Dragon Bump",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "If Shelgon has any basic Fire Energy and any basic Water Energy attached to it, this attack does 40 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-49",
+    "localId": "49",
+    "name": "Wormadam Plant Cloak",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Magical Needle",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Remove 2 damage counters from 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Cloak Scale",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "If you have Wormadam Sandy Cloak in play, the Defending Pokémon is now Burned, Confused, and Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-50",
+    "localId": "50",
+    "name": "Wormadam Sandy Cloak",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hang Down",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Cloak Headbutt",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "If you have Wormadam Trash Cloak in play, this attack does 60 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-51",
+    "localId": "51",
+    "name": "Wormadam Trash Cloak",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cloak Shard",
+        "cost": [
+          "Metal"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. If you have Wormadam Plant Cloak in play, this attack does 40 damage to that Pokémon instead. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Serve Trash",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "You may search your opponent's discard pile for any 1 card, show it to your opponent, and put it on top of his or her deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-52",
+    "localId": "52",
+    "name": "Bagon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smash Kick",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Super Singe",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-53",
+    "localId": "53",
+    "name": "Beedrill G",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Raid",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "If you played Beedrill G from your hand during this turn, this attack's base damage is 40 instead of 10."
+      },
+      {
+        "name": "Fury Attack",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip 3 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-54",
+    "localId": "54",
+    "name": "Bronzor",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnosis",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Spinning Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-55",
+    "localId": "55",
+    "name": "Buneary",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bunny Hop",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon that doesn't have any damage counters on it. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-56",
+    "localId": "56",
+    "name": "Burmy Plant Cloak",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Cloak Evolution",
+        "effect": "Burmy Plant Cloak can evolve during the turn you play it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-57",
+    "localId": "57",
+    "name": "Burmy Sandy Cloak",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Cloak Evolution",
+        "effect": "Burmy Sandy Cloak can evolve during the turn you play it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-58",
+    "localId": "58",
+    "name": "Burmy Trash Cloak",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Cloak Evolution",
+        "effect": "Burmy Trash Cloak can evolve during the turn you play it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-59",
+    "localId": "59",
+    "name": "Charmander",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Friends",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Fire Basic Pokémon, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Steady Firebreathing",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-60",
+    "localId": "60",
+    "name": "Cherubi",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Solarbeam",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-61",
+    "localId": "61",
+    "name": "Croagunk",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Astonish",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 card from your opponent's hand without looking. Look at that card you chose, then have your opponent shuffle that card into his or her deck."
+      },
+      {
+        "name": "Punch",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-62",
+    "localId": "62",
+    "name": "Electrike",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zap Kick",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Thunder Jolt",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, Electrike does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-63",
+    "localId": "63",
+    "name": "Electrike",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-64",
+    "localId": "64",
+    "name": "Gastly",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Suffocating Gas",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-65",
+    "localId": "65",
+    "name": "Geodude",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stone Barrage",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10×",
+        "effect": "Flip a coin until you get tails. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Motofumi Fujiwara",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-66",
+    "localId": "66",
+    "name": "Gulpin",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Drool",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-67",
+    "localId": "67",
+    "name": "Kabuto",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fast Evolution",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Evolution cards, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Speed Attack",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hironobu Yoshida",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-68",
+    "localId": "68",
+    "name": "Makuhita",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sand Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      },
+      {
+        "name": "Magnum Punch",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "sui",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-69",
+    "localId": "69",
+    "name": "Nosepass",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Harden",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, if Nosepass would be damaged by an attack, prevent that attack's damage done to Nosepass if that damage is 30 or less."
+      },
+      {
+        "name": "Knock Away",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-70",
+    "localId": "70",
+    "name": "Omanyte",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Draw 3 cards."
+      },
+      {
+        "name": "Tickle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-71",
+    "localId": "71",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pika Ball",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Mega Shot",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard all Lightning Energy attached to Pikachu and then choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-72",
+    "localId": "72",
+    "name": "Ponyta",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Stomp",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-73",
+    "localId": "73",
+    "name": "Rattata",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lunge",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-74",
+    "localId": "74",
+    "name": "Shinx",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Swagger",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-75",
+    "localId": "75",
+    "name": "Snorunt",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ice Breath",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Double Headbutt",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-76",
+    "localId": "76",
+    "name": "Tangela",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Absorb",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Remove 1 damage counter from Tangela."
+      },
+      {
+        "name": "Sleep Powder",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-77",
+    "localId": "77",
+    "name": "Tangela",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Stun Spore",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-78",
+    "localId": "78",
+    "name": "Treecko",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Crush",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-79",
+    "localId": "79",
+    "name": "Treecko",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Slash",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-80",
+    "localId": "80",
+    "name": "Wingull",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Glide",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Slashing Strike",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "During your next turn, Wingull can't use Slashing Strike."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-81",
+    "localId": "81",
+    "name": "Wingull",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rain Splash",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-82",
+    "localId": "82",
+    "name": "Beginning Door",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-83",
+    "localId": "83",
+    "name": "Bench Shield",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-84",
+    "localId": "84",
+    "name": "Buffer Piece",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-85",
+    "localId": "85",
+    "name": "Department Store Girl",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-86",
+    "localId": "86",
+    "name": "Energy Restore",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-87",
+    "localId": "87",
+    "name": "Expert Belt",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-88",
+    "localId": "88",
+    "name": "Lucky Egg",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Nobuyuki Fujimoto",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-89",
+    "localId": "89",
+    "name": "Old Amber",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 50,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Hard Amber",
+        "effect": "As long as Old Amber is on your Bench, prevent all damage done to Old Amber by attacks (both yours and your opponent's)."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-90",
+    "localId": "90",
+    "name": "Professor Oak's Visit",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-91",
+    "localId": "91",
+    "name": "Ultimate Zone",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Yusuke Ishikawa",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-92",
+    "localId": "92",
+    "name": "Dome Fossil",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": 50,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Rock Reaction",
+        "effect": "When you attach a Fighting Energy card from your hand to Dome Fossil (excluding effects of attacks or Poké-Powers), search your deck for a card that evolves from Dome Fossil and put it onto Dome Fossil (this counts as evolving Dome Fossil). Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-93",
+    "localId": "93",
+    "name": "Helix Fossil",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": 50,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Aqua Reaction",
+        "effect": "When you attach a Water Energy card from your hand to Helix Fossil (excluding effects of attacks or Poké-Powers), search your deck for a card that evolves from Helix Fossil and put it onto Helix Fossil (this counts as evolving Helix Fossil). Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-94",
+    "localId": "94",
+    "name": "Arceus LV.X",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Multi-type",
+        "effect": "Arceus LV. X's type is the same type as its previous Level."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-95",
+    "localId": "95",
+    "name": "Arceus LV.X",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Multitype",
+        "effect": "Arceus LV.X's type is the same as its previous Level."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Meteor Blast",
+        "cost": [
+          "Grass",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Flip a coin. If tails, this attack's base damage is 50 instead of 100."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-96",
+    "localId": "96",
+    "name": "Arceus LV.X",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Multitype",
+        "effect": "Arceus LV.X's type is the same type as its previous Level."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psychic Bolt",
+        "cost": [
+          "Lightning",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard a Lightning Energy and a Psychic Energy attached to Arceus."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-97",
+    "localId": "97",
+    "name": "Gengar LV.X",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 140,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Level-Down",
+        "effect": "Once during your turn (before your attack), you may choose 1 of your opponent's Pokémon LV.X. Remove the Level-Up card from that Pokémon and have your opponent shuffle that card into his or her deck. The power can't be used if Gengar is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Compound Pain",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to each of your opponent's Pokémon that already has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-98",
+    "localId": "98",
+    "name": "Salamence LV.X",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 160,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Double Fall",
+        "effect": "Once during your turn (before your attack), when you put Salamence LV.X from your hand onto your Active Salamence, you may use this power. For each of your opponent's Pokémon that is Knocked Out by damage from Salamence's attacks this turn, take 1 more Prize card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Steam Blast",
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Discard an Energy card attached to Salamence."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-99",
+    "localId": "99",
+    "name": "Tangrowth LV.X",
+    "rarity": "Rare Holo LV.X",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 130,
+    "stage": "LEVEL-UP",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Healing Growth",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, remove 4 damage counters from 1 of your Pokémon. This power can't be used if Tangrowth is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Big Growth",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Search your discard pile for as many Grass Energy cards as you like and attach them to your Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR1",
+    "localId": "AR1",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Prize Count",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If you have more Prize cards left than your opponent, this attack does 20 damage plus 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR2",
+    "localId": "AR2",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leaf Refresh",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Remove 3 damage counters from each of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR3",
+    "localId": "AR3",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bright Flame",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Flip a coin. If tails, discard 2 Energy attached to Arceus."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR4",
+    "localId": "AR4",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fastwave",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "This attack's damage isn't affected by Resistance, Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR5",
+    "localId": "AR5",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ripple Swell",
+        "cost": [],
+        "damage": null,
+        "effect": "If you have 6 Arceus in play and each of them is a different type, search your deck for up to 6 basic Energy cards. Attach each of those Energy cards to a different Pokémon you have in play. Shuffle your deck afterward."
+      },
+      {
+        "name": "Sky Spear",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 80 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Remove all Energy cards attached to Arceus and put them in the Lost Zone."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR6",
+    "localId": "AR6",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lightning Turn",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Switch Arceus with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR7",
+    "localId": "AR7",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mind Bend",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "The Defending Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR8",
+    "localId": "AR8",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Break Ground",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-AR9",
+    "localId": "AR9",
+    "name": "Arceus",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Metal Barrier",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Prevent all effects of attacks, including damage, done to Arceus by Pokémon LV.X during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-SH10",
+    "localId": "SH10",
+    "name": "Bagon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Star Barrier",
+        "effect": "As long as Bagon has any Energy attached to it, Bagon has no Weakness."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dragon Rage",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip 2 coins. If either of them is tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-SH11",
+    "localId": "SH11",
+    "name": "Ponyta",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Star Barrier",
+        "effect": "As long as Ponyta has any Energy attached to it, Ponyta has no Weakness."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Blue Fire",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 50,
+        "effect": "Discard all Fire Energy attached to Ponyta."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+10"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  },
+  {
+    "id": "pl4-SH12",
+    "localId": "SH12",
+    "name": "Shinx",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Star Barrier",
+        "effect": "As long as Shinx has any Energy attached to it, Shinx has no Weakness."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Payback",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10+",
+        "effect": "If your opponent has only 1 Prize card left, this attack does 10 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "pl4",
+      "name": "Arceus"
+    }
+  }
+]

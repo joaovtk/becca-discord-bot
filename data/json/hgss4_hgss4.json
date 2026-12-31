@@ -1,0 +1,4617 @@
+[
+  {
+    "id": "hgss4-1",
+    "localId": "1",
+    "name": "Aggron",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Second Strike",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "If the Defending Pokémon already has any damage counters on it, this attack does 40 damage plus 40 more damage."
+      },
+      {
+        "name": "Guard Claw",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "During your opponent's next turn, any damage done to Aggron by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-2",
+    "localId": "2",
+    "name": "Altaria",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Midnight Eyes",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Stadium Power",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "If there is any Stadium card in play, this attack does 40 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-3",
+    "localId": "3",
+    "name": "Celebi",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Future Sight",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Look at the top 5 cards of either player's deck and put them back on top of that player's deck in any order."
+      },
+      {
+        "name": "Leaf Bind",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-4",
+    "localId": "4",
+    "name": "Drapion",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Toxic Fang",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on that Pokémon between turns."
+      },
+      {
+        "name": "Land Crush",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-5",
+    "localId": "5",
+    "name": "Mamoswine",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Icy Wind",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "name": "Snowstorm",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Does 20 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-6",
+    "localId": "6",
+    "name": "Nidoking",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Pheromone Stamina",
+        "effect": "Nidoking gets +20 HP for each Nidoqueen you have in play."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Venomous Horn",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-7",
+    "localId": "7",
+    "name": "Porygon-Z",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Dimension Transfer",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, search your discard pile for a Trainer card, show it to your opponent, and put it on top of your deck. This power can't be used if Porygon-Z is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Suspicious Beam β",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "If Porygon-Z has no Rainbow Energy attached to it, Porygon-Z does 20 damage to itself and Porygon-Z is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-8",
+    "localId": "8",
+    "name": "Rapidash",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Fiery Spirit",
+        "effect": "Rapidash can't be Confused."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ring of Fire",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "The Defending Pokémon is now Burned and can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-9",
+    "localId": "9",
+    "name": "Solrock",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Heal Block",
+        "effect": "If you have Lunatone in play, damage counters can't be removed from any Pokémon (both yours and your opponent's). (Damage counters can still be moved.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sun Flash",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-10",
+    "localId": "10",
+    "name": "Spiritomb",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Spooky Whirlpool",
+        "effect": "Once during your turn, when you put Spiritomb from your hand onto your Bench, you may use this power. Your opponent shuffles his or her hand into his or her deck and draws 6 cards."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Color Tag",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Choose Grass Fire Water Lightning Psychic Fighting Darkness Metal or Colorless type. Put 1 damage counter on each Pokémon your opponent has in play of the type you chose."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-11",
+    "localId": "11",
+    "name": "Venomoth",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Poison Moth Wind",
+        "effect": "Once during your turn (before your attack), you may flip a coin. If heads, your opponent's Active Pokémon is now Poisoned. If tails, your Active Pokémon is now Poisoned. This power can't be used if Venomoth is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Stun Spore",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-12",
+    "localId": "12",
+    "name": "Victreebel",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Tangling Tendrils",
+        "effect": "As long as Victreebel is your Active Pokémon, your opponent's Active Pokémon's Retreat Cost is ColorlessColorless more."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Acidic Drain",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Burned and Poisoned. Remove 3 damage counters from Victreebel."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-13",
+    "localId": "13",
+    "name": "Ambipom",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Astonish",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Choose 2 cards from your opponent's hand without looking. Look at the cards you chose, then have your opponent shuffle those cards into his or her deck."
+      },
+      {
+        "name": "Tail Spank",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Discard 2 cards from your hand. (If you can't discard 2 cards from your hand, this attack does nothing.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-14",
+    "localId": "14",
+    "name": "Banette",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lost Crush",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, choose 1 Energy card attached to 1 of your opponent's Pokémon and put it in the Lost Zone."
+      },
+      {
+        "name": "Breakdown",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Count the number of cards in your opponent's hand. Put that many damage counters on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-15",
+    "localId": "15",
+    "name": "Bronzong",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Legend Ceremony",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for both halves of a Pokémon LEGEND, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Reflect Energy",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Move an Energy card attached to Bronzong to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-16",
+    "localId": "16",
+    "name": "Carnivine",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Saliva Lure",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Switch the Defending Pokémon with 1 of your opponent's Benched Pokémon."
+      },
+      {
+        "name": "Stick and Absorb",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Remove 3 damage counters from Carnivine. The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-17",
+    "localId": "17",
+    "name": "Ditto",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Dittobolic",
+        "effect": "The number of Benched Pokémon your opponent can have is now 4. If your opponent has 5 Benched Pokémon, your opponent must discard 1 of them and all cards attached to it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sharp Point",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-18",
+    "localId": "18",
+    "name": "Dragonite",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Calming Wind",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Remove all Special Conditions from Dragonite."
+      },
+      {
+        "name": "Dragon Stamp",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Flip 2 coins. If both of them are tails, this attack does nothing. If both of them are heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-19",
+    "localId": "19",
+    "name": "Dugtrio",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dig",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Sand Impact",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Flip a coin for each Fighting Energy attached to Dugtrio. This attack does 50 damage plus 20 more damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-20",
+    "localId": "20",
+    "name": "Electivire",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Plasma",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": "Search your discard pile for a Lightning Energy card and attach it to Electivire."
+      },
+      {
+        "name": "Thunder Shot",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "This attack does 50 damage to each of your opponent's Pokémon that has any Energy cards attached to it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-21",
+    "localId": "21",
+    "name": "Elekid",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Sweet Sleeping Face",
+        "effect": "As long as Elekid is Asleep, prevent all damage done to Elekid by attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sparking Ball",
+        "cost": [],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. This attack's damage isn't affected by Weakness or Resistance. Elekid is now Asleep."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-22",
+    "localId": "22",
+    "name": "Golduck",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Natural Remedy",
+        "effect": "Whenever you attach a Water Energy card from your hand to Golduck, remove 2 damage counters from Golduck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Powerful Splash",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "Does 30 damage plus 10 more damage for each Water Energy attached to all of your Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-23",
+    "localId": "23",
+    "name": "Grumpig",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Psychic Lock",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Your opponent can't use any Poké-Powers on his or her Pokémon during his or her next turn."
+      },
+      {
+        "name": "Bench Manipulation",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40×",
+        "effect": "Your opponent flips a coin for each of his or her Benched Pokémon. This attack does 40 damage times the number of tails. This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-24",
+    "localId": "24",
+    "name": "Kricketune",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Entrancing Melody",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Fury Cutter",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip 3 coins. If 1 of them is heads, this attack does 20 damage plus 20 more damage. If 2 of them are heads, this attack does 20 damage plus 40 more damage. If all of them are heads, this attack does 20 damage plus 100 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-25",
+    "localId": "25",
+    "name": "Lunatone",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lunar Blast",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Selfdestruct",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Does 10 damage to each Benched Pokémon (both yours and your opponent's). (Don't apply Weakness and Resistance for Benched Pokémon.) Lunatone does 60 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-26",
+    "localId": "26",
+    "name": "Machamp",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vital Throw",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "40+",
+        "effect": "You may do 40 damage plus 20 more damage. If you do, Machamp does 20 damage to itself."
+      },
+      {
+        "name": "Hundred Furious Punches",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "Does 60 damage plus 10 more damage for each Fighting Energy attached to Machamp."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-27",
+    "localId": "27",
+    "name": "Magmortar",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Top Burner",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "For each Fire Energy attached to Magmortar, discard the top card from your opponent's deck. Then, flip a coin. If tail, discard all Fire Energy attached to Magmortar."
+      },
+      {
+        "name": "Burst Punch",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "The Defending Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-28",
+    "localId": "28",
+    "name": "Nidoqueen",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Return",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Draw cards until you have 6 cards in your hand."
+      },
+      {
+        "name": "Prize Count",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "If you have more Prize cards left than your opponent, this attack does 50 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "sui",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-29",
+    "localId": "29",
+    "name": "Pidgeot",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headwind",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "During your opponent's next turn, the attack cost of each of the Defending Pokémon's attacks is ColorlessColorless more."
+      },
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "Flip a coin. If heads, this attack does 40 damage plus 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-30",
+    "localId": "30",
+    "name": "Sharpedo",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Strip Bare",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": "Flip 2 coins. If both of them are heads, your opponent discards all card from his or her hand."
+      },
+      {
+        "name": "Rage",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Does 50 damage plus 10 more damage for each damage counter on Sharpedo."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-31",
+    "localId": "31",
+    "name": "Wailord",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 180,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Underwater Dive",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip 2 coins. For each heads, remove 3 damage counters from Wailord."
+      },
+      {
+        "name": "Swallow Up",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "Before doing damage, count the remaining HP of the Defending Pokémon and Wailord. If the Defending Pokémon has fewer remaining HP than Wailord, this attack does 50 damage plus 50 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-32",
+    "localId": "32",
+    "name": "Dragonair",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Search and Invite",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Pokémon, show them to your opponent, and put them into your hand. Shuffle your deck afterward."
+      },
+      {
+        "name": "Slam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40×",
+        "effect": "Flip 2 coins. This attack does 40 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-33",
+    "localId": "33",
+    "name": "Electabuzz",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Light Punch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Shock Bolt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Flip a coin. If tails, discard all Lightning Energy attached to Electabuzz."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "TOKIYA",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-34",
+    "localId": "34",
+    "name": "Electrode",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rollout",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Lightning Strike",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "effect": "You may do 40 damage plus 60 more damage. If you do, discard all Lightning Energy attached to Electrode."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-35",
+    "localId": "35",
+    "name": "Haunter",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sneaky Placement",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 2 damage counters on 1 of your opponent's Pokémon."
+      },
+      {
+        "name": "Sleep Poison",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep and Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Takashi Yamaguchi",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-36",
+    "localId": "36",
+    "name": "Kangaskhan",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Split Spiral Punch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "The Defending Pokémon is now Confused."
+      },
+      {
+        "name": "Dizzy Punch",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50×",
+        "effect": "Flip 2 coins. This attack does 50 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-37",
+    "localId": "37",
+    "name": "Lairon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Take Down",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Lairon does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-38",
+    "localId": "38",
+    "name": "Lickilicky",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Licking Shot",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon for each Energy attached to Lickilicky. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Stick and Absorb",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Remove 2 damage counters from Lickilicky. The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-39",
+    "localId": "39",
+    "name": "Luvdisc",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rendezvous Draw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Each player draws and reveals the top card of his or her deck."
+      },
+      {
+        "name": "Distorted Wave",
+        "cost": [
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Before doing damage, remove 1 damage counter from the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-40",
+    "localId": "40",
+    "name": "Machoke",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Knuckle Down",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": "This attack's damage isn't affected by Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon."
+      },
+      {
+        "name": "Strength",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-41",
+    "localId": "41",
+    "name": "Magby",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Sweet Sleeping Face",
+        "effect": "As long as Magby is Asleep, prevents all damage done to Magby by attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Play with Fire",
+        "cost": [],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Burned. Magby is now Asleep."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-42",
+    "localId": "42",
+    "name": "Magmar",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Eruption",
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20×",
+        "effect": "Each player discards the top card of his or her deck. This attack does 20 damage times the number of Energy cards discarded in this way."
+      },
+      {
+        "name": "Combustion",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-43",
+    "localId": "43",
+    "name": "Magneton",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Speed Ball",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Tri Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 3 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Noriko Hotta",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-44",
+    "localId": "44",
+    "name": "Marowak",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bonemerang",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60×",
+        "effect": "Flip 2 coins. This attack does 60 damage times the number of heads."
+      },
+      {
+        "name": "Bone Impact",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "20+",
+        "effect": "If there is any Stadium card in play, this attack does 20 damage plus 60 more damage. Discard that Stadium card."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-45",
+    "localId": "45",
+    "name": "Nidorina",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Blow",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+      },
+      {
+        "name": "Tail Slap",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "sui",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-46",
+    "localId": "46",
+    "name": "Nidorino",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Horn Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Lunge",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-47",
+    "localId": "47",
+    "name": "Pidgeotto",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gust",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Twister",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip 2 coins. If both of them are tails, this attack does nothing. For each heads, discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-48",
+    "localId": "48",
+    "name": "Piloswine",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Blizzard",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. If tails, this attack does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-49",
+    "localId": "49",
+    "name": "Porygon2",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Mapping",
+        "effect": "Once during your turn, when you play Porygon2 from your hand to evolve 1 of your Pokémon, you may search your deck for a Stadium card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "3-D Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 3 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-50",
+    "localId": "50",
+    "name": "Tentacruel",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tentavolve",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "If Tentacruel evolved from Tentacool during this turn, the Defending Pokémon is now Paralyzed and Poisoned."
+      },
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Sachiko Adachi",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-51",
+    "localId": "51",
+    "name": "Unown",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "CURE",
+        "effect": "Once during your turn, when you put Unown from your hand onto your Bench, remove all Special Conditions from your Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hidden Power",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-52",
+    "localId": "52",
+    "name": "Wailmer",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Attack",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 2 of your opponent's Pokémon. This attack does 20 damage to each of them. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Surf",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-53",
+    "localId": "53",
+    "name": "Weepinbell",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poisonpowder",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Corrode Target",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, look at your opponent's hand, choose 1 card, and discard it."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-54",
+    "localId": "54",
+    "name": "Yanmega",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shoot Through",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "U-turn",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Switch Yanmega with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-55",
+    "localId": "55",
+    "name": "Aipom",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Imitate",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw cards until you have the same number of cards in your hand as your opponent."
+      },
+      {
+        "name": "Tail Punch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-56",
+    "localId": "56",
+    "name": "Aron",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mountain Eater",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard the top card of your deck. Then, remove 2 damage counters from Aron."
+      },
+      {
+        "name": "Confront",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-57",
+    "localId": "57",
+    "name": "Bellsprout",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Inviting Scent",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Switch the Defending Pokémon with 1 of your opponent's Benched Pokémon."
+      },
+      {
+        "name": "Careless Tackle",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Bellsprout does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-58",
+    "localId": "58",
+    "name": "Bronzor",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Iron Defense",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all effects of attacks, including damage, done to Bronzor during your opponent's next turn."
+      },
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-59",
+    "localId": "59",
+    "name": "Carvanha",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Focus Energy",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your next turn, Carvanha's Bite attack's base damage is 40."
+      },
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-60",
+    "localId": "60",
+    "name": "Cubone",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Lonely Bone",
+        "effect": "Any damage done to Cubone by your opponent's attacks is reduced by 20 for each Marowak in your discard pile (after applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bone Rush",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip a coin until you get tails. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-61",
+    "localId": "61",
+    "name": "Diglett",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sand Veil",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all effects of attacks, including damage, done to Diglett during your opponent's next turn."
+      },
+      {
+        "name": "Mini Earthquake",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-62",
+    "localId": "62",
+    "name": "Dratini",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gentle Wrap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-63",
+    "localId": "63",
+    "name": "Gastly",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sneaky Placement",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 1 damage counter on 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Takashi Yamaguchi",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-64",
+    "localId": "64",
+    "name": "Illumise",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sweet Scent",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Remove 3 damage counters from 1 of your Pokémon."
+      },
+      {
+        "name": "Vulcan Beat",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "30×",
+        "effect": "Flip a coin for each Volbeat you have in play. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-65",
+    "localId": "65",
+    "name": "Kricketot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-66",
+    "localId": "66",
+    "name": "Lickitung",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Tongue Whip",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Benched Pokémon. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-67",
+    "localId": "67",
+    "name": "Machop",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Steady Punch",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+      },
+      {
+        "name": "Mach Cross",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-68",
+    "localId": "68",
+    "name": "Magnemite",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Magnetic Switch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Switch Magnemite with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Thundershock",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Noriko Hotta",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-69",
+    "localId": "69",
+    "name": "Nidoran ♀",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Friend Search",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Look at the top 5 cards of your deck, choose 1 Pokémon you find there, show it to your opponent, and put it into your hand. Shuffle the other cards back into your deck."
+      },
+      {
+        "name": "Double Kick",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-70",
+    "localId": "70",
+    "name": "Nidoran ♂",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pheromone Poison",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "If Nidoran ♀ is on your Bench, the Defending Pokémon is now Poisoned."
+      },
+      {
+        "name": "Horn Attack",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "match",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-71",
+    "localId": "71",
+    "name": "Pidgey",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Messenger",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Pokémon, show it to your opponent, and put it into your hand. Shuffle Pidgey and all cards attached to it back into your deck."
+      },
+      {
+        "name": "Glide",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-72",
+    "localId": "72",
+    "name": "Ponyta",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rear Kick",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-73",
+    "localId": "73",
+    "name": "Porygon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sharpen",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Recover",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard an Energy attached to Porygon and remove 4 damage counters from Porygon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-74",
+    "localId": "74",
+    "name": "Psyduck",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tripping Headbutt",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, this attack does 30 damage to 1 of your opponent's Pokémon. If tails, this attack does 30 damage to 1 of your Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-75",
+    "localId": "75",
+    "name": "Shuppet",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Disable",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+      },
+      {
+        "name": "Haunt",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 1 damage counter on the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-76",
+    "localId": "76",
+    "name": "Skorupi",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Paralyzing Clamp",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-77",
+    "localId": "77",
+    "name": "Spoink",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sleep Pearl",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "The Defending Pokémon is now Asleep. Switch Spoink with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-78",
+    "localId": "78",
+    "name": "Swablu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wing Flick",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-79",
+    "localId": "79",
+    "name": "Swinub",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Ice Ball",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-80",
+    "localId": "80",
+    "name": "Tentacool",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gentle Wrap",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sachiko Adachi",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-81",
+    "localId": "81",
+    "name": "Venonat",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leech Life",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Remove from Venonat the number of damage counters equal to the damage you did to the Defending Pokémon."
+      },
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-82",
+    "localId": "82",
+    "name": "Volbeat",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Illumisile",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "If you don't have Illumise in play, this attack does nothing. Choose 1 of your opponent's Benched Pokémon. This attack does 30 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Firefly Light",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "The Defending Pokémon is now Burned and Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-83",
+    "localId": "83",
+    "name": "Voltorb",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Magnetic Bomb",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage. If tails, Voltorb does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-84",
+    "localId": "84",
+    "name": "Yanma",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Free Flight",
+        "effect": "If Yanma has no Energy attached to it, Yanma's Retreat Cost is 0."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dive",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-85",
+    "localId": "85",
+    "name": "Black Belt",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-86",
+    "localId": "86",
+    "name": "Indigo Plateau",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-87",
+    "localId": "87",
+    "name": "Junk Arm",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-88",
+    "localId": "88",
+    "name": "Seeker",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Wataru Kawahara",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-89",
+    "localId": "89",
+    "name": "Twins",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-90",
+    "localId": "90",
+    "name": "Rescue Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Kent Kanetsuna",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-91",
+    "localId": "91",
+    "name": "Absol",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Eye of Disaster",
+        "effect": "As long as Absol is your Active Pokémon, whenever your opponent puts a Basic Pokémon from his or her hand onto his or her Bench, put 2 damage counters on that Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Vicious Claw",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "Choose 1 Pokémon from your hand and put it in the Lost Zone. (If you can't put a Pokémon in the Lost Zone, this attack does nothing.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-92",
+    "localId": "92",
+    "name": "Celebi",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Forest Breath",
+        "effect": "Once during your turn (before your attack), if Celebi is your Active Pokémon, you may attach a Grass Energy card from your hand to 1 of your Pokémon. This power can't be used if Celebi is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Time Circle",
+        "cost": [
+          "Grass",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "During your opponent's next turn, prevent all damage done to Celebi by attacks from your opponent's Stage 1 or Stage 2 Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-93",
+    "localId": "93",
+    "name": "Electrode",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Energymite",
+        "effect": "Once during your turn (before your attack), you may use this power. If you do, Electrode is Knocked Out. Look at the top 7 cards of your deck. Choose as many Energy cards as you like and attach them to your Pokémon in any way you like. Discard the other cards. This power can't be used if Electrode is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Gigashock",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Does 10 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-94",
+    "localId": "94",
+    "name": "Gengar",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Catastrophe",
+        "effect": "As long as Gengar is your Active Pokémon, if any of your opponent's Pokémon would be Knocked Out, put that Pokémon in the Lost Zone instead of discarding. (Discard all cards attached to that Pokémon.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hurl into Darkness",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Look at your opponent's hand and choose a number of Pokémon you find there up to the number of Psychic Energy attached to Gengar. Put the Pokémon you chose in the Lost Zone."
+      },
+      {
+        "name": "Cursed Drop",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put 4 damage counters on your opponent's Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Takashi Yamaguchi",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-95",
+    "localId": "95",
+    "name": "Machamp",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Fighting Tag",
+        "effect": "Once during your turn (before your attack), if Machamp is on your Bench, you may move all Fighting Energy attached to your Active Pokémon to Machamp. If you do, switch Machamp with your Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crushing Punch",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Discard a Special Energy card attached to the Defending Pokémon."
+      },
+      {
+        "name": "Champ Buster",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100+",
+        "effect": "Does 100 damage plus 10 more damage for each of your Benched Pokémon that has any damage counters on it."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shizurow",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-96",
+    "localId": "96",
+    "name": "Magnezone",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Magnetic Draw",
+        "effect": "Once during your turn (before your attack), you may draw cards until you have 6 cards in your hand. This power can't be used if Magnezone is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Lost Burn",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "50×",
+        "effect": "Put as many Energy cards attached to your Pokémon as you like in the Lost Zone. This attack does 50 damage times the number of Energy cards put in the Lost Zone in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Noriko Hotta",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-97",
+    "localId": "97",
+    "name": "Mew",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Lost Link",
+        "effect": "Mew can use the attacks of all Pokémon in the Lost Zone (both yours and your opponent's). (You still need the necessary Energy to use each attack.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "See Off",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Search your deck for 1 Pokémon and put it in the Lost Zone. Shuffle your deck afterward."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Hideaki Hakozaki",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-98",
+    "localId": "98",
+    "name": "Yanmega",
+    "rarity": "Rare PRIME",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Poke-BODY",
+        "name": "Insight",
+        "effect": "If you have the same number of cards in your hand as your opponent, the attack cost of each of Yanmega's attacks is 0."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Linear Attack",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Sonicboom",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Noriko Hotta",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-99",
+    "localId": "99",
+    "name": "Darkrai & Cresselia LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Darkness",
+      "Psychic"
+    ],
+    "hp": 150,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lost Crisis",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Choose 2 Energy attached to Darkrai & Cresselia LEGEND and put them in the Lost Zone. If any of your opponent's Pokémon would be Knocked Out by damage from this attack, put that Pokémon and all cards attached to it in the Lost Zone instead of discarding it."
+      },
+      {
+        "name": "Moon's Invite",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Move as many damage counters on your opponent's Pokémon as you like to any of your opponent's other Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      },
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shinji Higuchi + Noriko Takaya",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-100",
+    "localId": "100",
+    "name": "Darkrai & Cresselia LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Darkness",
+      "Psychic"
+    ],
+    "hp": 150,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lost Crisis",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Choose 2 Energy attached to Darkrai & Cresselia LEGEND and put them in the Lost Zone. If any of your opponent's Pokémon would be Knocked Out by damage from this attack, put that Pokémon and all cards attached to it in the Lost Zone instead of discarding it."
+      },
+      {
+        "name": "Moon’s Invite",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Move as many damage counters on your opponent’s Pokémon as you like to any of your opponent’s other Pokémon in any way you like."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      },
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shinji Higuchi + Noriko Takaya",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-101",
+    "localId": "101",
+    "name": "Palkia & Dialga LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Water",
+      "Metal"
+    ],
+    "hp": 160,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sudden Delete",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Benched Pokémon. Put that Pokémon and all cards attached to it back to your opponent's hand."
+      },
+      {
+        "name": "Time Control",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard all Metal Energy attached to Palkia & Dialga LEGEND. Add the top 2 cards of your opponent's deck to his or her Prize cards."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      },
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shinji Higuchi + Sachiko Eba",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-102",
+    "localId": "102",
+    "name": "Palkia & Dialga LEGEND",
+    "rarity": "LEGEND",
+    "category": "Pokemon",
+    "types": [
+      "Water",
+      "Metal"
+    ],
+    "hp": 160,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sudden Delete",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Benched Pokémon. Put that Pokémon and all cards attached to it back to your opponent's hand."
+      },
+      {
+        "name": "Time Control",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard all Metal Energy attached to Palkia & Dialga LEGEND. Add the top 2 cards of your opponent’s deck to his or her Prize cards."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      },
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shinji Higuchi + Sachiko Eba",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  },
+  {
+    "id": "hgss4-FOUR",
+    "localId": "FOUR",
+    "name": "Alph Lithograph",
+    "rarity": "Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": 0,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Milky Isobe",
+    "set": {
+      "id": "hgss4",
+      "name": "Triumphant"
+    }
+  }
+]

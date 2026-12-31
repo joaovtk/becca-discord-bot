@@ -1,0 +1,4684 @@
+[
+  {
+    "id": "me05-001",
+    "localId": "001",
+    "name": "Tropius",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fruity Aroma",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Look at the top 6 cards of your deck, and you may reveal any number of Pokémon you find there and put them into your hand. Shuffle the other cards back into your deck."
+      },
+      {
+        "name": "Solar Beam",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akino Fukuji",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-002",
+    "localId": "002",
+    "name": "Grubbin",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "String Shot",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mina Nakai",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-003",
+    "localId": "003",
+    "name": "Fomantis",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Reckless Charge",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "This Pokémon also does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "nisimono",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-004",
+    "localId": "004",
+    "name": "Lurantis ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 260,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lively Cutter",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "60+",
+        "effect": "If this Pokémon was healed during this turn, this attack does 200 more damage."
+      },
+      {
+        "name": "Leaf Guard",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 140,
+        "effect": "During your opponent's next turn, this Pokémon takes 50 less damage from attacks (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-005",
+    "localId": "005",
+    "name": "Poltchageist",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Hide 'n' Sneak",
+        "effect": "Prevent all effects of your opponent's Pokémon's attacks and Abilities done to this Pokémon. (Damage is not an effect.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Furtive Drop",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Place 1 damage counter on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Mousho",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-006",
+    "localId": "006",
+    "name": "Sinistcha",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Hide 'n' Sneak",
+        "effect": "Prevent all effects of your opponent's Pokémon's attacks and Abilities done to this Pokémon. (Damage is not an effect.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Matcha Spin",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If you have 6 or more Pokémon that have the Hide 'n' Sneak Ability in your discard pile, place 4 damage counters on each of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "mingo",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-007",
+    "localId": "007",
+    "name": "Heatran",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Singe",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Burned."
+      },
+      {
+        "name": "Lava Wall",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Burned Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Takeshi Nakamura",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-008",
+    "localId": "008",
+    "name": "Mega Delphox ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 350,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Trick Portal",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "Look at the top 9 cards of your deck, and you may put any number of Pokémon you find there onto your Bench. Shuffle the other cards back into your deck."
+      },
+      {
+        "name": "Eerie Glow",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 200,
+        "effect": "Your opponent's Active Pokémon is now Burned and Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-009",
+    "localId": "009",
+    "name": "Sizzlipede",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Controlled Burn",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "Discard the top card of your opponent's deck."
+      },
+      {
+        "name": "Bug Out",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50×",
+        "effect": "Reveal the bottom 7 cards of your deck, and this attack does 50 damage for each Pokémon you find there that has the Bug Out attack. Then, shuffle any revealed Pokémon back into your deck. Discard the other cards."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Yuya Oka",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-010",
+    "localId": "010",
+    "name": "Centiskorch",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Controlled Burn",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "Discard the top 2 cards of your opponent's deck."
+      },
+      {
+        "name": "Heat Tackle",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 160,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-011",
+    "localId": "011",
+    "name": "Charcadet",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Best Punch",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-012",
+    "localId": "012",
+    "name": "Armarouge",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flame Legion",
+        "cost": [
+          "Fire"
+        ],
+        "damage": "40+",
+        "effect": "This attack does 40 more damage for each of your Benched Pokémon that has any {R} Energy attached."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Jiro Sasumo",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-013",
+    "localId": "013",
+    "name": "Goldeen",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pierce",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shibuzoh.",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-014",
+    "localId": "014",
+    "name": "Seaking",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hydro Jet",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to 1 of your opponent's Pokémon for each {W} Energy attached to this Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "OKUBO",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-015",
+    "localId": "015",
+    "name": "Wailmer",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 40,
+        "effect": null
+      },
+      {
+        "name": "Wave Splash",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Asako Ito",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-016",
+    "localId": "016",
+    "name": "Wailord ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 380,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Surf",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 120,
+        "effect": null
+      },
+      {
+        "name": "Falling Down",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 270,
+        "effect": "This Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-017",
+    "localId": "017",
+    "name": "Relicanth",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fossil Beatdown",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "This attack does 30 more damage for each of your Benched Pokémon that has \"Antique\" in its name."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-018",
+    "localId": "018",
+    "name": "Popplio",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Oswaldo KATO",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-019",
+    "localId": "019",
+    "name": "Brionne",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hyper Voice",
+        "cost": [
+          "Water"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "MINAMINAMI Take",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-020",
+    "localId": "020",
+    "name": "Primarina",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Enriching Melody",
+        "effect": "Once during your turn, when you play this Pokémon from your hand to evolve 1 of your Pokémon, you may use this Ability. Heal all damage from 1 of your Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aqua Return",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Shuffle this Pokémon and all attached cards into your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Taira Akitsu",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-021",
+    "localId": "021",
+    "name": "Finizen",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Draining Fin",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "Heal 20 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-022",
+    "localId": "022",
+    "name": "Palafin",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 150,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Knuckle Justice",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "80+",
+        "effect": "If your opponent has exactly 1 Prize card remaining, this attack does 200 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "satoma",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-023",
+    "localId": "023",
+    "name": "Electrike",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Tackle",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Dsuke",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-024",
+    "localId": "024",
+    "name": "Manectric",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flashing Barrier",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 50,
+        "effect": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Evolution Pokémon."
+      },
+      {
+        "name": "Sonic Edge",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 110,
+        "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Uninori",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-025",
+    "localId": "025",
+    "name": "Charjabug",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vise Grip",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Ram",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kazuhisa Uragami",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-026",
+    "localId": "026",
+    "name": "Vikavolt",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Dive",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Giga Railgun",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 260,
+        "effect": "If this Pokémon has no Voltaic {L} Energy attached, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "KEIICHIRO ITO",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-027",
+    "localId": "027",
+    "name": "Mega Zeraora ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 270,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunderous Fist",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "60×",
+        "effect": "This attack does 60 damage for each {L} Energy attached to this Pokémon."
+      },
+      {
+        "name": "Zepto Turn",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 150,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-028",
+    "localId": "028",
+    "name": "Miraidon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Photon Cord",
+        "effect": "If this Pokémon is in the Active Spot and is Knocked Out by damage from an attack from your opponent's Pokémon, move up to 2 Basic {L} Energy cards from this Pokémon to 1 of your Benched Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Thunder",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 90,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "mashu",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-029",
+    "localId": "029",
+    "name": "Slowpoke",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "All-You-Can-Yeet",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "You may discard any number of cards from your hand."
+      },
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Nelnal",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-030",
+    "localId": "030",
+    "name": "Slowbro",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "All Out",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "50+",
+        "effect": "If you have no cards in your hand, this attack does 160 more damage."
+      },
+      {
+        "name": "Zen Headbutt",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 110,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "CHORISO",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-031",
+    "localId": "031",
+    "name": "Mega Slowbro ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 330,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shellnado Spin",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 180,
+        "effect": "During your opponent's next turn, if this Pokémon is damaged by an attack (even if this Pokémon is Knocked Out), place 12 damage counters on the Attacking Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-032",
+    "localId": "032",
+    "name": "Jynx",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Intense Kiss",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "At the end of your opponent's next turn, discard the Defending Pokémon and all attached cards."
+      },
+      {
+        "name": "Psy Bolt",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Yoshimoto Yoshimon",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-033",
+    "localId": "033",
+    "name": "Shuppet",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Hide 'n' Sneak",
+        "effect": "Prevent all effects of your opponent's Pokémon's attacks and Abilities done to this Pokémon. (Damage is not an effect.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hang Down",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Bun Toujo",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-034",
+    "localId": "034",
+    "name": "Banette",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Hide 'n' Sneak",
+        "effect": "Prevent all effects of your opponent's Pokémon's attacks and Abilities done to this Pokémon. (Damage is not an effect.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Puppet Pull",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 80,
+        "effect": "You may search your deck for a card and put it into your hand. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mugi Hamada",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-035",
+    "localId": "035",
+    "name": "Spiritomb",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spiritual End",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "If you have 13 or more Pokémon that have the Hide 'n' Sneak Ability in your discard pile, choose 2 of your opponent's Pokémon and quadruple the number of damage counters on each of them."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "danciao",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-036",
+    "localId": "036",
+    "name": "Litwick",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Will-O-Wisp",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "HYOGONOSUKE",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-037",
+    "localId": "037",
+    "name": "Lampent",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spreading Light",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 3 Lampent and put them onto your Bench. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "sowsow",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-038",
+    "localId": "038",
+    "name": "Mega Chandelure ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 350,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Binding Flame",
+        "effect": "Your opponent's Active Pokémon's Retreat Cost is {C} more."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Phantom Maze",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "130+",
+        "effect": "This attack does 50 more damage for each {C} in your opponent's Active Pokémon's Retreat Cost."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-039",
+    "localId": "039",
+    "name": "Dhelmise",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vengeful Anchor",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "30+",
+        "effect": "If you have 4 or more Pokémon that have the Hide 'n' Sneak Ability in your discard pile, this attack does 140 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Oku",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-040",
+    "localId": "040",
+    "name": "Marshadow",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shadowy Knot",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "30×",
+        "effect": "This attack does 30 damage for each {C} in your opponent's Active Pokémon's Retreat Cost."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Nakamura Ippan",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-041",
+    "localId": "041",
+    "name": "Annihilape",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Durable Body",
+        "effect": "If this Pokémon would be Knocked Out by damage from an attack, flip a coin. If heads, this Pokémon is not Knocked Out, and its remaining HP becomes 10."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Ghostly Blow",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 100,
+        "effect": "Place 5 damage counters on 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Haru Akasaka",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-042",
+    "localId": "042",
+    "name": "Mankey",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Low Kick",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-043",
+    "localId": "043",
+    "name": "Primeape",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Corkscrew Punch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "GOSSAN",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-044",
+    "localId": "044",
+    "name": "Cranidos",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Push Down",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 70,
+        "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-045",
+    "localId": "045",
+    "name": "Rampardos ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 330,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Destructive Headbutting",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may use this Ability. Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rowdy Hammer",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 150,
+        "effect": "During your next turn, attacks used by this Pokémon do 150 more damage to your opponent's Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "hncl",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-046",
+    "localId": "046",
+    "name": "Drilbur",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Basic Pokémon and put them onto your Bench. Then, shuffle your deck."
+      },
+      {
+        "name": "Dig Claws",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Atsushi Furusawa",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-047",
+    "localId": "047",
+    "name": "Koraidon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Battle Claw",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "30+",
+        "effect": "If your opponent's Active Pokémon is an Evolution Pokémon, this attack does 30 more damage."
+      },
+      {
+        "name": "Gaia Impact",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 190,
+        "effect": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kodama",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-048",
+    "localId": "048",
+    "name": "Mega Darkrai ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 280,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dusk Raid",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "110+",
+        "effect": "If your Benched Pokémon have any damage counters on them, this attack does 110 more damage."
+      },
+      {
+        "name": "Abyss Eye",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "If your opponent's Active Pokémon is affected by a Special Condition, it is Knocked Out."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-049",
+    "localId": "049",
+    "name": "Vullaby",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flap",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Gust",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Shiburingaru",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-050",
+    "localId": "050",
+    "name": "Mandibuzz",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bone Sniper",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "This attack does 70 damage to 1 of your opponent's Pokémon that has any Special Energy attached. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Blasting Wind",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Nisota Niso",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-051",
+    "localId": "051",
+    "name": "Inkay",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Procurement",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Search your deck for an Item card, reveal it, and put it into your hand. Then, shuffle your deck."
+      },
+      {
+        "name": "Spinning Attack",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuriko Akase",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-052",
+    "localId": "052",
+    "name": "Malamar",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Perplex",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "name": "Brain Crush",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 130,
+        "effect": "If your opponent's Active Pokémon isn't Confused, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-053",
+    "localId": "053",
+    "name": "Nickit",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Rear Kick",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Krgc",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-054",
+    "localId": "054",
+    "name": "Thievul",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Skill Thief",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If you have no cards in your hand, choose an attack from 1 of your opponent's Pokémon in play and use it as this attack."
+      },
+      {
+        "name": "Sharp Fang",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "GOTO minori",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-055",
+    "localId": "055",
+    "name": "Morpeko ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wheely Draw",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck. Then, draw 6 cards."
+      },
+      {
+        "name": "Hangry Blaster",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "40+",
+        "effect": "This attack does 40 more damage for each damage counter on this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-056",
+    "localId": "056",
+    "name": "Zarude",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Overhead Throw",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 30,
+        "effect": "This attack also does 30 damage to 1 of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Shadowy Whip",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "100+",
+        "effect": "If your Benched Pokémon have any Shadowy {D} Energy attached, this attack does 70 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "matazo",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-057",
+    "localId": "057",
+    "name": "Maschiff",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "ryoma uratsuka",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-058",
+    "localId": "058",
+    "name": "Mabosstiff",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 60,
+        "effect": null
+      },
+      {
+        "name": "Plunging Headbutt",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 210,
+        "effect": "During your opponent's next turn, this Pokémon takes 100 more damage from attacks (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-059",
+    "localId": "059",
+    "name": "Chi-Yu",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Whirling Envy",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": "20+",
+        "effect": "If this Pokémon has 2 or more damage counters on it, this attack does 90 more damage. This attack's damage isn't affected by Weakness."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "IKEDA Saki",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-060",
+    "localId": "060",
+    "name": "Skarmory",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Steel Cutter",
+        "cost": [
+          "Metal"
+        ],
+        "damage": "40×",
+        "effect": "Discard up to 2 Basic {M} Energy cards from your hand, and this attack does 40 damage for each card you discarded in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Anesaki Dynamic",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-061",
+    "localId": "061",
+    "name": "Shieldon",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smithereen Smash",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Discard an Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kurata So",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-062",
+    "localId": "062",
+    "name": "Bastiodon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Ancient Bulwark",
+        "effect": "As long as this Pokémon is on your Bench, prevent all damage done to each of your Pokémon by attacks from your opponent's Pokémon that have 2 or less Energy attached."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 160,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Kinu Nishimura",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-063",
+    "localId": "063",
+    "name": "Bronzor",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mirror Attack",
+        "cost": [
+          "Metal"
+        ],
+        "damage": "10+",
+        "effect": "If your opponent's Active Pokémon is a {M} Pokémon, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Saboteri",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-064",
+    "localId": "064",
+    "name": "Bronzong",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gentle Slap",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 40,
+        "effect": null
+      },
+      {
+        "name": "Metal Block",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "During your opponent's next turn, this Pokémon takes 100 less damage from attacks from Evolution Pokémon (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Uta",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-065",
+    "localId": "065",
+    "name": "Mega Excadrill ex",
+    "rarity": "Double rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 340,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Undermine",
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "damage": 90,
+        "effect": "Discard the top 2 cards of your opponent's deck."
+      },
+      {
+        "name": "Maximum Drilling",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal"
+        ],
+        "damage": "200+",
+        "effect": "If this Pokémon has at least 2 extra Energy attached (in addition to this attack's cost), this attack does 130 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Keisuke Azuma",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-066",
+    "localId": "066",
+    "name": "Pikipek",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Stab",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip 2 coins. This attack does 10 damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Koji Nakata",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-067",
+    "localId": "067",
+    "name": "Trumbeak",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fly",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "miki kudo",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-068",
+    "localId": "068",
+    "name": "Toucannon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Aerial Draw",
+        "effect": "Once during your turn, you may use this Ability. Draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Feather Rondo",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "This attack does 20 more damage for each Benched Pokémon (both yours and your opponent's)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Masako Tomii",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-069",
+    "localId": "069",
+    "name": "Type: Null",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Power Edge",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ligton",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-070",
+    "localId": "070",
+    "name": "Silvally",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Call a Buddy",
+        "effect": "Once during your turn, if you have no cards in your hand, you may use this Ability. Search your deck for a Supporter card, reveal it, and put it into your hand. Then, shuffle your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Air Slash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard an Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Takumi Wada",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-071",
+    "localId": "071",
+    "name": "Bombirdier",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Challenging Delivery",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip 2 coins. If both of them are heads, search your deck for a Pokémon and put it onto your Bench. Then, shuffle your deck."
+      },
+      {
+        "name": "Speed Wing",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Wintr Wandr",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-072",
+    "localId": "072",
+    "name": "Antique Armor Fossil",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": 60,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Protective Armor",
+        "effect": "As long as this Pokémon is in the Active Spot, all of your Pokémon take 10 less damage from attacks from your opponent's Pokémon (after applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "AYUMI ODASHIMA",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-073",
+    "localId": "073",
+    "name": "Antique Skull Fossil",
+    "rarity": "Common",
+    "category": "Trainer",
+    "types": [],
+    "hp": 60,
+    "stage": null,
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Spiny Skull",
+        "effect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon (even if this Pokémon is Knocked Out), place 3 damage counters on the Attacking Pokémon."
+      }
+    ],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "AYUMI ODASHIMA",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-074",
+    "localId": "074",
+    "name": "Backtrack Badge",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-075",
+    "localId": "075",
+    "name": "Dark Bell",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-076",
+    "localId": "076",
+    "name": "Fossil Quarry",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Oswaldo KATO",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-077",
+    "localId": "077",
+    "name": "Gladion's Final Battle",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "akagi",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-078",
+    "localId": "078",
+    "name": "Gwynn",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-079",
+    "localId": "079",
+    "name": "Jett",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "GIDORA",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-080",
+    "localId": "080",
+    "name": "Misty's Vitality",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "En Morikura",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-081",
+    "localId": "081",
+    "name": "Rust Syndicate Grunt",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Teeziro",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-082",
+    "localId": "082",
+    "name": "Tremendous Bomb",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "inose yukie",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-083",
+    "localId": "083",
+    "name": "Shadowy Darkness Energy",
+    "rarity": "Rare",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-084",
+    "localId": "084",
+    "name": "Voltaic Lightning Energy",
+    "rarity": "Rare",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-085",
+    "localId": "085",
+    "name": "Fomantis",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Reckless Charge",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "This Pokémon also does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Jiro Sasumo",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-086",
+    "localId": "086",
+    "name": "Armarouge",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flame Legion",
+        "cost": [
+          "Fire"
+        ],
+        "damage": "40+",
+        "effect": "This attack does 40 more damage for each of your Benched Pokémon that has any {R} Energy attached."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Iwamoto05",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-087",
+    "localId": "087",
+    "name": "Goldeen",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pierce",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Gemi",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-088",
+    "localId": "088",
+    "name": "Primarina",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Enriching Melody",
+        "effect": "Once during your turn, when you play this Pokémon from your hand to evolve 1 of your Pokémon, you may use this Ability. Heal all damage from 1 of your Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aqua Return",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Shuffle this Pokémon and all attached cards into your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "satoma",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-089",
+    "localId": "089",
+    "name": "Manectric",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flashing Barrier",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 50,
+        "effect": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Evolution Pokémon."
+      },
+      {
+        "name": "Sonic Edge",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 110,
+        "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "HICO KIM",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-090",
+    "localId": "090",
+    "name": "Slowbro",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "All Out",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "50+",
+        "effect": "If you have no cards in your hand, this attack does 160 more damage."
+      },
+      {
+        "name": "Zen Headbutt",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 110,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Mékayu",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-091",
+    "localId": "091",
+    "name": "Dhelmise",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vengeful Anchor",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "30+",
+        "effect": "If you have 4 or more Pokémon that have the Hide 'n' Sneak Ability in your discard pile, this attack does 140 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Nakamura Ippan",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-092",
+    "localId": "092",
+    "name": "Thievul",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Skill Thief",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If you have no cards in your hand, choose an attack from 1 of your opponent's Pokémon in play and use it as this attack."
+      },
+      {
+        "name": "Sharp Fang",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Jerky",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-093",
+    "localId": "093",
+    "name": "Bastiodon",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Ancient Bulwark",
+        "effect": "As long as this Pokémon is on your Bench, prevent all damage done to each of your Pokémon by attacks from your opponent's Pokémon that have 2 or less Energy attached."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 160,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Yoriyuki Ikegami",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-094",
+    "localId": "094",
+    "name": "Toucannon",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Aerial Draw",
+        "effect": "Once during your turn, you may use this Ability. Draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Feather Rondo",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "This attack does 20 more damage for each Benched Pokémon (both yours and your opponent's)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "miki kudo",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-095",
+    "localId": "095",
+    "name": "Silvally",
+    "rarity": "Illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Call a Buddy",
+        "effect": "Once during your turn, if you have no cards in your hand, you may use this Ability. Search your deck for a Supporter card, reveal it, and put it into your hand. Then, shuffle your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Air Slash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard an Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "DOM",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-096",
+    "localId": "096",
+    "name": "Lurantis ex",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 260,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lively Cutter",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "60+",
+        "effect": "If this Pokémon was healed during this turn, this attack does 200 more damage."
+      },
+      {
+        "name": "Leaf Guard",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 140,
+        "effect": "During your opponent's next turn, this Pokémon takes 50 less damage from attacks (after applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-097",
+    "localId": "097",
+    "name": "Wailord ex",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 380,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Surf",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 120,
+        "effect": null
+      },
+      {
+        "name": "Falling Down",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 270,
+        "effect": "This Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-098",
+    "localId": "098",
+    "name": "Mega Zeraora ex",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 270,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunderous Fist",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "60×",
+        "effect": "This attack does 60 damage for each {L} Energy attached to this Pokémon."
+      },
+      {
+        "name": "Zepto Turn",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 150,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-099",
+    "localId": "099",
+    "name": "Mega Chandelure ex",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 350,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Binding Flame",
+        "effect": "Your opponent's Active Pokémon's Retreat Cost is {C} more."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Phantom Maze",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "130+",
+        "effect": "This attack does 50 more damage for each {C} in your opponent's Active Pokémon's Retreat Cost."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-100",
+    "localId": "100",
+    "name": "Rampardos ex",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 330,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Destructive Headbutting",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may use this Ability. Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rowdy Hammer",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 150,
+        "effect": "During your next turn, attacks used by this Pokémon do 150 more damage to your opponent's Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-101",
+    "localId": "101",
+    "name": "Mega Darkrai ex",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 280,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dusk Raid",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "110+",
+        "effect": "If your Benched Pokémon have any damage counters on them, this attack does 110 more damage."
+      },
+      {
+        "name": "Abyss Eye",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "If your opponent's Active Pokémon is affected by a Special Condition, it is Knocked Out."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-102",
+    "localId": "102",
+    "name": "Morpeko ex",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wheely Draw",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck. Then, draw 6 cards."
+      },
+      {
+        "name": "Hangry Blaster",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "40+",
+        "effect": "This attack does 40 more damage for each damage counter on this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-103",
+    "localId": "103",
+    "name": "Mega Excadrill ex",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 340,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Undermine",
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "damage": 90,
+        "effect": "Discard the top 2 cards of your opponent's deck."
+      },
+      {
+        "name": "Maximum Drilling",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal"
+        ],
+        "damage": "200+",
+        "effect": "If this Pokémon has at least 2 extra Energy attached (in addition to this attack's cost), this attack does 130 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Keisuke Azuma",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-104",
+    "localId": "104",
+    "name": "Brave Bangle",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-105",
+    "localId": "105",
+    "name": "Crushing Hammer",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ayaka Yoshida",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-106",
+    "localId": "106",
+    "name": "Dark Bell",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-107",
+    "localId": "107",
+    "name": "Energy Switch",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Studio Bora Inc.",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-108",
+    "localId": "108",
+    "name": "Gladion's Final Battle",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "akagi",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-109",
+    "localId": "109",
+    "name": "Gwynn",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-110",
+    "localId": "110",
+    "name": "Iron Defender",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Studio Bora Inc.",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-111",
+    "localId": "111",
+    "name": "Misty's Vitality",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "En Morikura",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-112",
+    "localId": "112",
+    "name": "Rust Syndicate Grunt",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Teeziro",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-113",
+    "localId": "113",
+    "name": "Tremendous Bomb",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "inose yukie",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-114",
+    "localId": "114",
+    "name": "Mega Zeraora ex",
+    "rarity": "Special illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 270,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunderous Fist",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "60×",
+        "effect": "This attack does 60 damage for each {L} Energy attached to this Pokémon."
+      },
+      {
+        "name": "Zepto Turn",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 150,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "GIDORA",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-115",
+    "localId": "115",
+    "name": "Mega Chandelure ex",
+    "rarity": "Special illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 350,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Binding Flame",
+        "effect": "Your opponent's Active Pokémon's Retreat Cost is {C} more."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Phantom Maze",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "130+",
+        "effect": "This attack does 50 more damage for each {C} in your opponent's Active Pokémon's Retreat Cost."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "REND",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-116",
+    "localId": "116",
+    "name": "Mega Darkrai ex",
+    "rarity": "Special illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 280,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dusk Raid",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "110+",
+        "effect": "If your Benched Pokémon have any damage counters on them, this attack does 110 more damage."
+      },
+      {
+        "name": "Abyss Eye",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "If your opponent's Active Pokémon is affected by a Special Condition, it is Knocked Out."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "AKIRA EGAWA",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-117",
+    "localId": "117",
+    "name": "Morpeko ex",
+    "rarity": "Special illustration rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wheely Draw",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck. Then, draw 6 cards."
+      },
+      {
+        "name": "Hangry Blaster",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "40+",
+        "effect": "This attack does 40 more damage for each damage counter on this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "NC Empire",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-118",
+    "localId": "118",
+    "name": "Gladion's Final Battle",
+    "rarity": "Special illustration rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "DOM",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-119",
+    "localId": "119",
+    "name": "Gwynn",
+    "rarity": "Special illustration rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  },
+  {
+    "id": "me05-120",
+    "localId": "120",
+    "name": "Mega Darkrai ex",
+    "rarity": "Mega Hyper Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 280,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dusk Raid",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "110+",
+        "effect": "If your Benched Pokémon have any damage counters on them, this attack does 110 more damage."
+      },
+      {
+        "name": "Abyss Eye",
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "If your opponent's Active Pokémon is affected by a Special Condition, it is Knocked Out."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "me05",
+      "name": "Pitch Black"
+    }
+  }
+]

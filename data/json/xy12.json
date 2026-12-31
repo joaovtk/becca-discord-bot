@@ -1,0 +1,4264 @@
+[
+  {
+    "id": "xy12-1",
+    "localId": "1",
+    "name": "Venusaur EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Powder",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      },
+      {
+        "name": "Jungle Hammer",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Heal 30 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-2",
+    "localId": "2",
+    "name": "M Venusaur EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 230,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crisis Vine",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Your opponent's Active Pokémon is now Paralyzed and Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-3",
+    "localId": "3",
+    "name": "Caterpie",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "String Shot",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-4",
+    "localId": "4",
+    "name": "Metapod",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stiffen",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 40 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Stun Spore",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-5",
+    "localId": "5",
+    "name": "Weedle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-6",
+    "localId": "6",
+    "name": "Kakuna",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stiffen",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 40 (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Poison Powder",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-7",
+    "localId": "7",
+    "name": "Beedrill",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 120,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      },
+      {
+        "name": "Swarming Sting",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 40 damage times the number of Beedrill you have in play to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-8",
+    "localId": "8",
+    "name": "Tangela",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bind",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Poison Powder",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-9",
+    "localId": "9",
+    "name": "Charmander",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Ember",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Discard a Fire Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-10",
+    "localId": "10",
+    "name": "Charmeleon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Flamethrower",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Discard a Fire Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-11",
+    "localId": "11",
+    "name": "Charizard",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Energy Burn",
+        "effect": "All Energy attached to this Pokémon are Fire Energy instead of their usual type."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fire Spin",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": 200,
+        "effect": "Discard 3 Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-12",
+    "localId": "12",
+    "name": "Charizard EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wing Attack",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      },
+      {
+        "name": "Combustion Blast",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "This Pokémon can't use Combustion Blast during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-13",
+    "localId": "13",
+    "name": "M Charizard EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crimson Dive",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 300,
+        "effect": "This Pokémon does 50 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-14",
+    "localId": "14",
+    "name": "Vulpix",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-15",
+    "localId": "15",
+    "name": "Ninetales",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lure",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "Switch 1 of your opponent's Benched Pokémon with his or her Active Pokémon. The new Active Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Fire Blast",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard a Fire Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-16",
+    "localId": "16",
+    "name": "Ninetales BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "BREAK",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Explosive Fireball",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "Discard all Fire Energy attached to this Pokémon. This attack does 60 more damage for each Energy card discarded in this way."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-17",
+    "localId": "17",
+    "name": "Growlithe",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hind Kick",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-18",
+    "localId": "18",
+    "name": "Arcanine",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Burning Road",
+        "effect": "Once during your turn (before your attack), if this Pokémon was on the Bench and became your Active Pokémon this turn, you may move any number of Fire Energy attached to your Pokémon to this Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Scorching Breath",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 150,
+        "effect": "This Pokémon can't attack during your next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-19",
+    "localId": "19",
+    "name": "Ponyta",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Smash Kick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Flame Tail",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-20",
+    "localId": "20",
+    "name": "Magmar",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fire Punch",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Flamethrower",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Discard a Fire Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-21",
+    "localId": "21",
+    "name": "Blastoise EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rapid Spin",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon. Then, your opponent switches his or her Active Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "name": "Splash Bomb",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 120,
+        "effect": "Flip a coin. If tails, this Pokémon does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-22",
+    "localId": "22",
+    "name": "M Blastoise EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hydro Bombard",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 120,
+        "effect": "This attack does 30 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-23",
+    "localId": "23",
+    "name": "Poliwag",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-24",
+    "localId": "24",
+    "name": "Poliwhirl",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amnesia",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": "Choose 1 of your opponent's Active Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+      },
+      {
+        "name": "Double Slap",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "50×",
+        "effect": "Flip 2 coins. This attack does 50 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-25",
+    "localId": "25",
+    "name": "Poliwrath",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dashing Punch",
+        "cost": [
+          "Water"
+        ],
+        "damage": "50+",
+        "effect": "If this Pokémon was on the Bench and became your Active Pokémon this turn, this attack does 50 more damage."
+      },
+      {
+        "name": "Whirlpool",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 80,
+        "effect": "Discard an Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-26",
+    "localId": "26",
+    "name": "Slowbro EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slack Off",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Heal 60 damage from this Pokémon. This Pokémon can't attack during your next turn."
+      },
+      {
+        "name": "Flash Splash",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ayaka Yoshida",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-27",
+    "localId": "27",
+    "name": "M Slowbro EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Loll Roll Spin",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "100+",
+        "effect": "This Pokémon is now Confused. During your next turn, this Pokémon's Loll Roll Spin attack does 100 more damage (before applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-28",
+    "localId": "28",
+    "name": "Seel",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Growl",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-29",
+    "localId": "29",
+    "name": "Dewgong",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Super Deep Dive",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Heal 40 damage from this Pokémon. Switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Take Down",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "This Pokémon does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-30",
+    "localId": "30",
+    "name": "Staryu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Blow",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-31",
+    "localId": "31",
+    "name": "Starmie",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Space Beacon",
+        "effect": "Once during your turn (before your attack), you may discard a card from your hand. If you do, put 2 basic Energy cards from your discard pile into your hand. (You can't choose a card you discarded with the effect of this Ability.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Star Freeze",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-32",
+    "localId": "32",
+    "name": "Starmie BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "BREAK",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Break Star",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "This attack does 100 damage to each of your opponent's Pokémon BREAK. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-33",
+    "localId": "33",
+    "name": "Magikarp",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flail",
+        "cost": [
+          "Water"
+        ],
+        "damage": "10×",
+        "effect": "This attack does 10 damage times the number of damage counters on this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-34",
+    "localId": "34",
+    "name": "Gyarados",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bubble Beam",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Dragon Rage",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 180,
+        "effect": "Flip 2 coins. If either of them is tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-35",
+    "localId": "35",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Thunder Jolt",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this Pokémon does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-36",
+    "localId": "36",
+    "name": "Raichu",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energize",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Attach a Lightning Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Spark Bolt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "70+",
+        "effect": "You may discard all Energy attached to this Pokémon. If you do, this attack does 70 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-37",
+    "localId": "37",
+    "name": "Magnemite",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunder Wave",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Self-Destruct",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "This Pokémon does 50 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-38",
+    "localId": "38",
+    "name": "Magneton",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunder Wave",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Self-Destruct",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This Pokémon does 80 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-39",
+    "localId": "39",
+    "name": "Voltorb",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Continuous Tumble",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip a coin until you get tails. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-40",
+    "localId": "40",
+    "name": "Electrode",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Buzzap Thunder",
+        "effect": "Once during your turn (before your attack), you may Knock Out this Pokémon and attach it to one of your Lightning Pokémon as a Special Energy card. This card provides 2 Lightning Energy only while this card is attached to a Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Head Bolt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-41",
+    "localId": "41",
+    "name": "Electabuzz",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunder Shock",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Thunder Punch",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "Flip a coin. If heads, this attack does 10 more damage. If tails, this Pokémon does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-42",
+    "localId": "42",
+    "name": "Zapdos",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunder",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "This Pokémon does 30 damage to itself."
+      },
+      {
+        "name": "Thunderbolt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 170,
+        "effect": "Discard all Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-43",
+    "localId": "43",
+    "name": "Nidoran♂",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Stab",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10×",
+        "effect": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-44",
+    "localId": "44",
+    "name": "Nidorino",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Horn Attack",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Fury Attack",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "Flip 3 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-45",
+    "localId": "45",
+    "name": "Nidoking",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rumble",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "name": "Tail Swing",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "This attack does 20 damage to each of your opponent's Benched Basic Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-46",
+    "localId": "46",
+    "name": "Nidoking BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 180,
+    "stage": "BREAK",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Toxic Drill",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Your opponent's Active Pokémon is now Poisoned. Put 2 damage counters instead of 1 on that Pokémon between turns."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-47",
+    "localId": "47",
+    "name": "Gastly",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Little Grudge",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, if this Pokémon is Knocked Out by damage from an attack, discard an Energy attached to the Attacking Pokémon."
+      },
+      {
+        "name": "Nightmare",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-48",
+    "localId": "48",
+    "name": "Haunter",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hypnosis",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Asleep."
+      },
+      {
+        "name": "Dream Eater",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "If your opponent's Active Pokémon is not Asleep, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-49",
+    "localId": "49",
+    "name": "Drowzee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-50",
+    "localId": "50",
+    "name": "Koffing",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Foul Gas",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Poisoned. If tails, your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-51",
+    "localId": "51",
+    "name": "Mewtwo",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Psychic",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+      },
+      {
+        "name": "Barrier",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, prevent all effects of attacks, including damage, done to this Pokémon. If 1 of your Pokémon used Barrier during your last turn, this attack can't be used."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-52",
+    "localId": "52",
+    "name": "Mewtwo EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Absorption",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach an Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Regeneration",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Heal 60 damage from this Pokémon."
+      },
+      {
+        "name": "Psyburn",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 110,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-53",
+    "localId": "53",
+    "name": "Mew",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Neutral Shield",
+        "effect": "Prevent all effects of attacks, including damage, done to this Pokémon by your opponent's Evolution Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psy Bolt",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-54",
+    "localId": "54",
+    "name": "Sandshrew",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sand Attack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-55",
+    "localId": "55",
+    "name": "Diglett",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Submerge",
+        "effect": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks (both yours and your opponent's)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dig Through",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-56",
+    "localId": "56",
+    "name": "Dugtrio",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      },
+      {
+        "name": "Earthquake",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 130,
+        "effect": "This attack does 20 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-57",
+    "localId": "57",
+    "name": "Machop",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dual Chop",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "20×",
+        "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-58",
+    "localId": "58",
+    "name": "Machoke",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Karate Chop",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "60−",
+        "effect": "This attack does 60 damage minus 10 damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Submission",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 80,
+        "effect": "This Pokémon does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-59",
+    "localId": "59",
+    "name": "Machamp",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Counterattack",
+        "effect": "If this Pokémon is your Active Pokémon and is damaged by an opponent's attack (even if this Pokémon is Knocked Out), put 3 damage counters on the Attacking Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Seismic Toss",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 120,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-60",
+    "localId": "60",
+    "name": "Machamp BREAK",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 190,
+    "stage": "BREAK",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Boomerang Lariat",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 100,
+        "effect": "During your next turn, this Pokémon's attacks do 100 more damage to your opponent's Active Pokémon (before applying Weakness and Resistance)."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-61",
+    "localId": "61",
+    "name": "Onix",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Harden",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "During your opponent's next turn, if this Pokémon would be damaged by an attack, prevent that attack's damage done to this Pokémon if that damage is 60 or less."
+      },
+      {
+        "name": "Rock Throw",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-62",
+    "localId": "62",
+    "name": "Hitmonchan",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Jab",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Special Punch",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-63",
+    "localId": "63",
+    "name": "Clefairy",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fairy"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sing",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Asleep."
+      },
+      {
+        "name": "Metronome",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Active Pokémon's attacks and use it as this attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-64",
+    "localId": "64",
+    "name": "Pidgeot EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mirror Move",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If this Pokémon was damaged by an attack during your opponent's last turn, this attack does the same amount of damage to your opponent's Active Pokémon."
+      },
+      {
+        "name": "Feather Lance",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This attack does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-65",
+    "localId": "65",
+    "name": "M Pidgeot EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mach Cyclone",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "You may have your opponent switch his or her Active Pokémon with 1 of his or her Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-66",
+    "localId": "66",
+    "name": "Rattata",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Mischievous Fang",
+        "effect": "When you play this Pokémon from your hand onto your Bench, you may discard all Pokémon Tool cards attached to your opponent's Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-67",
+    "localId": "67",
+    "name": "Raticate",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crunch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Discard an Energy attached to your opponent's Active Pokémon."
+      },
+      {
+        "name": "Shadowy Bite",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "60×",
+        "effect": "This attack does 60 damage times the number of Special Energy cards in your opponent's discard pile."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-68",
+    "localId": "68",
+    "name": "Farfetch'd",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leek Slap",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "This Pokémon can't use Leek Slap during your next turn."
+      },
+      {
+        "name": "Pot Smash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-69",
+    "localId": "69",
+    "name": "Doduo",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fury Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "effect": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Mitsuhiro Arita",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-70",
+    "localId": "70",
+    "name": "Chansey",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scrunch",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, prevent all damage done to this Pokémon by attacks during your opponent's next turn."
+      },
+      {
+        "name": "Double-Edge",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This Pokémon does 80 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-71",
+    "localId": "71",
+    "name": "Porygon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Conversion 3",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose Grass, Fire, Water, Lightning, Psychic, Fighting, Darkness, Metal, Fairy, or Dragon type. The Defending Pokémon's Weakness is now that type until the end of your next turn. (The amount of Weakness doesn't change.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomoaki Imakuni",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-72",
+    "localId": "72",
+    "name": "Dragonite EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Pull Up",
+        "effect": "When you play this Pokémon from your hand onto your Bench, you may put 2 Basic Pokémon (except for Dragonite-EX) from your discard pile into your hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard an Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Ayaka Yoshida",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-73",
+    "localId": "73",
+    "name": "Blastoise Spirit Link",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-74",
+    "localId": "74",
+    "name": "Brock's Grit",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-75",
+    "localId": "75",
+    "name": "Charizard Spirit Link",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-76",
+    "localId": "76",
+    "name": "Devolution Spray",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-77",
+    "localId": "77",
+    "name": "Energy Retrieval",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-78",
+    "localId": "78",
+    "name": "Full Heal",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-79",
+    "localId": "79",
+    "name": "Maintenance",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-80",
+    "localId": "80",
+    "name": "Misty's Determination",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-81",
+    "localId": "81",
+    "name": "Pidgeot Spirit Link",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-82",
+    "localId": "82",
+    "name": "Pokédex",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-83",
+    "localId": "83",
+    "name": "Potion",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-84",
+    "localId": "84",
+    "name": "Professor Oak's Hint",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-85",
+    "localId": "85",
+    "name": "Revive",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-86",
+    "localId": "86",
+    "name": "Slowbro Spirit Link",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-87",
+    "localId": "87",
+    "name": "Super Potion",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-88",
+    "localId": "88",
+    "name": "Switch",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-89",
+    "localId": "89",
+    "name": "Venusaur Spirit Link",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-90",
+    "localId": "90",
+    "name": "Double Colorless Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Keiji Kinebuchi",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-91",
+    "localId": "91",
+    "name": "Grass Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-92",
+    "localId": "92",
+    "name": "Fire Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-93",
+    "localId": "93",
+    "name": "Water Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-94",
+    "localId": "94",
+    "name": "Lightning Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-95",
+    "localId": "95",
+    "name": "Psychic Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-96",
+    "localId": "96",
+    "name": "Fighting Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-97",
+    "localId": "97",
+    "name": "Darkness Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-98",
+    "localId": "98",
+    "name": "Metal Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-99",
+    "localId": "99",
+    "name": "Fairy Energy",
+    "rarity": "Common",
+    "category": "Energy",
+    "types": [
+      "Fairy"
+    ],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-100",
+    "localId": "100",
+    "name": "M Venusaur EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 230,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crisis Vine",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Your opponent's Active Pokémon is now Paralyzed and Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-101",
+    "localId": "101",
+    "name": "M Charizard EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crimson Dive",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 300,
+        "effect": "This Pokémon does 50 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-102",
+    "localId": "102",
+    "name": "M Blastoise EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hydro Bombard",
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 120,
+        "effect": "This attack does 30 damage to 2 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-103",
+    "localId": "103",
+    "name": "Mewtwo EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Absorption",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach an Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Regeneration",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Heal 60 damage from this Pokémon."
+      },
+      {
+        "name": "Psyburn",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 110,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-104",
+    "localId": "104",
+    "name": "Pidgeot EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 170,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mirror Move",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If this Pokémon was damaged by an attack during your opponent's last turn, this attack does the same amount of damage to your opponent's Active Pokémon."
+      },
+      {
+        "name": "Feather Lance",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "This attack does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-105",
+    "localId": "105",
+    "name": "M Pidgeot EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 220,
+    "stage": "MEGA",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mach Cyclone",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "You may have your opponent switch his or her Active Pokémon with 1 of his or her Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-106",
+    "localId": "106",
+    "name": "Dragonite EX",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Pull Up",
+        "effect": "When you play this Pokémon from your hand onto your Bench, you may put 2 Basic Pokémon (except for Dragonite-EX) from your discard pile into your hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hyper Beam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard an Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Ryo Ueda",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-107",
+    "localId": "107",
+    "name": "Brock's Grit",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-108",
+    "localId": "108",
+    "name": "Misty's Determination",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Megumi Mizutani",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-109",
+    "localId": "109",
+    "name": "ナッシー[Exeggutor]",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "ふみつけ[Stomp]",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "コインを1回投げオモテなら、10ダメージを追加。\nFlip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Dr.Ooyama",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-110",
+    "localId": "110",
+    "name": "Flying Pikachu",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Thunder Shock",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Fly",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Toshinao Aoki",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-111",
+    "localId": "111",
+    "name": "Surfing Pikachu",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Surf",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Toshinao Aoki",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-112",
+    "localId": "112",
+    "name": "Imakuni?'s Doduo",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Poke-POWER",
+        "name": "Frenzied Escape",
+        "effect": "When this Doduo retreats, hold this card and throw it as hard as you can because Doduo is running away. Throw the card horizontally with a snap to get the farthest distance!"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Harmonize",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "From the moment you use this attack, you must begin to sing a song. (While the song is being sung, the game continues.) When the song is finished, this attack does 30 damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreat": null,
+    "illustrator": "Imakuni?",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  },
+  {
+    "id": "xy12-113",
+    "localId": "113",
+    "name": "Here Comes Team Rocket!",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "xy12",
+      "name": "Evolutions"
+    }
+  }
+]

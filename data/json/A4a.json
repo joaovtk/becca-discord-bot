@@ -1,0 +1,3846 @@
+[
+  {
+    "id": "A4a-001",
+    "localId": "001",
+    "name": "Hoppip",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Splash",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-002",
+    "localId": "002",
+    "name": "Skiploom",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bounce",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Dsuke",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-003",
+    "localId": "003",
+    "name": "Jumpluff ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Breeze-By Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-004",
+    "localId": "004",
+    "name": "Sunkern",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Toshinao Aoki",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-005",
+    "localId": "005",
+    "name": "Sunflora",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Trip Over",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-006",
+    "localId": "006",
+    "name": "Celebi",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Temporal Leaves",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 40,
+        "effect": "If your opponent's Active Pokémon is an evolved Pokémon, devolve it by putting the highest Stage Evolution card on it into your opponent's hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuu Nishida",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-007",
+    "localId": "007",
+    "name": "Durant",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mountain Munch",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 40,
+        "effect": "Discard the top card of your opponent's deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-008",
+    "localId": "008",
+    "name": "Slugma",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Combustion",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-009",
+    "localId": "009",
+    "name": "Magcargo",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Heat Blast",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eri Yamaki",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-010",
+    "localId": "010",
+    "name": "Entei ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Blazing Beatdown",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 60,
+        "effect": "If this Pokémon has at least 2 extra {R} Energy attached, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-011",
+    "localId": "011",
+    "name": "Fletchinder",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fire Wing",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-012",
+    "localId": "012",
+    "name": "Talonflame",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Searing Flame",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 50,
+        "effect": "Your opponent's Active Pokémon is now Burned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-013",
+    "localId": "013",
+    "name": "Poliwag",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put 1 random Poliwag from your deck onto your Bench."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-014",
+    "localId": "014",
+    "name": "Poliwhirl",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kanako Eo",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-015",
+    "localId": "015",
+    "name": "Tentacool",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Sting",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-016",
+    "localId": "016",
+    "name": "Tentacruel",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stun Poison",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Poisoned and Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hajime Kusajima",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-017",
+    "localId": "017",
+    "name": "Slowpoke",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Saya Tsuruta",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-018",
+    "localId": "018",
+    "name": "Slowking",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Litter",
+        "cost": [
+          "Water"
+        ],
+        "damage": 50,
+        "effect": "Discard up to 2 Pokémon Tool cards from your hand. This attack does 50 damage for each card you discarded in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-019",
+    "localId": "019",
+    "name": "Jynx",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dazzle Dance",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 40,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-020",
+    "localId": "020",
+    "name": "Suicune ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crystal Waltz",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "This attack does 20 damage for each Benched Pokémon (both yours and your opponent's)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-021",
+    "localId": "021",
+    "name": "Feebas",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leap Out",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-022",
+    "localId": "022",
+    "name": "Milotic",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Healing Ripples",
+        "effect": "Once during your turn, when you play this Pokémon from your hand to evolve 1 of your Pokémon, you may heal 60 damage from 1 of your {W} Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aqua Edge",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "AKIRA EGAWA",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-023",
+    "localId": "023",
+    "name": "Mantyke",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Splashy Toss",
+        "cost": [],
+        "damage": null,
+        "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Basic Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Shibuzoh.",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-024",
+    "localId": "024",
+    "name": "Cryogonal",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ice Blade",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": null,
+        "effect": "This attack does 40 damage to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-025",
+    "localId": "025",
+    "name": "Raikou ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Voltaic Bullet",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 60,
+        "effect": "This attack also does 10 damage to 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-026",
+    "localId": "026",
+    "name": "Tynamo",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tiny Bolt",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-027",
+    "localId": "027",
+    "name": "Eelektrik",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Electro Ball",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-028",
+    "localId": "028",
+    "name": "Eelektross",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wild Charge",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This Pokémon also does 20 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "tetsuya koizumi",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-029",
+    "localId": "029",
+    "name": "Stunfisk",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Static Shock",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-030",
+    "localId": "030",
+    "name": "Yamper",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zap Kick",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-031",
+    "localId": "031",
+    "name": "Boltund",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Defiant Spark",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "If this Pokémon has damage on it, this attack can be used for 1 {L} Energy."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tomomi Ozaki",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-032",
+    "localId": "032",
+    "name": "Misdreavus",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Infiltrating Inspection",
+        "effect": "Once during your turn, when you put this Pokémon from your hand onto your Bench, you may have your opponent reveal their hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Will-O-Wisp",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-033",
+    "localId": "033",
+    "name": "Mismagius",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cursed Prose",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "At the end of your opponent's next turn, do 90 damage to the Defending Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "tono",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-034",
+    "localId": "034",
+    "name": "Galarian Corsola",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-035",
+    "localId": "035",
+    "name": "Galarian Cursola",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Perish Body",
+        "effect": "If this Pokémon is in the Active Spot and is Knocked Out by damage from an attack from your opponent's Pokémon, flip a coin. If heads, the Attacking Pokémon is Knocked Out."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Spooky Shot",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-036",
+    "localId": "036",
+    "name": "Latias",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Crossing Flights",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": "If Latios is on your Bench, this attack does 20 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "rika",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-037",
+    "localId": "037",
+    "name": "Latios",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Fantastical Floating",
+        "effect": "If you have Latias in play, this Pokémon has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Luster Purge",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 120,
+        "effect": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "rika",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-038",
+    "localId": "038",
+    "name": "Frillish",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Absorb",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-039",
+    "localId": "039",
+    "name": "Jellicent",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Devour Soul",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-040",
+    "localId": "040",
+    "name": "Diglett",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-041",
+    "localId": "041",
+    "name": "Dugtrio",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cliff Crumbler",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 40,
+        "effect": "Discard the top card of your deck. If that card is a {F} Pokémon, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-042",
+    "localId": "042",
+    "name": "Poliwrath ex",
+    "rarity": "Four Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 180,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hydro Knuckle",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "If this Pokémon has any {W} Energy attached, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-043",
+    "localId": "043",
+    "name": "Phanpy",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flail",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "This attack does damage to your opponent's Active Pokémon equal to the damage this Pokémon has on it."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-044",
+    "localId": "044",
+    "name": "Donphan",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Exoskeleton",
+        "effect": "This Pokémon takes −20 damage from attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Land Crush",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-045",
+    "localId": "045",
+    "name": "Relicanth",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Take Down",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "This Pokémon also does 10 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-046",
+    "localId": "046",
+    "name": "Dwebble",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sand Spray",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-047",
+    "localId": "047",
+    "name": "Crustle",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stone Edge",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Flip a coin. If heads, this attack does 50 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-048",
+    "localId": "048",
+    "name": "Seviper",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fateful Fang",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "If your opponent's Active Pokémon is Zangoose, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-049",
+    "localId": "049",
+    "name": "Zorua",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-050",
+    "localId": "050",
+    "name": "Zoroark",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Illusive Trickery",
+        "effect": "If your opponent's Pokémon is Knocked Out by damage from this Pokémon's attacks, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Night Daze",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-051",
+    "localId": "051",
+    "name": "Inkay",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "miki kudo",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-052",
+    "localId": "052",
+    "name": "Malamar",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mental Surge",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": null,
+        "effect": "This attack does 20 damage to each of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-053",
+    "localId": "053",
+    "name": "Skrelp",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Melt",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-054",
+    "localId": "054",
+    "name": "Dragalge",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sludge Bomb",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-055",
+    "localId": "055",
+    "name": "Altaria",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Dragon"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dragon Arcana",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "If this Pokémon has 2 or more different types of Energy attached, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "miki kudo",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-056",
+    "localId": "056",
+    "name": "Farfetch'd",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leek Slam",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Midori Harada",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-057",
+    "localId": "057",
+    "name": "Lickitung",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stretch Tongue",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-058",
+    "localId": "058",
+    "name": "Lickilicky",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stretch Tongue",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 60 damage to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Mina Nakai",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-059",
+    "localId": "059",
+    "name": "Igglybuff",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sleepy Lullaby",
+        "cost": [],
+        "damage": 10,
+        "effect": "Your opponent's Active Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-060",
+    "localId": "060",
+    "name": "Teddiursa",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Surprise Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-061",
+    "localId": "061",
+    "name": "Ursaring",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Claw Slash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 110,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Uta",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-062",
+    "localId": "062",
+    "name": "Miltank",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rolling Frenzy",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Until this Pokémon leaves the Active Spot, this Pokémon's Rolling Frenzy attack does +30 damage. This effect stacks."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-063",
+    "localId": "063",
+    "name": "Azurill",
+    "rarity": "Three Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Squishy Healing",
+        "cost": [],
+        "damage": null,
+        "effect": "Heal 50 damage from 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Rond",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-064",
+    "localId": "064",
+    "name": "Swablu",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "0313",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-065",
+    "localId": "065",
+    "name": "Zangoose",
+    "rarity": "Two Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Counterattack",
+        "effect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Misa Tsutsui",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-066",
+    "localId": "066",
+    "name": "Fletchling",
+    "rarity": "One Diamond",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shibuzoh.",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-067",
+    "localId": "067",
+    "name": "Inflatable Boat",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-068",
+    "localId": "068",
+    "name": "Memory Light",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Studio Bora Inc.",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-069",
+    "localId": "069",
+    "name": "Whitney",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yuu Nishida",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-070",
+    "localId": "070",
+    "name": "Traveling Merchant",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "GOSSAN",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-071",
+    "localId": "071",
+    "name": "Morty",
+    "rarity": "Two Diamond",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Teeziro",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-072",
+    "localId": "072",
+    "name": "Milotic",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Healing Ripples",
+        "effect": "Once during your turn, when you play this Pokémon from your hand to evolve 1 of your Pokémon, you may heal 60 damage from 1 of your {W} Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aqua Edge",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "YASHIRO Nanaco",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-073",
+    "localId": "073",
+    "name": "Stunfisk",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Static Shock",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-074",
+    "localId": "074",
+    "name": "Yamper",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zap Kick",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-075",
+    "localId": "075",
+    "name": "Latios",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Fantastical Floating",
+        "effect": "If you have Latias in play, this Pokémon has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Luster Purge",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": 120,
+        "effect": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kodama",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-076",
+    "localId": "076",
+    "name": "Phanpy",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flail",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "This attack does damage to your opponent's Active Pokémon equal to the damage this Pokémon has on it."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "OKACHEKE",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-077",
+    "localId": "077",
+    "name": "Azurill",
+    "rarity": "One Star",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Squishy Healing",
+        "cost": [],
+        "damage": null,
+        "effect": "Heal 50 damage from 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "ryoma uratsuka",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-078",
+    "localId": "078",
+    "name": "Jumpluff ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Breeze-By Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-079",
+    "localId": "079",
+    "name": "Entei ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Blazing Beatdown",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 60,
+        "effect": "If this Pokémon has at least 2 extra {R} Energy attached, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-080",
+    "localId": "080",
+    "name": "Suicune ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crystal Waltz",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "This attack does 20 damage for each Benched Pokémon (both yours and your opponent's)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-081",
+    "localId": "081",
+    "name": "Raikou ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Voltaic Bullet",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 60,
+        "effect": "This attack also does 10 damage to 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-082",
+    "localId": "082",
+    "name": "Poliwrath ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 180,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hydro Knuckle",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "If this Pokémon has any {W} Energy attached, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-083",
+    "localId": "083",
+    "name": "Whitney",
+    "rarity": "Two Star",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Yuu Nishida",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-084",
+    "localId": "084",
+    "name": "Traveling Merchant",
+    "rarity": "Two Star",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "GOSSAN",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-085",
+    "localId": "085",
+    "name": "Morty",
+    "rarity": "Two Star",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Teeziro",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-086",
+    "localId": "086",
+    "name": "Jumpluff ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Breeze-By Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "takashi shiraishi",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-087",
+    "localId": "087",
+    "name": "Entei ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Blazing Beatdown",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 60,
+        "effect": "If this Pokémon has at least 2 extra {R} Energy attached, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tsuyoshi Nagano",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-088",
+    "localId": "088",
+    "name": "Raikou ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Voltaic Bullet",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 60,
+        "effect": "This attack also does 10 damage to 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tsuyoshi Nagano",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-089",
+    "localId": "089",
+    "name": "Poliwrath ex",
+    "rarity": "Two Star",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 180,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hydro Knuckle",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "If this Pokémon has any {W} Energy attached, this attack does 40 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Teeziro",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-090",
+    "localId": "090",
+    "name": "Suicune ex",
+    "rarity": "Three Star",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Legendary Pulse",
+        "effect": "At the end of your turn, if this Pokémon is in the Active Spot, draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crystal Waltz",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 20,
+        "effect": "This attack does 20 damage for each Benched Pokémon (both yours and your opponent's)."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "mele",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-091",
+    "localId": "091",
+    "name": "Chimchar",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-092",
+    "localId": "092",
+    "name": "Monferno",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fiery Punch",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-093",
+    "localId": "093",
+    "name": "Psyduck",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Headache",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "Your opponent can't use any Supporter cards from their hand during their next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Scav",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-094",
+    "localId": "094",
+    "name": "Golduck",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Aqua Edge",
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Scav",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-095",
+    "localId": "095",
+    "name": "Krabby",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vise Grip",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-096",
+    "localId": "096",
+    "name": "Kingler",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "KO Crab",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Flip 2 coins. If both of them are heads, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-097",
+    "localId": "097",
+    "name": "Pyukumuku",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Innards Out",
+        "effect": "If this Pokémon is in the Active Spot and is Knocked Out by damage from an attack from your opponent's Pokémon, do 50 damage to the Attacking Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sprinkle Water",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Nisota Niso",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-098",
+    "localId": "098",
+    "name": "Gible",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-099",
+    "localId": "099",
+    "name": "Gabite",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sharp Scythe",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Souichirou Gunjima",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-100",
+    "localId": "100",
+    "name": "Paldean Wooper",
+    "rarity": "One Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Poison Jab",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-101",
+    "localId": "101",
+    "name": "Infernape ex",
+    "rarity": "Two Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 170,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flare Blitz",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 140,
+        "effect": "Discard all {R} Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-102",
+    "localId": "102",
+    "name": "Mew ex",
+    "rarity": "Two Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Psyshot",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Genome Hacking",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Choose 1 of your opponent's Active Pokémon's attacks and use it as this attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-103",
+    "localId": "103",
+    "name": "Garchomp ex",
+    "rarity": "Two Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 170,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Linear Attack",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon."
+      },
+      {
+        "name": "Dragon Claw",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA CG Works",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-104",
+    "localId": "104",
+    "name": "Paldean Clodsire ex",
+    "rarity": "Two Shiny",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 160,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Venoshock",
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": 60,
+        "effect": "If your opponent's Active Pokémon is Poisoned, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA Igarashi",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  },
+  {
+    "id": "A4a-105",
+    "localId": "105",
+    "name": "Mantyke",
+    "rarity": "Crown",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Splashy Toss",
+        "cost": [],
+        "damage": null,
+        "effect": "Take a {W} Energy from your Energy Zone and attach it to 1 of your Benched Basic Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "+20"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "A4a",
+      "name": "Secluded Springs"
+    }
+  }
+]

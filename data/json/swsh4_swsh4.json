@@ -1,0 +1,8250 @@
+[
+  {
+    "id": "swsh4-1",
+    "localId": "1",
+    "name": "Weedle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bug Hunch",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Grass Pokémon, reveal them, and put them into your hand. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-2",
+    "localId": "2",
+    "name": "Kakuna",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shed Skin",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Heal 30 damage from this Pokémon."
+      },
+      {
+        "name": "Bug Bite",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-3",
+    "localId": "3",
+    "name": "Beedrill",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 130,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Elusive Master",
+        "effect": "Once during your turn, if this Pokémon is the last card in your hand, you may play it onto your Bench. If you do, draw 3 cards."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sharp Sting",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "KEIICHIRO ITO",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-4",
+    "localId": "4",
+    "name": "Exeggcute",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Seed Bomb",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hasuno",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-5",
+    "localId": "5",
+    "name": "Exeggutor",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Head Crack",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "Choose 1 of your opponent's Active Pokémon's attacks. During your opponent's next turn, that Pokémon can't use that attack."
+      },
+      {
+        "name": "Solar Beam",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "miki kudo",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-6",
+    "localId": "6",
+    "name": "Yanma",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "U-turn",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Cutting Wind",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-7",
+    "localId": "7",
+    "name": "Yanmega",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "U-turn",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Cutting Wind",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Uta",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-8",
+    "localId": "8",
+    "name": "Pineco",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Iron Defense",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-9",
+    "localId": "9",
+    "name": "Celebi",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Press",
+        "cost": [
+          "Grass"
+        ],
+        "damage": "30×",
+        "effect": "This attack does 30 damage for each Energy attached to your opponent's Active Pokémon."
+      },
+      {
+        "name": "Amazing Bloom",
+        "cost": [
+          "Lightning",
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "For each of your Benched Pokémon, search your deck for a card that evolves from that Pokémon and put it onto that Pokémon to evolve it. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-10",
+    "localId": "10",
+    "name": "Seedot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Suwama Chiaki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-11",
+    "localId": "11",
+    "name": "Nuzleaf",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "otumami",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-12",
+    "localId": "12",
+    "name": "Shiftry",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Shifty Substitution",
+        "effect": "As long as this Pokémon is in the Active Spot, each Supporter card in your opponent's hand has the effect \"Draw 3 cards.\" (This happens instead of the card's usual effect.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fan Tornado",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 110,
+        "effect": "You may have your opponent switch their Active Pokémon with 1 of their Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Uta",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-13",
+    "localId": "13",
+    "name": "Nincada",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Absorb",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 10,
+        "effect": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sekio",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-14",
+    "localId": "14",
+    "name": "Ninjask",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 60,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Cast-Off Shell",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may search your deck for a Shedinja and put it onto your Bench. Then, shuffle your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Absorb",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 30,
+        "effect": "Heal 30 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-15",
+    "localId": "15",
+    "name": "Shaymin",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Leech Seed",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "Heal 20 damage from this Pokémon."
+      },
+      {
+        "name": "Flower Bearing",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, your opponent shuffles their Active Pokémon and all attached cards and puts them on the bottom of their deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shibuzoh.",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-16",
+    "localId": "16",
+    "name": "Genesect",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Linear Attack",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Techno Blast",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "During your next turn, this Pokémon can't attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-17",
+    "localId": "17",
+    "name": "Skiddo",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Synthesis",
+        "cost": [
+          "Grass"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Grass Energy card and attach it to 1 of your Pokémon. Then, shuffle your deck."
+      },
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Saya Tsuruta",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-18",
+    "localId": "18",
+    "name": "Gogoat",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Razor Leaf",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Take Down",
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": 160,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mina Nakai",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-19",
+    "localId": "19",
+    "name": "Dhelmise",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hook",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Special Anchor",
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "effect": "If this Pokémon has any Special Energy attached, this attack does 60 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-20",
+    "localId": "20",
+    "name": "Orbeetle V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Strafe",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Mysterious Wave",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "This attack does 30 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-21",
+    "localId": "21",
+    "name": "Orbeetle VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 310,
+    "stage": "VMAX",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Eerie Beam",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may put 1 damage counter on each of your opponent's Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "G-Max Wave",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "This attack does 50 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-22",
+    "localId": "22",
+    "name": "Zarude V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bind Down",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      },
+      {
+        "name": "Jungle Rising",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 100,
+        "effect": "You may attach up to 2 basic Energy cards from your hand to your Benched Pokémon in any way you like. If you attached Energy to a Pokémon in this way, heal all damage from that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA Igarashi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-23",
+    "localId": "23",
+    "name": "Charmander",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Fire"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "MAHOU",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-24",
+    "localId": "24",
+    "name": "Charmeleon",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Fire"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Raging Flames",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": 60,
+        "effect": "Discard the top 3 cards of your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "SATOSHI NAKAI",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-25",
+    "localId": "25",
+    "name": "Charizard",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 170,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Battle Sense",
+        "effect": "Once during your turn, you may look at the top 3 cards of your deck and put 1 of them into your hand. Discard the other cards."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Royal Blaze",
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": "100+",
+        "effect": "This attack does 50 more damage for each Leon card in your discard pile."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-26",
+    "localId": "26",
+    "name": "Flareon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Incandescent Awakening",
+        "effect": "If this Pokémon has a Memory Capsule attached, Grass Pokémon in play (both yours and your opponent's) have no Abilities."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fire Mane",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Eri Yamaki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-27",
+    "localId": "27",
+    "name": "Slugma",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Yawn",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Asleep."
+      },
+      {
+        "name": "Flare",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Mina Nakai",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-28",
+    "localId": "28",
+    "name": "Magcargo",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Heat Blast",
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      },
+      {
+        "name": "Bright Flame",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 180,
+        "effect": "Discard 2 Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-29",
+    "localId": "29",
+    "name": "Talonflame V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 190,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fast Flight",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If you go first, you can use this attack during your first turn. Discard your hand and draw 6 cards."
+      },
+      {
+        "name": "Bright Wing",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 160,
+        "effect": "Discard an Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Ryota Murayama",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-30",
+    "localId": "30",
+    "name": "Vaporeon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Torrential Awakening",
+        "effect": "If this Pokémon has a Memory Capsule attached, Fire Pokémon in play (both yours and your opponent's) have no Abilities."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aurora Beam",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kodama",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-31",
+    "localId": "31",
+    "name": "Wailmer",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Hydro Pump",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "This attack does 20 more damage for each Water Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-32",
+    "localId": "32",
+    "name": "Wailord",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 200,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Water Veil",
+        "effect": "Whenever you attach an Energy card from your hand to this Pokémon, it recovers from all Special Conditions."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hydro Pump",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "This attack does 40 more damage for each Water Energy attached to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "SATOSHI NAKAI",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-33",
+    "localId": "33",
+    "name": "Oshawott",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Seashell Attack",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-34",
+    "localId": "34",
+    "name": "Dewott",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Water Gun",
+        "cost": [
+          "Water"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Aqua Wash",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "You may put an Energy attached to your opponent's Active Pokémon into their hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Megumi Higuchi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-35",
+    "localId": "35",
+    "name": "Samurott",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Shell Armor",
+        "effect": "This Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Aqua Wash",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "You may put 2 Energy attached to your opponent's Active Pokémon into their hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-36",
+    "localId": "36",
+    "name": "Galarian Darmanitan V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 220,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Freezing Headbutt",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Frozen Slice",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 190,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-37",
+    "localId": "37",
+    "name": "Galarian Darmanitan VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 320,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Whiteout",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 200,
+        "effect": "This attack also does 30 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-38",
+    "localId": "38",
+    "name": "Chewtle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Jaw Lock",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-39",
+    "localId": "39",
+    "name": "Drednaw",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Vise Wave",
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "If you played Nessa from your hand during this turn, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Surf",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 140,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Taira Akitsu",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-40",
+    "localId": "40",
+    "name": "Cramorant",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Continuous Gulp Missile",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60×",
+        "effect": "Discard any number of Arrokuda from your Bench. This attack does 60 damage for each Arrokuda you discarded in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-41",
+    "localId": "41",
+    "name": "Arrokuda",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Flock",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Arrokuda and put them onto your Bench. Then, shuffle your deck."
+      },
+      {
+        "name": "Peck",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-42",
+    "localId": "42",
+    "name": "Barraskewda",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Targeted Skewer",
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "effect": "This attack does 20 damage to 1 of your opponent's Benched Pokémon for each damage counter on that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Jet Headbutt",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-43",
+    "localId": "43",
+    "name": "Pikachu V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 190,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Charge",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Lightning Energy cards and attach them to this Pokémon. Then, shuffle your deck."
+      },
+      {
+        "name": "Thunderbolt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 200,
+        "effect": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Saki Hayashiro",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-44",
+    "localId": "44",
+    "name": "Pikachu VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 310,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "G-Max Volt Tackle",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": "120+",
+        "effect": "You may discard all Energy from this Pokémon. If you do, this attack does 150 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-45",
+    "localId": "45",
+    "name": "Voltorb",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Electro Ball",
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sekio",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-46",
+    "localId": "46",
+    "name": "Electrode",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Buzzap Generator",
+        "effect": "Once during your turn, if this Pokémon is on your Bench, you may search your deck for up to 2 Lightning Energy cards and attach them to your Lightning Pokémon in any way you like. Then, shuffle your deck. If you searched your deck in this way, this Pokémon is Knocked Out."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Electric Ball",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-47",
+    "localId": "47",
+    "name": "Jolteon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Thunderous Awakening",
+        "effect": "If this Pokémon has a Memory Capsule attached, Water Pokémon in play (both yours and your opponent's) have no Abilities."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Electric Ball",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-48",
+    "localId": "48",
+    "name": "Zapdos",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Drill Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Thunder Snipe",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard all Energy from this Pokémon, and this attack does 160 damage to 1 of your opponent's Pokémon V or Pokémon-GX. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "AKIRA EGAWA",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-49",
+    "localId": "49",
+    "name": "Ampharos V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dazzle Blast",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "name": "Damaging Spark",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This attack also does 30 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-50",
+    "localId": "50",
+    "name": "Raikou",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amazing Shot",
+        "cost": [
+          "Grass",
+          "Lightning",
+          "Metal"
+        ],
+        "damage": 120,
+        "effect": "This attack also does 120 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-51",
+    "localId": "51",
+    "name": "Electrike",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Collect",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Bite",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-52",
+    "localId": "52",
+    "name": "Manectric",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "High Speed",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may draw 3 cards."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Electric Ball",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "SATOSHI NAKAI",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-53",
+    "localId": "53",
+    "name": "Blitzle",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zap Kick",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Saya Tsuruta",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-54",
+    "localId": "54",
+    "name": "Zebstrika",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Low Kick",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Zap Kick",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "0313",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-55",
+    "localId": "55",
+    "name": "Joltik",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bug Bite",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sumiyoshi Kizuki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-56",
+    "localId": "56",
+    "name": "Galvantula",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stun Needle",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 20,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Shocking Pursuit",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "This attack does 20 damage for each damage counter on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-57",
+    "localId": "57",
+    "name": "Tynamo",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 40,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Levitate",
+        "effect": "If this Pokémon has any Energy attached, it has no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Tiny Charge",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "sowsow",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-58",
+    "localId": "58",
+    "name": "Eelektrik",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Shocking Smash",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, discard an Energy from 1 of your opponent's Pokémon."
+      },
+      {
+        "name": "Head Bolt",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-59",
+    "localId": "59",
+    "name": "Eelektross",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Electrified Bite Mark",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": 60,
+        "effect": "During your opponent's next turn, if they attach an Energy card from their hand to the Defending Pokémon, put 6 damage counters on that Pokémon."
+      },
+      {
+        "name": "Electro Sprinkler",
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This attack also does 30 damage to 1 of your Benched Pokémon and 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "tetsuya koizumi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-60",
+    "localId": "60",
+    "name": "Zekrom",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Wild Shock",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "This Pokémon also does 60 damage to itself. Your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "hatachu",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-61",
+    "localId": "61",
+    "name": "Zeraora",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 100,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fighting Lightning",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "If your opponent's Active Pokémon is a Pokémon V or Pokémon-GX, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "so-taro",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-62",
+    "localId": "62",
+    "name": "Pincurchin",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spinning Fan",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "This attack does 10 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Peck",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-63",
+    "localId": "63",
+    "name": "Clefairy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Pound",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Mini-Metronome",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Flip a coin. If heads, choose 1 of your opponent's Active Pokémon's attacks and use it as this attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "HYOGONOSUKE",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-64",
+    "localId": "64",
+    "name": "Clefable",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Lunar Blessing",
+        "effect": "Once during your turn, if your Active Pokémon has any Psychic Energy attached, you may heal 20 damage from it, and it recovers from a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Magical Shot",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Saya Tsuruta",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-65",
+    "localId": "65",
+    "name": "Girafarig",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Psypower",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 2 damage counters on your opponent's Pokémon in any way you like."
+      },
+      {
+        "name": "Commanding Tail",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "You may have your opponent shuffle their hand into their deck. If you do, your opponent draws 4 cards."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "sowsow",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-66",
+    "localId": "66",
+    "name": "Shedinja",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 30,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Shell Survival",
+        "effect": "Put this Pokémon into play only with the effect of Ninjask's Cast-Off Shell Ability. (When you are setting up to play, you cannot put it face down as your Active Pokémon or on your Bench.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Life Squeeze",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Put damage counters on your opponent's Active Pokémon until its remaining HP is 10."
+      }
+    ],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tomokazu Komiya",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-67",
+    "localId": "67",
+    "name": "Shuppet",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Haunt",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 1 damage counter on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-68",
+    "localId": "68",
+    "name": "Banette",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Curse of Devolution",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may devolve 1 of your opponent's Benched evolved Pokémon by putting the highest Stage Evolution card on it into your opponent's hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Spooky Shot",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "kodama",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-69",
+    "localId": "69",
+    "name": "Duskull",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Future Sight",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Look at the top 4 cards of either player's deck and put them back in any order."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-70",
+    "localId": "70",
+    "name": "Dusclops",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Confuse Ray",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "name": "Psypunch",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Kazuma Koda",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-71",
+    "localId": "71",
+    "name": "Dusknoir",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Spectral Breach",
+        "effect": "All Special Energy attached to Pokémon (both yours and your opponent's) provide Colorless Energy and have no other effect."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Spooky Shot",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-72",
+    "localId": "72",
+    "name": "Chimecho",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Auspicious Tone",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for a Pokémon and a Supporter card, reveal them, and put them into your hand. Then, shuffle your deck."
+      },
+      {
+        "name": "Hypnoblast",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Your opponent's Active Pokémon is now Asleep."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Asako Ito",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-73",
+    "localId": "73",
+    "name": "Woobat",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Unamplified Soundwave",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "This attack does 30 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) If you have any cards in your hand, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "sui",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-74",
+    "localId": "74",
+    "name": "Swoobat",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Unaware",
+        "effect": "Prevent all effects of attacks from your opponent's Pokémon done to this Pokémon. (Damage is not an effect.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Heart Stamp",
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-75",
+    "localId": "75",
+    "name": "Cottonee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rolling Tackle",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-76",
+    "localId": "76",
+    "name": "Whimsicott",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Triple Draw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw 3 cards."
+      },
+      {
+        "name": "Flying Fury",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10+",
+        "effect": "Before doing damage, you may discard any number of Pokémon Tools from your Pokémon. This attack does 40 more damage for each card you discarded in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 0,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-77",
+    "localId": "77",
+    "name": "Dedenne",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tail Trickery",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": 10,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-78",
+    "localId": "78",
+    "name": "Xerneas",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Geo Hunt",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put a card from your discard pile into your hand."
+      },
+      {
+        "name": "Aurora Gain",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Heal 30 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-79",
+    "localId": "79",
+    "name": "Diancie",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Sparkle Veil",
+        "effect": "As long as this Pokémon is in the Active Spot, your Pokémon take 30 less damage from attacks from your opponent's Pokémon (after applying Weakness and Resistance)."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sensitive Ray",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "If you played a Supporter card from your hand during this turn, this attack does 70 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-80",
+    "localId": "80",
+    "name": "Milcery",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 50,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Sweet Scent",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Heal 20 damage from 1 of your Pokémon."
+      },
+      {
+        "name": "Tackle",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-81",
+    "localId": "81",
+    "name": "Alcremie",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Sharing Sweets",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may have each player draw a card."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Wonder Shine",
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Kagemaru Himeno",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-82",
+    "localId": "82",
+    "name": "Zacian",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Metal Armament",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Attach a basic Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Amazing Sword",
+        "cost": [
+          "Grass",
+          "Psychic",
+          "Metal"
+        ],
+        "damage": "150+",
+        "effect": "If your opponent has any Pokémon VMAX in play, this attack does 150 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-83",
+    "localId": "83",
+    "name": "Wooper",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mud Shot",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Beat",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mina Nakai",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-84",
+    "localId": "84",
+    "name": "Quagsire",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Fickle Impact",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 180,
+        "effect": "If you have exactly 2, 4, or 6 Prize cards remaining, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "otumami",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-85",
+    "localId": "85",
+    "name": "Shuckle",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Deck Distiller",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": null,
+        "effect": "Flip a coin until you get tails. For each heads, discard the top card of your opponent's deck."
+      },
+      {
+        "name": "Rock Throw",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Mizue",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-86",
+    "localId": "86",
+    "name": "Phanpy",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stampede",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Strike Back",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "This attack does 30 damage for each damage counter on this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Shibuzoh.",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-87",
+    "localId": "87",
+    "name": "Donphan",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 150,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Earthquake",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 120,
+        "effect": "This attack also does 20 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Heavy Impact",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Hasegawa Saki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-88",
+    "localId": "88",
+    "name": "Hitmontop",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cycle Draw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard a card from your hand. If you do, draw 3 cards."
+      },
+      {
+        "name": "Tornado Kick",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "If you played Bea from your hand during this turn, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-89",
+    "localId": "89",
+    "name": "Regirock",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rock Tumble",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "This attack's damage isn't affected by Resistance."
+      },
+      {
+        "name": "Megaton Fall",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "nagimiso",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-90",
+    "localId": "90",
+    "name": "Riolu",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Best Punch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "ryoma uratsuka",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-91",
+    "localId": "91",
+    "name": "Drilbur",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Focus Fist",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-92",
+    "localId": "92",
+    "name": "Terrakion",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 140,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Guard Press",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "During your opponent's next turn, this Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance)."
+      },
+      {
+        "name": "Earthen Power",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "effect": "If you have a Stadium in play, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "NC Empire",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-93",
+    "localId": "93",
+    "name": "Zygarde",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 150,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beam",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Core Avenger",
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "effect": "If you have more Prize cards remaining than your opponent, this attack does 80 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-94",
+    "localId": "94",
+    "name": "Rockruff",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Tackle",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Rear Kick",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Eri Yamaki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-95",
+    "localId": "95",
+    "name": "Lycanroc",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rock Throw",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 40,
+        "effect": null
+      },
+      {
+        "name": "Sharp Mane",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Anesaki Dynamic",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-96",
+    "localId": "96",
+    "name": "Mudbray",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ram",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Rear Kick",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Naoyo Kimura",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-97",
+    "localId": "97",
+    "name": "Mudsdale",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 140,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Mud Bomb",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Heavy Slam",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "180-",
+        "effect": "This attack does 30 less damage for each Colorless in your opponent's Active Pokémon's Retreat Cost."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "tetsuya koizumi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-98",
+    "localId": "98",
+    "name": "Coalossal V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 220,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Searing Flame",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Your opponent's Active Pokémon is now Burned."
+      },
+      {
+        "name": "Boulder Crush",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 180,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-99",
+    "localId": "99",
+    "name": "Coalossal VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 330,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Eruption Shot",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "40+",
+        "effect": "Discard the top card of your deck. If that card is an Energy card, this attack does 90 more damage, and attach that card to this Pokémon."
+      },
+      {
+        "name": "G-Max Boulder",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 240,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-100",
+    "localId": "100",
+    "name": "Clobbopus",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 80,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Beat",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Hammer In",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Misa Tsutsui",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-101",
+    "localId": "101",
+    "name": "Grapploct",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Full Nelson",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": 30,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      },
+      {
+        "name": "Tentacle Buster",
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "If this Pokémon used Full Nelson during your last turn, this attack does 120 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-102",
+    "localId": "102",
+    "name": "Zamazenta",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 110,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Metal Armament",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Attach a basic Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "name": "Amazing Shield",
+        "cost": [
+          "Lightning",
+          "Fighting",
+          "Metal"
+        ],
+        "damage": 180,
+        "effect": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Pokémon VMAX."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-103",
+    "localId": "103",
+    "name": "Poochyena",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Rear Kick",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "ryoma uratsuka",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-104",
+    "localId": "104",
+    "name": "Mightyena",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Ferocious Bellow",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": "During your opponent's next turn, the Defending Pokémon's attacks do 50 less damage (before applying Weakness and Resistance)."
+      },
+      {
+        "name": "Pitch-Black Fangs",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-105",
+    "localId": "105",
+    "name": "Sableye",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Filch",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Torment",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Choose 1 of your opponent's Active Pokémon's attacks. During your opponent's next turn, that Pokémon can't use that attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "KEIICHIRO ITO",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-106",
+    "localId": "106",
+    "name": "Drapion V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wrack Down",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      },
+      {
+        "name": "Hazardous Claws",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard 2 Energy from this Pokémon. Your opponent's Active Pokémon is now Paralyzed and Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-107",
+    "localId": "107",
+    "name": "Sandile",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dredge Up",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard the top 3 cards of your opponent's deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Pani Kobayashi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-108",
+    "localId": "108",
+    "name": "Krokorok",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bite",
+        "cost": [
+          "Darkness"
+        ],
+        "damage": 20,
+        "effect": null
+      },
+      {
+        "name": "Dredge Up",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard the top 3 cards of your opponent's deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "sowsow",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-109",
+    "localId": "109",
+    "name": "Krookodile",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dredge Up",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Discard the top 3 cards of your opponent's deck."
+      },
+      {
+        "name": "Tantrum",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 180,
+        "effect": "This Pokémon is now Confused."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-110",
+    "localId": "110",
+    "name": "Trubbish",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lucky Find",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for an Item card, reveal it, and put it into your hand. Then, shuffle your deck."
+      },
+      {
+        "name": "Sludge Toss",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "Kyoko Umemoto",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-111",
+    "localId": "111",
+    "name": "Garbodor",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Trash Cyclone",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "effect": "This attack does 30 damage for each Pokémon Tool card in your discard pile. Then, shuffle those cards into your deck."
+      },
+      {
+        "name": "Poison Spray",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 80,
+        "effect": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Hasuno",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-112",
+    "localId": "112",
+    "name": "Galarian Meowth",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Scratch",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 3 coins. This attack does 20 damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Kouki Saitou",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-113",
+    "localId": "113",
+    "name": "Galarian Perrserker",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Stealy Claws",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 20,
+        "effect": "Flip 3 coins. If any of them are heads, your opponent reveals their hand. Then, for each heads, discard a Trainer card from your opponent's hand."
+      },
+      {
+        "name": "Claw Slash",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-114",
+    "localId": "114",
+    "name": "Forretress",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Take Down",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This Pokémon also does 30 damage to itself."
+      },
+      {
+        "name": "Double KO",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Both Active Pokémon are Knocked Out."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-115",
+    "localId": "115",
+    "name": "Steelix V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 250,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Raging Hammer",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "This attack does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Iron Tackle",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 210,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Satoshi Shirai",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-116",
+    "localId": "116",
+    "name": "Beldum",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Call for Family",
+        "cost": [
+          "Metal"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Basic Pokémon and put them onto your Bench. Then, shuffle your deck."
+      },
+      {
+        "name": "Ram",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Aya Kusube",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-117",
+    "localId": "117",
+    "name": "Metang",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Metal Claw",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": null
+      },
+      {
+        "name": "Magnetic Blast",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Kazuma Koda",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-118",
+    "localId": "118",
+    "name": "Metagross",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 170,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Levitation Field",
+        "effect": "Your Pokémon in play have no Retreat Cost."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leg Quake",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "If the Defending Pokémon is an Evolution Pokémon, it can't attack during your opponent's next turn."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-119",
+    "localId": "119",
+    "name": "Jirachi",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Dreamy Revelation",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may look at the top 2 cards of your deck and put 1 of them into your hand. Put the other card back on top of your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Amazing Star",
+        "cost": [
+          "Psychic",
+          "Fighting",
+          "Metal"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 7 basic Energy cards and attach them to your Pokémon in any way you like. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-120",
+    "localId": "120",
+    "name": "Lucario",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Spike Draw",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 40,
+        "effect": "Draw a card."
+      },
+      {
+        "name": "Knuckle Impact",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 160,
+        "effect": "During your next turn, this Pokémon can't attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "kodama",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-121",
+    "localId": "121",
+    "name": "Dialga",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Rewind Time",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Attach up to 2 Metal Energy cards from your discard pile to 1 of your Pokémon."
+      },
+      {
+        "name": "Flash of Destruction",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard 2 Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Shin Nagasawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-122",
+    "localId": "122",
+    "name": "Excadrill",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 130,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Drill Run",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Discard an Energy from your opponent's Active Pokémon."
+      },
+      {
+        "name": "Slashing Claw",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Anesaki Dynamic",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-123",
+    "localId": "123",
+    "name": "Ferroseed",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Reaction",
+        "cost": [
+          "Metal"
+        ],
+        "damage": 10,
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "HYOGONOSUKE",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-124",
+    "localId": "124",
+    "name": "Ferrothorn",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 110,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Swift Swing",
+        "cost": [
+          "Metal"
+        ],
+        "damage": "30×",
+        "effect": "This attack does 30 damage for each Metal Energy attached to this Pokémon. Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Miki Tanaka",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-125",
+    "localId": "125",
+    "name": "Galarian Stunfisk",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Counterattack",
+        "effect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon (even if this Pokémon is Knocked Out), put 3 damage counters on the Attacking Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Grip and Squeeze",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "Akira Komayama",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-126",
+    "localId": "126",
+    "name": "Aegislash V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Sonic Edge",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-127",
+    "localId": "127",
+    "name": "Aegislash VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 320,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Hack",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "160+",
+        "effect": "This attack does 30 more damage for each Prize card you have taken."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-128",
+    "localId": "128",
+    "name": "Magearna",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 90,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Overhaul",
+        "cost": [
+          "Metal"
+        ],
+        "damage": null,
+        "effect": "Shuffle your hand into your deck. Then, draw 6 cards."
+      },
+      {
+        "name": "Windup Cannon",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "effect": "This attack does 20 more damage for each of your opponent's Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "AKIRA EGAWA",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-129",
+    "localId": "129",
+    "name": "Duraludon",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Raging Claws",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "This attack does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Power Blast",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard an Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "kawayoo",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-130",
+    "localId": "130",
+    "name": "Eevee",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      },
+      {
+        "name": "Tail Whap",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Lee HyunJung",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-131",
+    "localId": "131",
+    "name": "Snorlax",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Gormandize",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may draw cards until you have 7 cards in your hand. If you use this Ability, your turn ends."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Body Slam",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 100,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Atsuko Nishida",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-132",
+    "localId": "132",
+    "name": "Lugia",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 130,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gust",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": null
+      },
+      {
+        "name": "Wind Pressure",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 250,
+        "effect": "If your opponent has 5 or fewer cards in their hand, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "NC Empire",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-133",
+    "localId": "133",
+    "name": "Taillow",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Double Peck",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "Flip 2 coins. This attack does 20 damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Yuka Morii",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-134",
+    "localId": "134",
+    "name": "Swellow",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 90,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "Flip a coin. If heads, this attack does 40 more damage."
+      },
+      {
+        "name": "Energy Assist",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 40,
+        "effect": "Attach up to 2 basic Energy cards from your discard pile to 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "kodama",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-135",
+    "localId": "135",
+    "name": "Whismur",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Continuous Tumble",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40×",
+        "effect": "Flip a coin until you get tails. This attack does 40 damage for each heads."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Tika Matsuno",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-136",
+    "localId": "136",
+    "name": "Loudred",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 100,
+    "stage": "Stage1",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Round",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "effect": "This attack does 20 damage for each of your Pokémon in play that has the Round attack."
+      },
+      {
+        "name": "Hyper Voice",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "miki kudo",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-137",
+    "localId": "137",
+    "name": "Exploud",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Round",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50×",
+        "effect": "This attack does 50 damage for each of your Pokémon in play that has the Round attack."
+      },
+      {
+        "name": "Hyper Voice",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Shigenori Negishi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-138",
+    "localId": "138",
+    "name": "Rayquaza",
+    "rarity": "Amazing Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amazing Burst",
+        "cost": [
+          "Grass",
+          "Lightning",
+          "Fighting"
+        ],
+        "damage": "80×",
+        "effect": "Discard all basic Energy from this Pokémon. This attack does 80 damage for each type of basic Energy you discarded in this way."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-139",
+    "localId": "139",
+    "name": "Chatot",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 70,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Minor Errand-Running",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 basic Energy cards, reveal them, and put them into your hand. Then, shuffle your deck."
+      },
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 20,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "0313",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-140",
+    "localId": "140",
+    "name": "Togekiss V",
+    "rarity": "Holo Rare V",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 200,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "White Wind",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If your opponent's Active Pokémon is an Evolution Pokémon, this attack does 70 more damage."
+      },
+      {
+        "name": "Speed Wing",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-141",
+    "localId": "141",
+    "name": "Togekiss VMAX",
+    "rarity": "Holo Rare VMAX",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 310,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Glide",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "You may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-142",
+    "localId": "142",
+    "name": "Tornadus",
+    "rarity": "Holo Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Jet Draft",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 30,
+        "effect": "Discard a Special Energy from your opponent's Active Pokémon."
+      },
+      {
+        "name": "Air Slash",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "Discard an Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Masakazu Fukuda",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-143",
+    "localId": "143",
+    "name": "Pikipek",
+    "rarity": "Common",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 60,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Peck",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": 10,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Yukiko Baba",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-144",
+    "localId": "144",
+    "name": "Trumbeak",
+    "rarity": "Uncommon",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 80,
+    "stage": "Stage1",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Charging Trumpet",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may look at the top 3 cards of your deck and attach any number of basic Energy cards you find there to your Pokémon in any way you like. Shuffle the other cards back into your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Drill Peck",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "tetsuya koizumi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-145",
+    "localId": "145",
+    "name": "Toucannon",
+    "rarity": "Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 150,
+    "stage": "Stage2",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Energy Cutoff",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 60,
+        "effect": "Discard an Energy from your opponent's Active Pokémon."
+      },
+      {
+        "name": "Loop Cannon",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 160,
+        "effect": "Put 2 Energy attached to this Pokémon into your hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 2,
+    "illustrator": "Sekio",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-146",
+    "localId": "146",
+    "name": "Allister",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "take",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-147",
+    "localId": "147",
+    "name": "Bea",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "take",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-148",
+    "localId": "148",
+    "name": "Beauty",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-149",
+    "localId": "149",
+    "name": "Cara Liss",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hitoshi Ariga",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-150",
+    "localId": "150",
+    "name": "Circhester Bath",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-151",
+    "localId": "151",
+    "name": "Drone Rotom",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-152",
+    "localId": "152",
+    "name": "Hero's Medal",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-153",
+    "localId": "153",
+    "name": "League Staff",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Emi Ando",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-154",
+    "localId": "154",
+    "name": "Leon",
+    "rarity": "Holo Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ken Sugimori",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-155",
+    "localId": "155",
+    "name": "Memory Capsule",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "sadaji",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-156",
+    "localId": "156",
+    "name": "Moomoo Cheese",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-157",
+    "localId": "157",
+    "name": "Nessa",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "take",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-158",
+    "localId": "158",
+    "name": "Opal",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "take",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-159",
+    "localId": "159",
+    "name": "Rocky Helmet",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Studio Bora Inc.",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-160",
+    "localId": "160",
+    "name": "Telescopic Sight",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-161",
+    "localId": "161",
+    "name": "Wyndon Stadium",
+    "rarity": "Uncommon",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-162",
+    "localId": "162",
+    "name": "Aromatic Grass Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-163",
+    "localId": "163",
+    "name": "Coating Metal Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-164",
+    "localId": "164",
+    "name": "Stone Fighting Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-165",
+    "localId": "165",
+    "name": "Wash Water Energy",
+    "rarity": "Uncommon",
+    "category": "Energy",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": null,
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-166",
+    "localId": "166",
+    "name": "Orbeetle V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 180,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Strafe",
+        "cost": [
+          "Grass"
+        ],
+        "damage": 20,
+        "effect": "You may switch this Pokémon with 1 of your Benched Pokémon."
+      },
+      {
+        "name": "Mysterious Wave",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "This attack does 30 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-167",
+    "localId": "167",
+    "name": "Zarude V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Bind Down",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      },
+      {
+        "name": "Jungle Rising",
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": 100,
+        "effect": "You may attach up to 2 basic Energy cards from your hand to your Benched Pokémon in any way you like. If you attached Energy to a Pokémon in this way, heal all damage from that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "PLANETA Igarashi",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-168",
+    "localId": "168",
+    "name": "Talonflame V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fire"
+    ],
+    "hp": 190,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fast Flight",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "effect": "If you go first, you can use this attack during your first turn. Discard your hand and draw 6 cards."
+      },
+      {
+        "name": "Bright Wing",
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": 160,
+        "effect": "Discard an Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-169",
+    "localId": "169",
+    "name": "Galarian Darmanitan V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 220,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Freezing Headbutt",
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "name": "Frozen Slice",
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": 190,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-170",
+    "localId": "170",
+    "name": "Pikachu V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 190,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Charge",
+        "cost": [
+          "Lightning"
+        ],
+        "damage": null,
+        "effect": "Search your deck for up to 2 Lightning Energy cards and attach them to this Pokémon. Then, shuffle your deck."
+      },
+      {
+        "name": "Thunderbolt",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 200,
+        "effect": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "Saki Hayashiro",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-171",
+    "localId": "171",
+    "name": "Ampharos V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Dazzle Blast",
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": "Your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "name": "Damaging Spark",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "This attack also does 30 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-172",
+    "localId": "172",
+    "name": "Alakazam V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Psychic"
+    ],
+    "hp": 190,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Zen Spoon",
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "effect": "Put 3 damage counters on your opponent's Pokémon in any way you like."
+      },
+      {
+        "name": "Mind Ruler",
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "30×",
+        "effect": "This attack does 30 damage for each card in your opponent's hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "Ayaka Yoshida",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-173",
+    "localId": "173",
+    "name": "Coalossal V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 220,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Searing Flame",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "Your opponent's Active Pokémon is now Burned."
+      },
+      {
+        "name": "Boulder Crush",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 180,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-174",
+    "localId": "174",
+    "name": "Galarian Sirfetch'd V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Resolute Spear",
+        "effect": "Once during your turn, when this Pokémon moves from your Bench to the Active Spot, you may move any amount of Fighting Energy from your other Pokémon to it."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Meteor Smash",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 200,
+        "effect": "During your next turn, this Pokémon can't attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA Tsuji",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-175",
+    "localId": "175",
+    "name": "Drapion V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Wrack Down",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      },
+      {
+        "name": "Hazardous Claws",
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "Discard 2 Energy from this Pokémon. Your opponent's Active Pokémon is now Paralyzed and Poisoned."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "Eske Yoshinob",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-176",
+    "localId": "176",
+    "name": "Steelix V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 250,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Raging Hammer",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "effect": "This attack does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "name": "Iron Tackle",
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 210,
+        "effect": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 4,
+    "illustrator": "Satoshi Shirai",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-177",
+    "localId": "177",
+    "name": "Aegislash V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 210,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Slash",
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 50,
+        "effect": null
+      },
+      {
+        "name": "Sonic Edge",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-178",
+    "localId": "178",
+    "name": "Togekiss V",
+    "rarity": "Ultra Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 200,
+    "stage": "Basic",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "White Wind",
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20+",
+        "effect": "If your opponent's Active Pokémon is an Evolution Pokémon, this attack does 70 more damage."
+      },
+      {
+        "name": "Speed Wing",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 130,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 1,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-179",
+    "localId": "179",
+    "name": "Allister",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-180",
+    "localId": "180",
+    "name": "Bea",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-181",
+    "localId": "181",
+    "name": "Beauty",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-182",
+    "localId": "182",
+    "name": "Leon",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-183",
+    "localId": "183",
+    "name": "Nessa",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-184",
+    "localId": "184",
+    "name": "Opal",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-185",
+    "localId": "185",
+    "name": "Pokémon Center Lady",
+    "rarity": "Ultra Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-186",
+    "localId": "186",
+    "name": "Orbeetle VMAX",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Grass"
+    ],
+    "hp": 310,
+    "stage": "VMAX",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Eerie Beam",
+        "effect": "Once during your turn, if this Pokémon is in the Active Spot, you may put 1 damage counter on each of your opponent's Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "G-Max Wave",
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "effect": "This attack does 50 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 1,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-187",
+    "localId": "187",
+    "name": "Galarian Darmanitan VMAX",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Water"
+    ],
+    "hp": 320,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Whiteout",
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": 200,
+        "effect": "This attack also does 30 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 3,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-188",
+    "localId": "188",
+    "name": "Pikachu VMAX",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Lightning"
+    ],
+    "hp": 310,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "G-Max Volt Tackle",
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": "120+",
+        "effect": "You may discard all Energy from this Pokémon. If you do, this attack does 150 more damage."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-189",
+    "localId": "189",
+    "name": "Coalossal VMAX",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Fighting"
+    ],
+    "hp": 330,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Eruption Shot",
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "40+",
+        "effect": "Discard the top card of your deck. If that card is an Energy card, this attack does 90 more damage, and attach that card to this Pokémon."
+      },
+      {
+        "name": "G-Max Boulder",
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": 240,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 4,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-190",
+    "localId": "190",
+    "name": "Aegislash VMAX",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Metal"
+    ],
+    "hp": 320,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Hack",
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "160+",
+        "effect": "This attack does 30 more damage for each Prize card you have taken."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreat": 3,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-191",
+    "localId": "191",
+    "name": "Togekiss VMAX",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 310,
+    "stage": "VMAX",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Max Glide",
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 120,
+        "effect": "You may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ],
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreat": 0,
+    "illustrator": "5ban Graphics",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-192",
+    "localId": "192",
+    "name": "Allister",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Sanosuke Sakuma",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-193",
+    "localId": "193",
+    "name": "Bea",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-194",
+    "localId": "194",
+    "name": "Beauty",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "kirisAki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-195",
+    "localId": "195",
+    "name": "Leon",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Hideki Ishikawa",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-196",
+    "localId": "196",
+    "name": "Nessa",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Ryuta Fuse",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-197",
+    "localId": "197",
+    "name": "Opal",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Naoki Saito",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-198",
+    "localId": "198",
+    "name": "Galarian Obstagoon",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Darkness"
+    ],
+    "hp": 160,
+    "stage": "Stage2",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Untamed Shout",
+        "effect": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may put 3 damage counters on 1 of your opponent's Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Obstruct",
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": 90,
+        "effect": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Basic Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "aky CG Works",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-199",
+    "localId": "199",
+    "name": "Oranguru",
+    "rarity": "Secret Rare",
+    "category": "Pokemon",
+    "types": [
+      "Colorless"
+    ],
+    "hp": 120,
+    "stage": "Basic",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Primate Wisdom",
+        "effect": "Once during your turn, you may switch a card from your hand with the top card of your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Whap Down",
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": 70,
+        "effect": null
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreat": 2,
+    "illustrator": "PLANETA Mochizuki",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-200",
+    "localId": "200",
+    "name": "Cape of Toughness",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "inose yukie",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-201",
+    "localId": "201",
+    "name": "Hero's Medal",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-202",
+    "localId": "202",
+    "name": "Memory Capsule",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "sadaji",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  },
+  {
+    "id": "swsh4-203",
+    "localId": "203",
+    "name": "Telescopic Sight",
+    "rarity": "Secret Rare",
+    "category": "Trainer",
+    "types": [],
+    "hp": null,
+    "stage": null,
+    "abilities": [],
+    "attacks": [],
+    "weaknesses": [],
+    "resistances": [],
+    "retreat": null,
+    "illustrator": "Toyste Beach",
+    "set": {
+      "id": "swsh4",
+      "name": "Vivid Voltage"
+    }
+  }
+]
